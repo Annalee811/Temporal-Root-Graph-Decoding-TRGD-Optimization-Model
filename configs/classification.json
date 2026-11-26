@@ -1,0 +1,20 @@
+{
+  "threads": 4,
+  "window": 256,
+  "stride": 128,
+  "latent_channels": 3,
+  "foreground_threshold": 0.5,
+  "projection": "latent_argmax",
+  "classes": {
+    "0": "background",
+    "1": "existing_root",
+    "2": "new_root"
+  },
+  "seed": 2026102801,
+  "epochs": 100,
+  "batch_size": 4,
+  "focused_draws": 50,
+  "learning_rate": 0.0001,
+  "minimum_learning_rate": 3e-06,
+  "weight_decay": 0.0001
+}

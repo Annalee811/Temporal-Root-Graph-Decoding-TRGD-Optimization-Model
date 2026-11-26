@@ -1,0 +1,50 @@
+{
+  "included": {
+    "pair_normalization.npz": {
+      "bytes": 1412,
+      "sha256": "7a0e228020ad4fb547f698f238593b30fe331068cf946a766dfb0c57f355f0e1"
+    },
+    "classification_initial.pt": {
+      "bytes": 410405,
+      "sha256": "4defb6d606608f64b8b24e89c4a38176853403fc95ab6dfad6489fb8cbe43c79"
+    },
+    "segmentation.pt": {
+      "bytes": 50049139,
+      "sha256": "9c490fdb98436a352e6b00d4444091e33475f29fa135170edfd56cea823fb139"
+    },
+    "optimization_initial.pt": {
+      "bytes": 266377,
+      "sha256": "b4233ff1d9e82249eabe49758525277b32aef4018196b436c8351583970b379f"
+    },
+    "trgd_optimizer.pt": {
+      "bytes": 265653,
+      "sha256": "721e6c55e9522dfab54912bc70eee64e2460f364f7fbfba9c88e4996ad0d152a"
+    },
+    "normalization.npz": {
+      "bytes": 1270,
+      "sha256": "80d7cdff7179d40a676d9734e2a37d5e314f38ad636c886bf183a2b38f64cb85"
+    },
+    "temporal_classifier.pt": {
+      "bytes": 410133,
+      "sha256": "794948f4a77075249678095546348d26fb359780669727643724ebca96a3001b"
+    },
+    "segmentation_initial.pt": {
+      "bytes": 50049303,
+      "sha256": "6b29ca5d6be4f4e0debd3557784af4b546bfd3f7796caff305263c42b2c210e8"
+    }
+  },
+  "matching": {
+    "roma": {
+      "file": "roma_outdoor.pth",
+      "bytes": 445647516,
+      "sha256": "c7a45c80d41ad788a63c641d1b686d7cb3f297f40097c6f4e75039889e5cc8ba",
+      "url": "https://github.com/Parskatt/storage/releases/download/roma/roma_outdoor.pth"
+    },
+    "dinov2": {
+      "file": "dinov2_vitl14_pretrain.pth",
+      "bytes": 1217586395,
+      "sha256": "d5383ea8f4877b2472eb973e0fd72d557c7da5d3611bd527ceeb1d7162cbf428",
+      "url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitl14/dinov2_vitl14_pretrain.pth"
+    }
+  }
+}

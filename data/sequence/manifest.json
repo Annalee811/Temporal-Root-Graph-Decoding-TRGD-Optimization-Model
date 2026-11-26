@@ -1,0 +1,23 @@
+{
+  "position": "0353-2-B3",
+  "aligned": true,
+  "frames": [
+    {
+      "period": "T1",
+      "image": "images/T1.png"
+    },
+    {
+      "period": "T2",
+      "image": "images/T2.png"
+    },
+    {
+      "period": "T3",
+      "image": "images/T3.png"
+    },
+    {
+      "period": "T4",
+      "image": "images/T4.png"
+    }
+  ],
+  "reference": "reference"
+}

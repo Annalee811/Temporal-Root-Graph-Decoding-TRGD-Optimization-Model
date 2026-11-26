@@ -1,0 +1,23 @@
+{
+  "seed": 20261125,
+  "epochs": 100,
+  "batch_size": 8,
+  "threads": 4,
+  "window": 250,
+  "stride": 188,
+  "threshold": 0.5,
+  "weight_decay": 0.0001,
+  "learning_rate_start": 2e-05,
+  "learning_rate_peak": 0.0001,
+  "learning_rate_final": 2e-06,
+  "warmup_epochs": 5,
+  "tversky_alpha": 0.3,
+  "tversky_beta": 0.7,
+  "mask_codes": {
+    "background": 0,
+    "root": 255,
+    "ignore": 128
+  },
+  "encoder_running_statistics": "fixed",
+  "validation_scope": "development"
+}

@@ -1,0 +1,33 @@
+{
+  "identity_threshold": 0.4,
+  "junction_assignment_confidence": 0.9,
+  "geometry_weight": 2.0,
+  "node_chain_pixels": 12,
+  "spatial_neighbors": 8,
+  "temporal_neighbors": 4,
+  "neighbor_radius": 32,
+  "frame_downsample": 8,
+  "junction_degree": "nearest-junction skeleton degree",
+  "period_slots": [
+    "T1",
+    "T2",
+    "T3",
+    "T4"
+  ],
+  "output_classes": {
+    "0": "background",
+    "1": "existing_root",
+    "2": "new_root"
+  },
+  "seed": 2026102813,
+  "epochs": 100,
+  "threads": 2,
+  "backbone_learning_rate": 0.0001,
+  "pair_learning_rate": 0.0005,
+  "weight_decay": 0.0005,
+  "minimum_learning_rate": 3e-06,
+  "ranking_loss_weight": 0.5,
+  "identity_loss_weight": 0.2,
+  "root_state_loss_weight": 0.2,
+  "temporal_consistency_loss_weight": 0.1
+}

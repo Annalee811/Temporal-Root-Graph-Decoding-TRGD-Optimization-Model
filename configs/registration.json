@@ -1,0 +1,10 @@
+{
+  "model": "RoMa outdoor",
+  "coarse_resolution": 560,
+  "upsample_resolution": 864,
+  "confidence_threshold": 0.5,
+  "similarity_ransac_threshold": 3.0,
+  "symmetric": true,
+  "coordinate_system": "native reference image pixels",
+  "RGB_transform": "one similarity transform per observation"
+}

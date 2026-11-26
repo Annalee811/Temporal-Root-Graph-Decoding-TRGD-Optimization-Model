@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software when using its algorithms or reproduction data."
+title: "Temporal Root Graph Decoding: Optimization Model"
+type: software
+authors:
+  - name: "Annalee811"
+repository-code: "https://github.com/Annalee811/Temporal-Root-Graph-Decoding-TRGD-Optimization-Model"
+version: 1.0.0
+license: MIT

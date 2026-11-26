@@ -1,0 +1,14 @@
+torch==2.8.0
+torchvision==0.23.0
+numpy==2.2.6
+scipy==1.16.2
+scikit-image==0.25.2
+scikit-learn==1.8.0
+Pillow==11.3.0
+opencv-python-headless==4.12.0.88
+shapely==2.1.2
+matplotlib==3.10.6
+einops==0.8.1
+kornia==0.8.1
+kornia_rs==0.2.0
+loguru==0.7.3
