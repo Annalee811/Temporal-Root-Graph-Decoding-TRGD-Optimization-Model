@@ -1,0 +1,8 @@
+{
+  "checkpoint": "weights/trgd_optimizer.pt",
+  "checkpoint_sha256": "721e6c55e9522dfab54912bc70eee64e2460f364f7fbfba9c88e4996ad0d152a",
+  "epochs": 100,
+  "selected_epoch": 78,
+  "verification": "All backbone and pair-head tensors match the supplied training checkpoint exactly.",
+  "scope": "Supervised training trace of the released neural parameters; current root-identity decoding retains these parameters. This is not the optional identity-candidate fine-tuning trace."
+}

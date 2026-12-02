@@ -1,0 +1,64 @@
+{
+  "config": {
+    "roi": [
+      410,
+      135,
+      910,
+      635
+    ],
+    "periods": [
+      "T1",
+      "T2",
+      "T3",
+      "T4"
+    ],
+    "root_id_labels_per_tile": 5,
+    "display_domain": "reference-owned pixels only",
+    "display_matching": "one-to-one Hungarian matching by overlap IoU within the displayed ROI",
+    "unknown_prediction_color": [
+      145,
+      145,
+      145
+    ],
+    "missing_prediction_color": [
+      220,
+      220,
+      220
+    ],
+    "validation_split": 1,
+    "maximum_affinity_prototypes": 8
+  },
+  "validation": [
+    {
+      "relation": "Within period",
+      "score": "TRGD",
+      "n": 1674,
+      "positive": 990,
+      "AP": 0.8406935970269099
+    },
+    {
+      "relation": "Within period",
+      "score": "geometry",
+      "n": 1674,
+      "positive": 990,
+      "AP": 0.7971389489104791
+    },
+    {
+      "relation": "Across periods",
+      "score": "TRGD",
+      "n": 2467,
+      "positive": 1824,
+      "AP": 0.9353485932675635
+    },
+    {
+      "relation": "Across periods",
+      "score": "geometry",
+      "n": 2467,
+      "positive": 1824,
+      "AP": 0.933886404663028
+    }
+  ],
+  "reference_sha256": "34956d047c0ef7322e3ef942b3f47d917532cba55dd616760befa8173136ff1e",
+  "score_sha256": "de4218e7c1d7191756626a3234c4d6b9ced21a93f807dc2da8cce0d1395fa291",
+  "training_trace_sha256": "f39f22c4c56bf659673c3b8553fea16ce894eaa730180de3e467ee504f3e353d"
+}

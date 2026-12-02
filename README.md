@@ -272,6 +272,14 @@ python scripts/reproduce_ownership.py --output outputs/ownership_reproduction
 
 See [the ownership report](results/ownership/README.md) for measured comparisons, reference coverage, candidate training and deployment commands. Validation B³ F1 changes from 76.4293% to 76.5899%; the within-graph spatial-holdout change is 74.6536% to 74.6927%. These are small development-set gains, and semantic Dice is unchanged. No additional validation benefit was established for the fine-tuned candidate.
 
+## Root-ID supervision visualization
+
+The [root-ID supervision figure](figures/root_id_supervision/README.md) compares the stored human reference with the latest TRGD ownership across four periods. It also shows the measured training trajectory of the released neural checkpoint and same-root precision–recall curves on labeled validation edges. Display matching is one-to-one and preserves unmatched fragments and missing ownership.
+
+```bash
+python scripts/plot_root_id_supervision.py
+```
+
 ## Docker
 
 ```bash

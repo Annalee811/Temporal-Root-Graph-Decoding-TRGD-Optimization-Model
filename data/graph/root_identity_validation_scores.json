@@ -1,0 +1,10 @@
+{
+  "checkpoint": "weights/trgd_optimizer.pt",
+  "checkpoint_sha256": "721e6c55e9522dfab54912bc70eee64e2460f364f7fbfba9c88e4996ad0d152a",
+  "graph_sha256": "557d5a14f25b62297689b451bc5fe595c28a1ae8e84606d25a39836628d3f6d8",
+  "inference_sha256": "c66b92eee470cd13b865d62d4f76332285ee4799380bdf5f61cfe02cbb5e4aaf",
+  "reference_sha256": "34956d047c0ef7322e3ef942b3f47d917532cba55dd616760befa8173136ff1e",
+  "split": 1,
+  "score": "connection_probability * exp(-(32 * distance_feature)^2 / 800) * orientation_feature^2",
+  "scope": "Labeled validation edges in a shared development graph; not independent root-instance or trajectory testing."
+}

@@ -1,0 +1,5 @@
+relation,score,n,positive,AP
+Within period,TRGD,1674,990,0.8406935970269099
+Within period,geometry,1674,990,0.7971389489104791
+Across periods,TRGD,2467,1824,0.9353485932675635
+Across periods,geometry,2467,1824,0.933886404663028
