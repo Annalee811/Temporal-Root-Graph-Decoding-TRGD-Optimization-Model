@@ -1,0 +1,7 @@
+﻿task,model,split,n,positive,AP,ROC_AUC
+Root-arm continuation,Geometry only,2,707,305,0.8988171912428994,0.937460239784683
+Root-arm continuation,Initialization,2,707,305,0.8758121701466848,0.9173476877905554
+Root-arm continuation,TRGD,2,707,305,0.9091197121614121,0.9341163037272653
+Temporal identity association,Geometry only,2,5017,3490,0.897245598621415,0.8185405771565498
+Temporal identity association,Initialization,2,5017,3490,0.9151281481298283,0.8423122102067279
+Temporal identity association,TRGD,2,5017,3490,0.9054167593711991,0.8381921966212755

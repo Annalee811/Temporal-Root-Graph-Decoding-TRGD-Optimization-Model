@@ -1,0 +1,105 @@
+{
+  "scope": "Within-graph development label holdout; shared nodes and context; no independent minirhizotron or instance-tracking claim.",
+  "junction_assignment": {
+    "split": 2,
+    "junctions": 160,
+    "correct": [
+      141,
+      139,
+      142
+    ],
+    "accuracy": [
+      0.88125,
+      0.86875,
+      0.8875
+    ],
+    "coverage": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "geometry_wrong_trgd_correct": 16,
+    "geometry_correct_trgd_wrong": 15,
+    "both_correct": 126,
+    "both_wrong": 3,
+    "difference_percentage_points": 0.625,
+    "paired_junction_bootstrap_95_percentile_pp": [
+      -6.25,
+      7.5
+    ],
+    "exact_mcnemar_p": 1.0
+  },
+  "model_order": [
+    "Geometry only",
+    "Initialization",
+    "TRGD"
+  ],
+  "root_arm_score": "pair_logit + 2 * opposing_tangent_cosine",
+  "temporal_score": "connection_probability * exp(-distance_px**2/800) * abs_tangent_cosine**2",
+  "segmentation_domain": "Candidate graph supplied in data/graph/training_graph.npz; all variants use identical candidates.",
+  "reference_scope": "Existing edge and junction labels; no complete root-instance or trajectory ground truth.",
+  "initial_checkpoint": "A pretrained initialization, not a random or untrained network.",
+  "auxiliary_supervision": "Root-state targets share the development graph and have no separately recorded held-out partition.",
+  "source_sha256": {
+    "data/graph/training_graph.npz": "41e450a16ac4709f91e4c3a7664eaa3b0b265a62c52d266a195abe80f6bb3e8a",
+    "data/graph/matching_groups.json": "8341e140c4c8622d2ec77004d3185ddaf959b5ac3badde37dbe2e475d68575f7",
+    "weights/trgd_optimizer.pt": "721e6c55e9522dfab54912bc70eee64e2460f364f7fbfba9c88e4996ad0d152a",
+    "weights/optimization_initial.pt": "b4233ff1d9e82249eabe49758525277b32aef4018196b436c8351583970b379f"
+  },
+  "metrics": [
+    {
+      "task": "Root-arm continuation",
+      "model": "Geometry only",
+      "split": 2,
+      "n": 707,
+      "positive": 305,
+      "AP": 0.8988171912428994,
+      "ROC_AUC": 0.937460239784683
+    },
+    {
+      "task": "Root-arm continuation",
+      "model": "Initialization",
+      "split": 2,
+      "n": 707,
+      "positive": 305,
+      "AP": 0.8758121701466848,
+      "ROC_AUC": 0.9173476877905554
+    },
+    {
+      "task": "Root-arm continuation",
+      "model": "TRGD",
+      "split": 2,
+      "n": 707,
+      "positive": 305,
+      "AP": 0.9091197121614121,
+      "ROC_AUC": 0.9341163037272653
+    },
+    {
+      "task": "Temporal identity association",
+      "model": "Geometry only",
+      "split": 2,
+      "n": 5017,
+      "positive": 3490,
+      "AP": 0.897245598621415,
+      "ROC_AUC": 0.8185405771565498
+    },
+    {
+      "task": "Temporal identity association",
+      "model": "Initialization",
+      "split": 2,
+      "n": 5017,
+      "positive": 3490,
+      "AP": 0.9151281481298283,
+      "ROC_AUC": 0.8423122102067279
+    },
+    {
+      "task": "Temporal identity association",
+      "model": "TRGD",
+      "split": 2,
+      "n": 5017,
+      "positive": 3490,
+      "AP": 0.9054167593711991,
+      "ROC_AUC": 0.8381921966212755
+    }
+  ]
+}

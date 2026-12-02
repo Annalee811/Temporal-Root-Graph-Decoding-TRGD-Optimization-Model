@@ -243,6 +243,25 @@ Figures:
 
 Plots read recomputed metrics and predicted images directly. On CPUs supporting BF16, the temporal feature network uses the corresponding convolution path. Pixel-level checks quantify numerical differences across hardware.
 
+## Structural association figures
+
+```bash
+python scripts/plot_structural_learning.py --output outputs/structural_evaluation
+```
+
+This evaluates root-arm continuation and cross-period identity scores on split 2 of the supplied development graph. The comparison includes geometry-only scores, the pretrained initialization, and the selected TRGD weights. It exports precision–recall curves, complete-junction assignments, source checksums, and PDF/SVG/PNG/600-dpi TIFF figures.
+
+For native-grid four-period root-axis examples, first run the sequence pipeline and supply its axis snapshots:
+
+```bash
+python -m rootgraph.cli pipeline --manifest data/sequence/manifest.json --output outputs/sequence
+python scripts/plot_structural_learning.py \
+  --axis-cache outputs/sequence/optimization/cache/axis/root_axis_snapshots.pkl \
+  --output outputs/structural_evaluation
+```
+
+Publication files and captions are in [figures/structural](figures/structural/README.md). These are within-graph development analyses with shared context and auxiliary supervision; they do not measure independent root-instance tracking accuracy.
+
 ## Docker
 
 ```bash
