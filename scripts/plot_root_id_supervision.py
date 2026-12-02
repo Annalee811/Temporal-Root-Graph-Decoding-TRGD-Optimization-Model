@@ -102,14 +102,21 @@ def render(output, score_file):
     ids = sorted(
         set(np.concatenate([ref[t + "_root_id"][box].ravel() for t in cfg["periods"]])) - {-1}
     )
-    palette = {int(r): np.array(plt.get_cmap("tab20")(i)[:3]) * 255 for i, r in enumerate(ids)}
+    colors = np.concatenate([plt.get_cmap("tab20").colors, plt.get_cmap("tab20b").colors])
+    # Reserve neutral gray exclusively for unmatched or missing ownership.
+    colors = colors[np.ptp(colors, axis=1) > 0.05]
+    if len(ids) > len(colors):
+        raise ValueError("The displayed ROI exceeds the distinct-color palette capacity.")
+    palette = {int(r): colors[i] * 255 for i, r in enumerate(ids)}
     fig = plt.figure(figsize=(12, 12), facecolor="white")
     fig.text(0.022, 0.972, "A", weight="bold", size=20)
     fig.text(
         0.54, 0.972, "Root-ID supervision and TRGD ownership", ha="center", weight="bold", size=17
     )
     records, coverage = [], []
-    left, width, gap, height = 0.13, 0.207, 0.014, 0.207
+    left, width, gap = 0.13, 0.207, 0.014
+    height = width * (y1 - y0) / (x1 - x0)
+    row_top, row_step = 0.928, 0.23
     for col, t in enumerate(cfg["periods"]):
         rgb = np.array(Image.open(ROOT / "data/sequence/images" / f"{t}.png"))[box].copy()
         truth = ref[t + "_root_id"][box]
@@ -132,7 +139,9 @@ def render(output, score_file):
         areas = [(int((truth == r).sum()), r) for r in np.unique(truth[support])]
         labels = [r for _, r in sorted(areas, reverse=True)[: cfg["root_id_labels_per_tile"]]]
         for row in range(2):
-            ax = fig.add_axes([left + col * (width + gap), 0.721 - row * 0.23, width, height])
+            ax = fig.add_axes(
+                [left + col * (width + gap), row_top - height - row * row_step, width, height]
+            )
             tile = rgb.copy()
             if row == 0:
                 for r, color in palette.items():
@@ -172,19 +181,33 @@ def render(output, score_file):
                         bbox=dict(facecolor="white", edgecolor="none", alpha=0.86, pad=0.6),
                     )
             if row == 0 and col == 0:
-                ax.plot([18, 118], [475, 475], color="white", lw=2.5)
+                ax.plot([18, 118], [y1 - y0 - 25, y1 - y0 - 25], color="white", lw=2.5)
                 ax.text(
                     68,
-                    460,
+                    y1 - y0 - 40,
                     "100 px",
                     ha="center",
                     size=11,
                     bbox=dict(facecolor="white", edgecolor="none", pad=0.6),
                 )
     fig.text(
-        0.068, 0.824, "Human root-ID\nreference", ha="center", va="center", size=14, weight="bold"
+        0.068,
+        row_top - height / 2,
+        "Human root-ID\nreference",
+        ha="center",
+        va="center",
+        size=14,
+        weight="bold",
     )
-    fig.text(0.068, 0.594, "TRGD\n(latest)", ha="center", va="center", size=14, weight="bold")
+    fig.text(
+        0.068,
+        row_top - height / 2 - row_step,
+        "TRGD\n(latest)",
+        ha="center",
+        va="center",
+        size=14,
+        weight="bold",
+    )
     handles = [
         Line2D(
             [], [], marker="s", linestyle="none", color=palette[r] / 255, label=str(r), markersize=7
@@ -209,8 +232,8 @@ def render(output, score_file):
     fig.legend(
         handles=handles,
         loc="center",
-        bbox_to_anchor=(0.54, 0.455),
-        ncol=9,
+        bbox_to_anchor=(0.54, 0.475),
+        ncol=10,
         fontsize=11,
         frameon=False,
         handlelength=0.7,

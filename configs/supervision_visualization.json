@@ -1,5 +1,5 @@
 {
-  "roi": [410, 135, 910, 635],
+  "roi": [865, 650, 1285, 970],
   "periods": ["T1", "T2", "T3", "T4"],
   "root_id_labels_per_tile": 5,
   "display_domain": "reference-owned pixels only",
