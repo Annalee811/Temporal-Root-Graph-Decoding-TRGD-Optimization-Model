@@ -31,6 +31,10 @@
     "segmentation_initial.pt": {
       "bytes": 50049303,
       "sha256": "6b29ca5d6be4f4e0debd3557784af4b546bfd3f7796caff305263c42b2c210e8"
+    },
+    "trgd_identity_candidate.pt": {
+      "bytes": 532847,
+      "sha256": "6bc7cac22b78335febd2aaa70362541a6e08dd0dce8e64721469be9f641f1b86"
     }
   },
   "matching": {

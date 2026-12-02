@@ -1,0 +1,26 @@
+{
+  "position": "0353-2-B3",
+  "shape": [
+    1108,
+    2541
+  ],
+  "root_id_count": 141,
+  "unknown": -1,
+  "reference_type": "Saved root-identity supervision projected through its original node ownership; junction nodes excluded.",
+  "split_codes": {
+    "train": 0,
+    "validation": 1,
+    "development_holdout": 2,
+    "ignore": -1
+  },
+  "state_codes": {
+    "existing_root": 0,
+    "new_root": 1
+  },
+  "source_sha256": {
+    "node_identity": "ecc36bae6ce6dfafcfc2d00b9634fc20e3f51ac020ee5d821eabee242a33c5f1",
+    "node_ownership": "609bbc40362a6ed6333894a5bcc71d29edf46c0a05846e6eeddab515980c1068",
+    "routing": "c16762adc00b34e49b16f15c9e23c151c776fd66142176347e846953dd402e82"
+  },
+  "limitations": "References cover supervised graph ownership only. They are not newly drawn complete pixel-instance masks or an independent dataset."
+}

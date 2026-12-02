@@ -1,3 +1,4 @@
 # Normalize exported tables while preserving Matplotlib path formatting.
 figures/structural/*.csv text eol=lf
 figures/structural/*.svg whitespace=-blank-at-eol
+results/ownership/*.csv text eol=lf

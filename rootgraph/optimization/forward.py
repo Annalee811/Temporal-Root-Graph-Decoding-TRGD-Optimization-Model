@@ -26,9 +26,10 @@ def main():
     g = dict(np.load(w / "local/data/graph/graph.npz"))
     e = dict(np.load(w / "local/data/graph/extra.npz"))
     fr = np.load(w / "local/data/graph/frames.npz")["frames"].astype(np.float32)
-    ck = torch.load(w / "joint/joint_best.pt", weights_only=False, map_location="cpu")
+    ck = torch.load(w / "joint/joint_best.pt", weights_only=True, map_location="cpu")
     net = TRGDNetwork()
     net.load_state_dict(ck["backbone"])
+    net.relax_native_edges = ck.get("model_options", {}).get("relax_native_edges", False)
     net.native_width = prov["native_width"]
     net.native_height = prov["native_height"]
     net.eval()
@@ -134,13 +135,13 @@ def main():
     )
     tp.update(groups=groups, arms=armsby)
     pickle.dump(tp, open(w / "joint/data/topology.pkl", "wb"))
+    from .core.paths import CONFIG
+
     (w / "joint/decoder_config.json").write_text(
         json.dumps(
             dict(
-                geometry_weight=read_json(ROOT / "configs/optimization.json")["geometry_weight"],
-                assignment_confidence=read_json(ROOT / "configs/optimization.json")[
-                    "junction_assignment_confidence"
-                ],
+                geometry_weight=CONFIG["geometry_weight"],
+                assignment_confidence=CONFIG["junction_assignment_confidence"],
             )
         )
     )

@@ -95,8 +95,12 @@ class TemporalGraph(nn.Module):
             affinity = self.connection(
                 torch.cat([(ident[a] - ident[b]).abs(), ident[a] * ident[b], sym0], 1)
             )[:, 0].sigmoid()
-            affinity = torch.where(
-                attrs[:, 5] > 0.5, torch.ones_like(affinity), 0.05 + 0.95 * affinity
+            affinity = (
+                0.05 + 0.95 * affinity
+                if getattr(self, "relax_native_edges", False)
+                else torch.where(
+                    attrs[:, 5] > 0.5, torch.ones_like(affinity), 0.05 + 0.95 * affinity
+                )
             )
             learned_gates = gates * torch.cat([affinity, affinity[same], affinity.new_ones(len(x))])
             h = layer(h, index, edgeattrs, learned_gates)

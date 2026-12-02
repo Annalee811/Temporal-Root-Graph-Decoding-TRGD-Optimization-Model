@@ -1,0 +1,26 @@
+{
+  "period": "T2",
+  "axis_a": 216,
+  "axis_b": 227,
+  "end_a": 1,
+  "end_b": 0,
+  "distance_px": 5.0,
+  "facing": 0.8768124086713189,
+  "alignment": 0.9907115796044094,
+  "point_a": [
+    663.0,
+    384.0
+  ],
+  "point_b": [
+    659.0,
+    387.0
+  ],
+  "same_root_probability": 0.9608643651008606,
+  "reference_root_id": 8,
+  "crop": [
+    581,
+    305,
+    741,
+    465
+  ]
+}

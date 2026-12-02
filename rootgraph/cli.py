@@ -20,6 +20,9 @@ def main():
             p.add_argument("--segmentation", type=Path, required=True)
         if name == "optimize":
             p.add_argument("--classification", type=Path, required=True)
+            p.add_argument("--checkpoint", type=Path)
+            p.add_argument("--decoder-config", type=Path)
+            p.add_argument("--graph-cache", type=Path)
     p = sub.add_parser("evaluate-segmentation")
     p.add_argument(
         "--manifest", type=Path, default=ROOT / "data/segmentation/validation/manifest.csv"
@@ -39,6 +42,31 @@ def main():
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--epochs", type=int, default=100)
     p.add_argument("--curves", type=Path)
+    p = sub.add_parser("prepare-ownership")
+    p.add_argument("--manifest", type=Path, default=ROOT / "data/sequence/manifest.json")
+    p.add_argument("--segmentation", type=Path, required=True)
+    p.add_argument("--classification", type=Path, required=True)
+    p.add_argument(
+        "--reference", type=Path, default=ROOT / "data/graph/root_ownership_reference.npz"
+    )
+    p.add_argument("--output", type=Path, required=True)
+    p = sub.add_parser("train-ownership")
+    p.add_argument("--dataset", type=Path, required=True)
+    p.add_argument("--groups", type=Path, required=True)
+    p.add_argument("--initial", type=Path, default=ROOT / "weights/trgd_optimizer.pt")
+    p.add_argument("--epochs", type=int, default=100)
+    p.add_argument("--config", type=Path)
+    p.add_argument("--output", type=Path, required=True)
+    p = sub.add_parser("evaluate-ownership")
+    p.add_argument("--predictions", type=Path, required=True)
+    p.add_argument(
+        "--reference", type=Path, default=ROOT / "data/graph/root_ownership_reference.npz"
+    )
+    p.add_argument("--output", type=Path, required=True)
+    p = sub.add_parser("assemble-ownership")
+    p.add_argument("--identity-checkpoint", type=Path, required=True)
+    p.add_argument("--semantic-checkpoint", type=Path, default=ROOT / "weights/trgd_optimizer.pt")
+    p.add_argument("--output", type=Path, required=True)
     p = sub.add_parser("train-classification")
     p.add_argument("--manifest", type=Path, default=ROOT / "data/sequence/manifest.json")
     p.add_argument("--pairs", type=Path, default=ROOT / "data/sequence/training_pairs.csv")
@@ -72,7 +100,15 @@ def main():
     elif a.command == "optimize":
         from .optimization.run import optimize
 
-        optimize(a.manifest, a.segmentation, a.classification, a.output)
+        optimize(
+            a.manifest,
+            a.segmentation,
+            a.classification,
+            a.output,
+            a.checkpoint,
+            a.decoder_config,
+            a.graph_cache,
+        )
     elif a.command == "pipeline":
         from .segmentation.run import segment
         from .temporal.run import classify
@@ -119,6 +155,22 @@ def main():
         from .optimization.training import train
 
         train(a.dataset, a.groups, a.output, a.initial, a.epochs, curves=a.curves)
+    elif a.command == "prepare-ownership":
+        from .optimization.ownership_prepare import prepare
+
+        prepare(a.manifest, a.segmentation, a.classification, a.reference, a.output)
+    elif a.command == "train-ownership":
+        from .optimization.ownership_training import train
+
+        train(a.dataset, a.groups, a.output, a.initial, a.epochs, a.config)
+    elif a.command == "evaluate-ownership":
+        from .optimization.ownership_evaluation import evaluate
+
+        print(json.dumps(evaluate(a.predictions, a.reference, a.output), indent=2))
+    elif a.command == "assemble-ownership":
+        from .optimization.ownership_release import assemble
+
+        assemble(a.identity_checkpoint, a.semantic_checkpoint, a.output)
     else:
         from .weights import ensure_matching_weights
 

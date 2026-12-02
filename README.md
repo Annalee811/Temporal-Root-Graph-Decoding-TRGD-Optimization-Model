@@ -262,15 +262,25 @@ python scripts/plot_structural_learning.py \
 
 Publication files and captions are in [figures/structural](figures/structural/README.md). These are within-graph development analyses with shared context and auxiliary supervision; they do not measure independent root-instance tracking accuracy.
 
+## Root-ownership refinement
+
+The optional identity decoder associates compatible root-axis fragments using learned same-root scores while preserving the exact binary foreground and two-state label maps. The recommended profile retains the existing neural weights; a separately fine-tuned identity candidate is also supplied.
+
+```bash
+python scripts/reproduce_ownership.py --output outputs/ownership_reproduction
+```
+
+See [the ownership report](results/ownership/README.md) for measured comparisons, reference coverage, candidate training and deployment commands. Validation B³ F1 changes from 76.4293% to 76.5899%; the within-graph spatial-holdout change is 74.6536% to 74.6927%. These are small development-set gains, and semantic Dice is unchanged. No additional validation benefit was established for the fine-tuned candidate.
+
 ## Docker
 
 ```bash
-docker build -t rootgraph:1.0 .
+docker build -t rootgraph:1.1 .
 docker run --rm \
   -v "$PWD/outputs:/app/outputs" \
   -v "/path/to/times-new-roman-fonts:/fonts:ro" \
   -e ROOTGRAPH_FONT_DIR=/fonts \
-  rootgraph:1.0 python scripts/reproduce.py --output outputs/reproduction --strict
+  rootgraph:1.1 python scripts/reproduce.py --output outputs/reproduction --strict
 ```
 
 ## Tests

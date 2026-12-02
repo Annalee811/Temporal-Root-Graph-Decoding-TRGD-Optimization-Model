@@ -1,0 +1,5 @@
+{
+  "enable_identity_refinement": true,
+  "fragment_identity_threshold": 0.95,
+  "fragment_max_distance": 12
+}

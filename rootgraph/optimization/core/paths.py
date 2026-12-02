@@ -36,3 +36,5 @@ def csvout(path, rows):
 from ...common import ROOT as PROJECT_ROOT
 
 CONFIG = json.loads((PROJECT_ROOT / "configs/optimization.json").read_text())
+if os.environ.get("ROOTGRAPH_DECODER_CONFIG"):
+    CONFIG.update(json.loads(Path(os.environ["ROOTGRAPH_DECODER_CONFIG"]).read_text()))

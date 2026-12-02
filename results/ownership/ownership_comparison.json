@@ -1,0 +1,264 @@
+{
+  "models": [
+    "TRGD",
+    "Frozen identity decoder",
+    "Fine-tuned identity candidate"
+  ],
+  "metrics": [
+    [
+      {
+        "split": 0,
+        "ownership_precision": 0.9609221353140275,
+        "ownership_recall": 0.6103311979279592,
+        "ownership_B3_F1": 0.7463931474749685,
+        "reference_root_pixels": 303748,
+        "covered_reference_pixels": 296237,
+        "ownership_coverage": 0.975272265167178,
+        "existing_root_Dice": 0.967853090062265,
+        "new_root_Dice": 0.8930480753017724,
+        "macro_Dice": 0.9304505826820187,
+        "semantic_counts": [
+          [
+            245208,
+            5176,
+            11113
+          ],
+          [
+            45019,
+            2574,
+            8209
+          ]
+        ]
+      },
+      {
+        "split": 1,
+        "ownership_precision": 0.976832818775689,
+        "ownership_recall": 0.6338587440903403,
+        "ownership_B3_F1": 0.7642925194586822,
+        "reference_root_pixels": 26814,
+        "covered_reference_pixels": 25852,
+        "ownership_coverage": 0.9641232192138435,
+        "existing_root_Dice": 0.9535609852802697,
+        "new_root_Dice": 0.863548010885059,
+        "macro_Dice": 0.9085544980826643,
+        "semantic_counts": [
+          [
+            19240,
+            646,
+            1228
+          ],
+          [
+            3332,
+            76,
+            977
+          ]
+        ]
+      },
+      {
+        "split": 2,
+        "ownership_precision": 0.9520931601720759,
+        "ownership_recall": 0.6148423421255348,
+        "ownership_B3_F1": 0.7465362996802533,
+        "reference_root_pixels": 87371,
+        "covered_reference_pixels": 85457,
+        "ownership_coverage": 0.9780934177244166,
+        "existing_root_Dice": 0.9596523392408501,
+        "new_root_Dice": 0.8305624611559975,
+        "macro_Dice": 0.8951074001984238,
+        "semantic_counts": [
+          [
+            70664,
+            2192,
+            3750
+          ],
+          [
+            10691,
+            1594,
+            2768
+          ]
+        ]
+      }
+    ],
+    [
+      {
+        "split": 0,
+        "ownership_precision": 0.960922009688965,
+        "ownership_recall": 0.6129078733253019,
+        "ownership_B3_F1": 0.7483286732793331,
+        "reference_root_pixels": 303748,
+        "covered_reference_pixels": 296237,
+        "ownership_coverage": 0.975272265167178,
+        "existing_root_Dice": 0.967853090062265,
+        "new_root_Dice": 0.8930480753017724,
+        "macro_Dice": 0.9304505826820187,
+        "semantic_counts": [
+          [
+            245208,
+            5176,
+            11113
+          ],
+          [
+            45019,
+            2574,
+            8209
+          ]
+        ]
+      },
+      {
+        "split": 1,
+        "ownership_precision": 0.976832818775689,
+        "ownership_recall": 0.6357210351183226,
+        "ownership_B3_F1": 0.7658992666281697,
+        "reference_root_pixels": 26814,
+        "covered_reference_pixels": 25852,
+        "ownership_coverage": 0.9641232192138435,
+        "existing_root_Dice": 0.9535609852802697,
+        "new_root_Dice": 0.863548010885059,
+        "macro_Dice": 0.9085544980826643,
+        "semantic_counts": [
+          [
+            19240,
+            646,
+            1228
+          ],
+          [
+            3332,
+            76,
+            977
+          ]
+        ]
+      },
+      {
+        "split": 2,
+        "ownership_precision": 0.9520931601720759,
+        "ownership_recall": 0.6153851705563086,
+        "ownership_B3_F1": 0.7469266173129984,
+        "reference_root_pixels": 87371,
+        "covered_reference_pixels": 85457,
+        "ownership_coverage": 0.9780934177244166,
+        "existing_root_Dice": 0.9596523392408501,
+        "new_root_Dice": 0.8305624611559975,
+        "macro_Dice": 0.8951074001984238,
+        "semantic_counts": [
+          [
+            70664,
+            2192,
+            3750
+          ],
+          [
+            10691,
+            1594,
+            2768
+          ]
+        ]
+      }
+    ],
+    [
+      {
+        "split": 0,
+        "ownership_precision": 0.9609220580122987,
+        "ownership_recall": 0.6119046324057276,
+        "ownership_B3_F1": 0.7475640823361127,
+        "reference_root_pixels": 303748,
+        "covered_reference_pixels": 296237,
+        "ownership_coverage": 0.975272265167178,
+        "existing_root_Dice": 0.967853090062265,
+        "new_root_Dice": 0.8930480753017724,
+        "macro_Dice": 0.9304505826820187,
+        "semantic_counts": [
+          [
+            245208,
+            5176,
+            11113
+          ],
+          [
+            45019,
+            2574,
+            8209
+          ]
+        ]
+      },
+      {
+        "split": 1,
+        "ownership_precision": 0.976832818775689,
+        "ownership_recall": 0.6357210351183226,
+        "ownership_B3_F1": 0.7658992666281697,
+        "reference_root_pixels": 26814,
+        "covered_reference_pixels": 25852,
+        "ownership_coverage": 0.9641232192138435,
+        "existing_root_Dice": 0.9535609852802697,
+        "new_root_Dice": 0.863548010885059,
+        "macro_Dice": 0.9085544980826643,
+        "semantic_counts": [
+          [
+            19240,
+            646,
+            1228
+          ],
+          [
+            3332,
+            76,
+            977
+          ]
+        ]
+      },
+      {
+        "split": 2,
+        "ownership_precision": 0.9520931601720759,
+        "ownership_recall": 0.6148423421255348,
+        "ownership_B3_F1": 0.7465362996802533,
+        "reference_root_pixels": 87371,
+        "covered_reference_pixels": 85457,
+        "ownership_coverage": 0.9780934177244166,
+        "existing_root_Dice": 0.9596523392408501,
+        "new_root_Dice": 0.8305624611559975,
+        "macro_Dice": 0.8951074001984238,
+        "semantic_counts": [
+          [
+            70664,
+            2192,
+            3750
+          ],
+          [
+            10691,
+            1594,
+            2768
+          ]
+        ]
+      }
+    ]
+  ],
+  "semantic_pixel_differences": {
+    "Frozen identity decoder": {
+      "T1": 0,
+      "T2": 0,
+      "T3": 0,
+      "T4": 0
+    },
+    "Fine-tuned identity candidate": {
+      "T1": 0,
+      "T2": 0,
+      "T3": 0,
+      "T4": 0
+    }
+  },
+  "selection": {
+    "recommended_checkpoint": "weights/trgd_optimizer.pt",
+    "recommended_profile": "configs/ownership_release.json",
+    "candidate_checkpoint": "identity candidate",
+    "candidate_training_epochs": 100,
+    "candidate_selected_epoch": 32,
+    "rule": "Validation ownership B3 F1 with preserved precision and identical semantic pixels; equivalent validation results prefer the smaller frozen model.",
+    "confidence_threshold": 0.95,
+    "maximum_endpoint_gap_px": 12
+  },
+  "scope": "One development sequence, supervised-ownership regions only; shared graph context; not independent instance or trajectory validation.",
+  "reference_type": "Known root IDs transferred through saved supervised node ownership, with junction cores and unassigned nodes ignored.",
+  "source_sha256": {
+    "weights/trgd_optimizer.pt": "721e6c55e9522dfab54912bc70eee64e2460f364f7fbfba9c88e4996ad0d152a",
+    "weights/trgd_identity_candidate.pt": "6bc7cac22b78335febd2aaa70362541a6e08dd0dce8e64721469be9f641f1b86",
+    "data/graph/root_ownership_reference.npz": "34956d047c0ef7322e3ef942b3f47d917532cba55dd616760befa8173136ff1e",
+    "configs/ownership_release.json": "ffa53e132d02ca1b95b46892a8944c82f84e81fb84afa98bcde9236bbabde236",
+    "evaluated_identity_candidate": "6bc7cac22b78335febd2aaa70362541a6e08dd0dce8e64721469be9f641f1b86"
+  }
+}

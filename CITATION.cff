@@ -5,5 +5,5 @@ type: software
 authors:
   - name: "Annalee811"
 repository-code: "https://github.com/Annalee811/Temporal-Root-Graph-Decoding-TRGD-Optimization-Model"
-version: 1.0.0
+version: 1.1.0
 license: MIT

@@ -1,0 +1,20 @@
+{
+  "seed": 20261203,
+  "epochs": 100,
+  "threads": 2,
+  "backbone_learning_rate": 1e-05,
+  "pair_learning_rate": 0.0001,
+  "minimum_learning_rate": 3e-06,
+  "weight_decay": 0.0005,
+  "ranking_weight": 0.75,
+  "identity_weight": 0.8,
+  "contrastive_weight": 0.1,
+  "path_weight": 0.1,
+  "state_weight": 0.1,
+  "chronology_weight": 0.1,
+  "distillation_weight": 0.1,
+  "contrastive_temperature": 0.15,
+  "geometry_weight": 2.0,
+  "relax_native_edges": false,
+  "selection": "validation: 0.5 junction accuracy + 0.25 arm AP + 0.25 temporal AP"
+}
