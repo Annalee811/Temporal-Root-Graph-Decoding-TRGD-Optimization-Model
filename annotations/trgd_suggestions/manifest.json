@@ -1,0 +1,3037 @@
+{
+  "kind": "trgd_prediction_derived_annotation_candidates",
+  "version": 1,
+  "position": "0353-2-B3",
+  "periods": [
+    {
+      "period": "T1",
+      "shape": [
+        1108,
+        2541
+      ],
+      "original_reference_key": "T1_root_id",
+      "source_prediction_sha256": "9be6e49cf3345e8599117412601e0e693920c19f6f885a5be8a5cca3264ef8c7",
+      "rgb_sha256": "d8541ef348263d9551d0526b56e84839960a3aedc2d61cf2ebc0df11036f0d5d",
+      "source_temporal_sha256": "ee056bd58d6a5600fc421af4dd2f67fb078a1a0d3f807c2529a911ce79d85f7c",
+      "display_mapping": [
+        {
+          "predicted_local_id": 4,
+          "reference_id": 0,
+          "intersection_px": 1646,
+          "display_IoU": 0.5668044077134986
+        },
+        {
+          "predicted_local_id": 18,
+          "reference_id": 1,
+          "intersection_px": 872,
+          "display_IoU": 0.43125618199802174
+        },
+        {
+          "predicted_local_id": 1,
+          "reference_id": 2,
+          "intersection_px": 264,
+          "display_IoU": 0.5689655172413793
+        },
+        {
+          "predicted_local_id": 2,
+          "reference_id": 3,
+          "intersection_px": 404,
+          "display_IoU": 0.9901960784313726
+        },
+        {
+          "predicted_local_id": 7,
+          "reference_id": 4,
+          "intersection_px": 247,
+          "display_IoU": 0.4881422924901186
+        },
+        {
+          "predicted_local_id": 3,
+          "reference_id": 5,
+          "intersection_px": 553,
+          "display_IoU": 0.9501718213058419
+        },
+        {
+          "predicted_local_id": 22,
+          "reference_id": 6,
+          "intersection_px": 591,
+          "display_IoU": 0.5765853658536585
+        },
+        {
+          "predicted_local_id": 35,
+          "reference_id": 7,
+          "intersection_px": 1052,
+          "display_IoU": 0.8048967100229534
+        },
+        {
+          "predicted_local_id": 24,
+          "reference_id": 8,
+          "intersection_px": 4454,
+          "display_IoU": 0.824356838793263
+        },
+        {
+          "predicted_local_id": 94,
+          "reference_id": 9,
+          "intersection_px": 1679,
+          "display_IoU": 0.3526570048309179
+        },
+        {
+          "predicted_local_id": 38,
+          "reference_id": 10,
+          "intersection_px": 273,
+          "display_IoU": 0.9612676056338029
+        },
+        {
+          "predicted_local_id": 40,
+          "reference_id": 11,
+          "intersection_px": 679,
+          "display_IoU": 0.6585838991270611
+        },
+        {
+          "predicted_local_id": 48,
+          "reference_id": 12,
+          "intersection_px": 557,
+          "display_IoU": 0.6021621621621621
+        },
+        {
+          "predicted_local_id": 47,
+          "reference_id": 13,
+          "intersection_px": 604,
+          "display_IoU": 0.993421052631579
+        },
+        {
+          "predicted_local_id": 55,
+          "reference_id": 14,
+          "intersection_px": 1031,
+          "display_IoU": 0.9608574091332712
+        },
+        {
+          "predicted_local_id": 56,
+          "reference_id": 15,
+          "intersection_px": 231,
+          "display_IoU": 0.9390243902439024
+        },
+        {
+          "predicted_local_id": 58,
+          "reference_id": 16,
+          "intersection_px": 203,
+          "display_IoU": 0.5075
+        },
+        {
+          "predicted_local_id": 60,
+          "reference_id": 17,
+          "intersection_px": 187,
+          "display_IoU": 0.9894179894179894
+        },
+        {
+          "predicted_local_id": 65,
+          "reference_id": 18,
+          "intersection_px": 521,
+          "display_IoU": 0.3867854491462509
+        },
+        {
+          "predicted_local_id": 69,
+          "reference_id": 19,
+          "intersection_px": 555,
+          "display_IoU": 0.947098976109215
+        },
+        {
+          "predicted_local_id": 71,
+          "reference_id": 20,
+          "intersection_px": 118,
+          "display_IoU": 1.0
+        },
+        {
+          "predicted_local_id": 83,
+          "reference_id": 21,
+          "intersection_px": 795,
+          "display_IoU": 0.979064039408867
+        },
+        {
+          "predicted_local_id": 88,
+          "reference_id": 22,
+          "intersection_px": 617,
+          "display_IoU": 0.982484076433121
+        },
+        {
+          "predicted_local_id": 78,
+          "reference_id": 23,
+          "intersection_px": 397,
+          "display_IoU": 0.546831955922865
+        },
+        {
+          "predicted_local_id": 138,
+          "reference_id": 24,
+          "intersection_px": 749,
+          "display_IoU": 0.3595775324051848
+        },
+        {
+          "predicted_local_id": 91,
+          "reference_id": 25,
+          "intersection_px": 608,
+          "display_IoU": 0.9806451612903225
+        },
+        {
+          "predicted_local_id": 93,
+          "reference_id": 26,
+          "intersection_px": 210,
+          "display_IoU": 0.9767441860465116
+        },
+        {
+          "predicted_local_id": 100,
+          "reference_id": 27,
+          "intersection_px": 1483,
+          "display_IoU": 0.7280314187530682
+        },
+        {
+          "predicted_local_id": 416,
+          "reference_id": 28,
+          "intersection_px": 503,
+          "display_IoU": 0.6194581280788177
+        },
+        {
+          "predicted_local_id": 103,
+          "reference_id": 29,
+          "intersection_px": 588,
+          "display_IoU": 0.9702970297029703
+        },
+        {
+          "predicted_local_id": 109,
+          "reference_id": 30,
+          "intersection_px": 373,
+          "display_IoU": 0.961340206185567
+        },
+        {
+          "predicted_local_id": 115,
+          "reference_id": 31,
+          "intersection_px": 1541,
+          "display_IoU": 0.976552598225602
+        },
+        {
+          "predicted_local_id": 174,
+          "reference_id": 32,
+          "intersection_px": 303,
+          "display_IoU": 0.5838150289017341
+        },
+        {
+          "predicted_local_id": 152,
+          "reference_id": 33,
+          "intersection_px": 466,
+          "display_IoU": 0.8006872852233677
+        },
+        {
+          "predicted_local_id": 187,
+          "reference_id": 34,
+          "intersection_px": 420,
+          "display_IoU": 0.572987721691678
+        },
+        {
+          "predicted_local_id": 147,
+          "reference_id": 35,
+          "intersection_px": 849,
+          "display_IoU": 0.8654434250764526
+        },
+        {
+          "predicted_local_id": 146,
+          "reference_id": 36,
+          "intersection_px": 229,
+          "display_IoU": 0.8875968992248062
+        },
+        {
+          "predicted_local_id": 150,
+          "reference_id": 37,
+          "intersection_px": 267,
+          "display_IoU": 0.19851301115241635
+        },
+        {
+          "predicted_local_id": 160,
+          "reference_id": 38,
+          "intersection_px": 339,
+          "display_IoU": 0.9970588235294118
+        },
+        {
+          "predicted_local_id": 225,
+          "reference_id": 39,
+          "intersection_px": 584,
+          "display_IoU": 0.671264367816092
+        },
+        {
+          "predicted_local_id": 247,
+          "reference_id": 40,
+          "intersection_px": 1393,
+          "display_IoU": 0.7905788876276958
+        },
+        {
+          "predicted_local_id": 253,
+          "reference_id": 41,
+          "intersection_px": 460,
+          "display_IoU": 0.9663865546218487
+        },
+        {
+          "predicted_local_id": 257,
+          "reference_id": 42,
+          "intersection_px": 236,
+          "display_IoU": 0.9291338582677166
+        },
+        {
+          "predicted_local_id": 271,
+          "reference_id": 43,
+          "intersection_px": 277,
+          "display_IoU": 0.4743150684931507
+        },
+        {
+          "predicted_local_id": 272,
+          "reference_id": 44,
+          "intersection_px": 1173,
+          "display_IoU": 0.6615905245346869
+        },
+        {
+          "predicted_local_id": 313,
+          "reference_id": 45,
+          "intersection_px": 1408,
+          "display_IoU": 0.64
+        },
+        {
+          "predicted_local_id": 275,
+          "reference_id": 46,
+          "intersection_px": 1581,
+          "display_IoU": 0.9467065868263473
+        },
+        {
+          "predicted_local_id": 281,
+          "reference_id": 47,
+          "intersection_px": 729,
+          "display_IoU": 0.4516728624535316
+        },
+        {
+          "predicted_local_id": 279,
+          "reference_id": 48,
+          "intersection_px": 2640,
+          "display_IoU": 0.9365023057821923
+        },
+        {
+          "predicted_local_id": 300,
+          "reference_id": 49,
+          "intersection_px": 357,
+          "display_IoU": 0.8113636363636364
+        },
+        {
+          "predicted_local_id": 305,
+          "reference_id": 50,
+          "intersection_px": 951,
+          "display_IoU": 0.3584621183565775
+        },
+        {
+          "predicted_local_id": 365,
+          "reference_id": 51,
+          "intersection_px": 442,
+          "display_IoU": 0.6927899686520376
+        },
+        {
+          "predicted_local_id": 309,
+          "reference_id": 52,
+          "intersection_px": 591,
+          "display_IoU": 0.9609756097560975
+        },
+        {
+          "predicted_local_id": 322,
+          "reference_id": 53,
+          "intersection_px": 372,
+          "display_IoU": 0.6492146596858639
+        },
+        {
+          "predicted_local_id": 201,
+          "reference_id": 54,
+          "intersection_px": 2902,
+          "display_IoU": 0.8151685393258427
+        },
+        {
+          "predicted_local_id": 339,
+          "reference_id": 55,
+          "intersection_px": 552,
+          "display_IoU": 0.9387755102040817
+        },
+        {
+          "predicted_local_id": 344,
+          "reference_id": 56,
+          "intersection_px": 320,
+          "display_IoU": 0.851063829787234
+        },
+        {
+          "predicted_local_id": 182,
+          "reference_id": 57,
+          "intersection_px": 824,
+          "display_IoU": 0.2836488812392427
+        },
+        {
+          "predicted_local_id": 353,
+          "reference_id": 58,
+          "intersection_px": 846,
+          "display_IoU": 0.8528225806451613
+        },
+        {
+          "predicted_local_id": 355,
+          "reference_id": 59,
+          "intersection_px": 658,
+          "display_IoU": 0.9591836734693877
+        },
+        {
+          "predicted_local_id": 364,
+          "reference_id": 61,
+          "intersection_px": 362,
+          "display_IoU": 0.7718550106609808
+        },
+        {
+          "predicted_local_id": 359,
+          "reference_id": 62,
+          "intersection_px": 551,
+          "display_IoU": 0.9483648881239243
+        },
+        {
+          "predicted_local_id": 371,
+          "reference_id": 63,
+          "intersection_px": 167,
+          "display_IoU": 0.9329608938547486
+        },
+        {
+          "predicted_local_id": 374,
+          "reference_id": 64,
+          "intersection_px": 178,
+          "display_IoU": 0.9621621621621622
+        },
+        {
+          "predicted_local_id": 372,
+          "reference_id": 65,
+          "intersection_px": 396,
+          "display_IoU": 0.9924812030075187
+        },
+        {
+          "predicted_local_id": 377,
+          "reference_id": 66,
+          "intersection_px": 474,
+          "display_IoU": 0.983402489626556
+        },
+        {
+          "predicted_local_id": 378,
+          "reference_id": 67,
+          "intersection_px": 50,
+          "display_IoU": 0.46296296296296297
+        },
+        {
+          "predicted_local_id": 369,
+          "reference_id": 68,
+          "intersection_px": 113,
+          "display_IoU": 0.5885416666666666
+        },
+        {
+          "predicted_local_id": 384,
+          "reference_id": 69,
+          "intersection_px": 80,
+          "display_IoU": 1.0
+        },
+        {
+          "predicted_local_id": 386,
+          "reference_id": 70,
+          "intersection_px": 181,
+          "display_IoU": 0.9783783783783784
+        },
+        {
+          "predicted_local_id": 394,
+          "reference_id": 71,
+          "intersection_px": 332,
+          "display_IoU": 0.9736070381231672
+        },
+        {
+          "predicted_local_id": 409,
+          "reference_id": 72,
+          "intersection_px": 248,
+          "display_IoU": 0.9185185185185185
+        },
+        {
+          "predicted_local_id": 412,
+          "reference_id": 73,
+          "intersection_px": 104,
+          "display_IoU": 0.9904761904761905
+        },
+        {
+          "predicted_local_id": 415,
+          "reference_id": 74,
+          "intersection_px": 134,
+          "display_IoU": 0.9305555555555556
+        },
+        {
+          "predicted_local_id": 358,
+          "reference_id": 75,
+          "intersection_px": 1244,
+          "display_IoU": 0.9395770392749244
+        },
+        {
+          "predicted_local_id": 425,
+          "reference_id": 76,
+          "intersection_px": 131,
+          "display_IoU": 0.903448275862069
+        },
+        {
+          "predicted_local_id": 439,
+          "reference_id": 77,
+          "intersection_px": 202,
+          "display_IoU": 0.957345971563981
+        },
+        {
+          "predicted_local_id": 414,
+          "reference_id": 128,
+          "intersection_px": 1862,
+          "display_IoU": 0.6840558412931668
+        },
+        {
+          "predicted_local_id": 84,
+          "reference_id": 129,
+          "intersection_px": 479,
+          "display_IoU": 0.8160136286201022
+        },
+        {
+          "predicted_local_id": 105,
+          "reference_id": 130,
+          "intersection_px": 1721,
+          "display_IoU": 0.9625279642058165
+        },
+        {
+          "predicted_local_id": 177,
+          "reference_id": 131,
+          "intersection_px": 910,
+          "display_IoU": 0.7350565428109854
+        },
+        {
+          "predicted_local_id": 112,
+          "reference_id": 134,
+          "intersection_px": 805,
+          "display_IoU": 0.8846153846153846
+        },
+        {
+          "predicted_local_id": 333,
+          "reference_id": 135,
+          "intersection_px": 558,
+          "display_IoU": 0.2653352353780314
+        },
+        {
+          "predicted_local_id": 186,
+          "reference_id": 136,
+          "intersection_px": 257,
+          "display_IoU": 0.8237179487179487
+        },
+        {
+          "predicted_local_id": 286,
+          "reference_id": 137,
+          "intersection_px": 2136,
+          "display_IoU": 0.9757880310644129
+        },
+        {
+          "predicted_local_id": 348,
+          "reference_id": 140,
+          "intersection_px": 746,
+          "display_IoU": 0.7263875365141188
+        }
+      ],
+      "difference_counts": {
+        "0": 2703411,
+        "1": 61175,
+        "2": 21402,
+        "3": 2542,
+        "4": 26898
+      }
+    },
+    {
+      "period": "T2",
+      "shape": [
+        1108,
+        2541
+      ],
+      "original_reference_key": "T2_root_id",
+      "source_prediction_sha256": "6a34c505189b5e6e88f83aa80c2a060c79cf716ea32bc79aa91a00892f8c9b19",
+      "rgb_sha256": "700d6deb14c4bdad6fd2f96eec839d791261ed3c829cbe7d827784b3b0673293",
+      "source_temporal_sha256": "75085bf9d85fbb10b4b7f0891a7ca382af296a28d36eb6a3ac4a0d2b1877f487",
+      "display_mapping": [
+        {
+          "predicted_local_id": 49,
+          "reference_id": 0,
+          "intersection_px": 2037,
+          "display_IoU": 0.6749502982107356
+        },
+        {
+          "predicted_local_id": 29,
+          "reference_id": 1,
+          "intersection_px": 914,
+          "display_IoU": 0.4371114299378288
+        },
+        {
+          "predicted_local_id": 1,
+          "reference_id": 2,
+          "intersection_px": 704,
+          "display_IoU": 0.9915492957746479
+        },
+        {
+          "predicted_local_id": 3,
+          "reference_id": 3,
+          "intersection_px": 420,
+          "display_IoU": 0.963302752293578
+        },
+        {
+          "predicted_local_id": 41,
+          "reference_id": 4,
+          "intersection_px": 748,
+          "display_IoU": 0.37103174603174605
+        },
+        {
+          "predicted_local_id": 5,
+          "reference_id": 5,
+          "intersection_px": 527,
+          "display_IoU": 0.9795539033457249
+        },
+        {
+          "predicted_local_id": 37,
+          "reference_id": 6,
+          "intersection_px": 607,
+          "display_IoU": 0.6409714889123548
+        },
+        {
+          "predicted_local_id": 36,
+          "reference_id": 7,
+          "intersection_px": 1271,
+          "display_IoU": 0.9325018341892883
+        },
+        {
+          "predicted_local_id": 60,
+          "reference_id": 8,
+          "intersection_px": 1754,
+          "display_IoU": 0.3910813823857302
+        },
+        {
+          "predicted_local_id": 46,
+          "reference_id": 9,
+          "intersection_px": 2764,
+          "display_IoU": 0.7699164345403899
+        },
+        {
+          "predicted_local_id": 61,
+          "reference_id": 10,
+          "intersection_px": 276,
+          "display_IoU": 0.8141592920353983
+        },
+        {
+          "predicted_local_id": 58,
+          "reference_id": 11,
+          "intersection_px": 661,
+          "display_IoU": 0.8813333333333333
+        },
+        {
+          "predicted_local_id": 66,
+          "reference_id": 12,
+          "intersection_px": 736,
+          "display_IoU": 0.587390263367917
+        },
+        {
+          "predicted_local_id": 108,
+          "reference_id": 13,
+          "intersection_px": 371,
+          "display_IoU": 0.62248322147651
+        },
+        {
+          "predicted_local_id": 83,
+          "reference_id": 14,
+          "intersection_px": 1174,
+          "display_IoU": 0.9767054908485857
+        },
+        {
+          "predicted_local_id": 90,
+          "reference_id": 15,
+          "intersection_px": 208,
+          "display_IoU": 0.9904761904761905
+        },
+        {
+          "predicted_local_id": 103,
+          "reference_id": 16,
+          "intersection_px": 153,
+          "display_IoU": 0.9807692307692307
+        },
+        {
+          "predicted_local_id": 97,
+          "reference_id": 17,
+          "intersection_px": 225,
+          "display_IoU": 0.9868421052631579
+        },
+        {
+          "predicted_local_id": 245,
+          "reference_id": 18,
+          "intersection_px": 189,
+          "display_IoU": 0.25679347826086957
+        },
+        {
+          "predicted_local_id": 117,
+          "reference_id": 19,
+          "intersection_px": 586,
+          "display_IoU": 0.9512987012987013
+        },
+        {
+          "predicted_local_id": 126,
+          "reference_id": 21,
+          "intersection_px": 696,
+          "display_IoU": 0.9734265734265735
+        },
+        {
+          "predicted_local_id": 137,
+          "reference_id": 22,
+          "intersection_px": 682,
+          "display_IoU": 0.9756795422031473
+        },
+        {
+          "predicted_local_id": 224,
+          "reference_id": 24,
+          "intersection_px": 1197,
+          "display_IoU": 0.4556528359345261
+        },
+        {
+          "predicted_local_id": 143,
+          "reference_id": 25,
+          "intersection_px": 618,
+          "display_IoU": 0.9732283464566929
+        },
+        {
+          "predicted_local_id": 148,
+          "reference_id": 26,
+          "intersection_px": 238,
+          "display_IoU": 0.9558232931726908
+        },
+        {
+          "predicted_local_id": 155,
+          "reference_id": 27,
+          "intersection_px": 875,
+          "display_IoU": 0.43082225504677496
+        },
+        {
+          "predicted_local_id": 635,
+          "reference_id": 28,
+          "intersection_px": 479,
+          "display_IoU": 0.6403743315508021
+        },
+        {
+          "predicted_local_id": 160,
+          "reference_id": 29,
+          "intersection_px": 573,
+          "display_IoU": 0.9534109816971714
+        },
+        {
+          "predicted_local_id": 178,
+          "reference_id": 30,
+          "intersection_px": 365,
+          "display_IoU": 0.989159891598916
+        },
+        {
+          "predicted_local_id": 199,
+          "reference_id": 31,
+          "intersection_px": 1513,
+          "display_IoU": 0.9888888888888889
+        },
+        {
+          "predicted_local_id": 223,
+          "reference_id": 32,
+          "intersection_px": 467,
+          "display_IoU": 0.9873150105708245
+        },
+        {
+          "predicted_local_id": 240,
+          "reference_id": 33,
+          "intersection_px": 374,
+          "display_IoU": 0.36774827925270404
+        },
+        {
+          "predicted_local_id": 222,
+          "reference_id": 34,
+          "intersection_px": 633,
+          "display_IoU": 0.9461883408071748
+        },
+        {
+          "predicted_local_id": 228,
+          "reference_id": 35,
+          "intersection_px": 899,
+          "display_IoU": 0.9604700854700855
+        },
+        {
+          "predicted_local_id": 229,
+          "reference_id": 36,
+          "intersection_px": 408,
+          "display_IoU": 0.75
+        },
+        {
+          "predicted_local_id": 232,
+          "reference_id": 37,
+          "intersection_px": 399,
+          "display_IoU": 0.38513513513513514
+        },
+        {
+          "predicted_local_id": 264,
+          "reference_id": 38,
+          "intersection_px": 240,
+          "display_IoU": 0.8602150537634409
+        },
+        {
+          "predicted_local_id": 300,
+          "reference_id": 39,
+          "intersection_px": 593,
+          "display_IoU": 0.598989898989899
+        },
+        {
+          "predicted_local_id": 334,
+          "reference_id": 40,
+          "intersection_px": 1068,
+          "display_IoU": 0.6666666666666666
+        },
+        {
+          "predicted_local_id": 343,
+          "reference_id": 41,
+          "intersection_px": 522,
+          "display_IoU": 0.9613259668508287
+        },
+        {
+          "predicted_local_id": 362,
+          "reference_id": 42,
+          "intersection_px": 240,
+          "display_IoU": 0.8391608391608392
+        },
+        {
+          "predicted_local_id": 391,
+          "reference_id": 43,
+          "intersection_px": 436,
+          "display_IoU": 0.6468842729970327
+        },
+        {
+          "predicted_local_id": 387,
+          "reference_id": 44,
+          "intersection_px": 1824,
+          "display_IoU": 0.9620253164556962
+        },
+        {
+          "predicted_local_id": 395,
+          "reference_id": 45,
+          "intersection_px": 2005,
+          "display_IoU": 0.8385612714345462
+        },
+        {
+          "predicted_local_id": 411,
+          "reference_id": 46,
+          "intersection_px": 1336,
+          "display_IoU": 0.943502824858757
+        },
+        {
+          "predicted_local_id": 434,
+          "reference_id": 47,
+          "intersection_px": 1068,
+          "display_IoU": 0.48043184885290147
+        },
+        {
+          "predicted_local_id": 415,
+          "reference_id": 48,
+          "intersection_px": 1905,
+          "display_IoU": 0.8489304812834224
+        },
+        {
+          "predicted_local_id": 431,
+          "reference_id": 49,
+          "intersection_px": 1298,
+          "display_IoU": 0.8230818008877616
+        },
+        {
+          "predicted_local_id": 455,
+          "reference_id": 50,
+          "intersection_px": 1364,
+          "display_IoU": 0.9646393210749646
+        },
+        {
+          "predicted_local_id": 553,
+          "reference_id": 51,
+          "intersection_px": 423,
+          "display_IoU": 0.4684385382059801
+        },
+        {
+          "predicted_local_id": 508,
+          "reference_id": 52,
+          "intersection_px": 309,
+          "display_IoU": 0.2736935341009743
+        },
+        {
+          "predicted_local_id": 538,
+          "reference_id": 53,
+          "intersection_px": 228,
+          "display_IoU": 0.4532803180914513
+        },
+        {
+          "predicted_local_id": 290,
+          "reference_id": 54,
+          "intersection_px": 2274,
+          "display_IoU": 0.8098290598290598
+        },
+        {
+          "predicted_local_id": 485,
+          "reference_id": 55,
+          "intersection_px": 232,
+          "display_IoU": 0.5395348837209303
+        },
+        {
+          "predicted_local_id": 511,
+          "reference_id": 56,
+          "intersection_px": 336,
+          "display_IoU": 0.9545454545454546
+        },
+        {
+          "predicted_local_id": 262,
+          "reference_id": 57,
+          "intersection_px": 562,
+          "display_IoU": 0.27863163113534956
+        },
+        {
+          "predicted_local_id": 581,
+          "reference_id": 58,
+          "intersection_px": 455,
+          "display_IoU": 0.49564270152505446
+        },
+        {
+          "predicted_local_id": 536,
+          "reference_id": 59,
+          "intersection_px": 694,
+          "display_IoU": 0.8422330097087378
+        },
+        {
+          "predicted_local_id": 554,
+          "reference_id": 61,
+          "intersection_px": 190,
+          "display_IoU": 0.2954898911353033
+        },
+        {
+          "predicted_local_id": 583,
+          "reference_id": 62,
+          "intersection_px": 320,
+          "display_IoU": 0.5828779599271403
+        },
+        {
+          "predicted_local_id": 568,
+          "reference_id": 63,
+          "intersection_px": 160,
+          "display_IoU": 1.0
+        },
+        {
+          "predicted_local_id": 571,
+          "reference_id": 64,
+          "intersection_px": 186,
+          "display_IoU": 0.9489795918367347
+        },
+        {
+          "predicted_local_id": 588,
+          "reference_id": 65,
+          "intersection_px": 349,
+          "display_IoU": 0.5201192250372578
+        },
+        {
+          "predicted_local_id": 633,
+          "reference_id": 66,
+          "intersection_px": 277,
+          "display_IoU": 0.39571428571428574
+        },
+        {
+          "predicted_local_id": 527,
+          "reference_id": 69,
+          "intersection_px": 266,
+          "display_IoU": 0.2808870116156283
+        },
+        {
+          "predicted_local_id": 595,
+          "reference_id": 70,
+          "intersection_px": 128,
+          "display_IoU": 0.4980544747081712
+        },
+        {
+          "predicted_local_id": 532,
+          "reference_id": 71,
+          "intersection_px": 426,
+          "display_IoU": 0.6513761467889908
+        },
+        {
+          "predicted_local_id": 592,
+          "reference_id": 72,
+          "intersection_px": 344,
+          "display_IoU": 0.38011049723756907
+        },
+        {
+          "predicted_local_id": 640,
+          "reference_id": 73,
+          "intersection_px": 74,
+          "display_IoU": 0.9866666666666667
+        },
+        {
+          "predicted_local_id": 643,
+          "reference_id": 74,
+          "intersection_px": 111,
+          "display_IoU": 0.9652173913043478
+        },
+        {
+          "predicted_local_id": 543,
+          "reference_id": 75,
+          "intersection_px": 723,
+          "display_IoU": 0.5171673819742489
+        },
+        {
+          "predicted_local_id": 656,
+          "reference_id": 76,
+          "intersection_px": 131,
+          "display_IoU": 0.38529411764705884
+        },
+        {
+          "predicted_local_id": 665,
+          "reference_id": 77,
+          "intersection_px": 288,
+          "display_IoU": 0.9536423841059603
+        },
+        {
+          "predicted_local_id": 7,
+          "reference_id": 78,
+          "intersection_px": 1185,
+          "display_IoU": 0.8039348710990502
+        },
+        {
+          "predicted_local_id": 8,
+          "reference_id": 79,
+          "intersection_px": 467,
+          "display_IoU": 0.912109375
+        },
+        {
+          "predicted_local_id": 26,
+          "reference_id": 80,
+          "intersection_px": 1220,
+          "display_IoU": 0.950896336710834
+        },
+        {
+          "predicted_local_id": 85,
+          "reference_id": 81,
+          "intersection_px": 743,
+          "display_IoU": 0.9674479166666666
+        },
+        {
+          "predicted_local_id": 129,
+          "reference_id": 82,
+          "intersection_px": 374,
+          "display_IoU": 0.9790575916230366
+        },
+        {
+          "predicted_local_id": 127,
+          "reference_id": 83,
+          "intersection_px": 2904,
+          "display_IoU": 0.9395017793594306
+        },
+        {
+          "predicted_local_id": 134,
+          "reference_id": 84,
+          "intersection_px": 555,
+          "display_IoU": 0.5321188878235859
+        },
+        {
+          "predicted_local_id": 219,
+          "reference_id": 85,
+          "intersection_px": 905,
+          "display_IoU": 0.5666875391358798
+        },
+        {
+          "predicted_local_id": 159,
+          "reference_id": 86,
+          "intersection_px": 540,
+          "display_IoU": 0.7552447552447552
+        },
+        {
+          "predicted_local_id": 212,
+          "reference_id": 87,
+          "intersection_px": 171,
+          "display_IoU": 0.48441926345609065
+        },
+        {
+          "predicted_local_id": 193,
+          "reference_id": 88,
+          "intersection_px": 1696,
+          "display_IoU": 0.882414151925078
+        },
+        {
+          "predicted_local_id": 237,
+          "reference_id": 89,
+          "intersection_px": 656,
+          "display_IoU": 0.9452449567723343
+        },
+        {
+          "predicted_local_id": 251,
+          "reference_id": 90,
+          "intersection_px": 485,
+          "display_IoU": 0.9509803921568627
+        },
+        {
+          "predicted_local_id": 268,
+          "reference_id": 91,
+          "intersection_px": 1919,
+          "display_IoU": 0.4472151013749709
+        },
+        {
+          "predicted_local_id": 386,
+          "reference_id": 92,
+          "intersection_px": 824,
+          "display_IoU": 0.4355179704016913
+        },
+        {
+          "predicted_local_id": 296,
+          "reference_id": 93,
+          "intersection_px": 89,
+          "display_IoU": 0.967391304347826
+        },
+        {
+          "predicted_local_id": 331,
+          "reference_id": 94,
+          "intersection_px": 322,
+          "display_IoU": 0.9611940298507463
+        },
+        {
+          "predicted_local_id": 363,
+          "reference_id": 95,
+          "intersection_px": 666,
+          "display_IoU": 0.9895988112927192
+        },
+        {
+          "predicted_local_id": 366,
+          "reference_id": 96,
+          "intersection_px": 417,
+          "display_IoU": 0.488862837045721
+        },
+        {
+          "predicted_local_id": 414,
+          "reference_id": 97,
+          "intersection_px": 293,
+          "display_IoU": 0.549718574108818
+        },
+        {
+          "predicted_local_id": 389,
+          "reference_id": 98,
+          "intersection_px": 345,
+          "display_IoU": 0.9885386819484241
+        },
+        {
+          "predicted_local_id": 397,
+          "reference_id": 99,
+          "intersection_px": 698,
+          "display_IoU": 0.9789621318373072
+        },
+        {
+          "predicted_local_id": 398,
+          "reference_id": 100,
+          "intersection_px": 1357,
+          "display_IoU": 0.9516129032258065
+        },
+        {
+          "predicted_local_id": 401,
+          "reference_id": 101,
+          "intersection_px": 243,
+          "display_IoU": 0.972
+        },
+        {
+          "predicted_local_id": 437,
+          "reference_id": 102,
+          "intersection_px": 1075,
+          "display_IoU": 0.8016405667412378
+        },
+        {
+          "predicted_local_id": 439,
+          "reference_id": 103,
+          "intersection_px": 554,
+          "display_IoU": 0.6780905752753978
+        },
+        {
+          "predicted_local_id": 417,
+          "reference_id": 104,
+          "intersection_px": 168,
+          "display_IoU": 0.9710982658959537
+        },
+        {
+          "predicted_local_id": 423,
+          "reference_id": 105,
+          "intersection_px": 436,
+          "display_IoU": 1.0
+        },
+        {
+          "predicted_local_id": 440,
+          "reference_id": 106,
+          "intersection_px": 612,
+          "display_IoU": 0.9622641509433962
+        },
+        {
+          "predicted_local_id": 450,
+          "reference_id": 107,
+          "intersection_px": 326,
+          "display_IoU": 0.9106145251396648
+        },
+        {
+          "predicted_local_id": 476,
+          "reference_id": 108,
+          "intersection_px": 272,
+          "display_IoU": 0.9577464788732394
+        },
+        {
+          "predicted_local_id": 487,
+          "reference_id": 109,
+          "intersection_px": 266,
+          "display_IoU": 0.953405017921147
+        },
+        {
+          "predicted_local_id": 492,
+          "reference_id": 110,
+          "intersection_px": 582,
+          "display_IoU": 0.919431279620853
+        },
+        {
+          "predicted_local_id": 503,
+          "reference_id": 111,
+          "intersection_px": 137,
+          "display_IoU": 1.0
+        },
+        {
+          "predicted_local_id": 514,
+          "reference_id": 112,
+          "intersection_px": 241,
+          "display_IoU": 0.9796747967479674
+        },
+        {
+          "predicted_local_id": 513,
+          "reference_id": 113,
+          "intersection_px": 592,
+          "display_IoU": 0.656319290465632
+        },
+        {
+          "predicted_local_id": 529,
+          "reference_id": 114,
+          "intersection_px": 203,
+          "display_IoU": 0.9666666666666667
+        },
+        {
+          "predicted_local_id": 544,
+          "reference_id": 115,
+          "intersection_px": 178,
+          "display_IoU": 0.9888888888888889
+        },
+        {
+          "predicted_local_id": 549,
+          "reference_id": 116,
+          "intersection_px": 319,
+          "display_IoU": 0.9725609756097561
+        },
+        {
+          "predicted_local_id": 557,
+          "reference_id": 117,
+          "intersection_px": 228,
+          "display_IoU": 0.9956331877729258
+        },
+        {
+          "predicted_local_id": 587,
+          "reference_id": 118,
+          "intersection_px": 221,
+          "display_IoU": 0.9246861924686193
+        },
+        {
+          "predicted_local_id": 649,
+          "reference_id": 119,
+          "intersection_px": 141,
+          "display_IoU": 0.8493975903614458
+        },
+        {
+          "predicted_local_id": 469,
+          "reference_id": 120,
+          "intersection_px": 1295,
+          "display_IoU": 0.9336697909156453
+        },
+        {
+          "predicted_local_id": 689,
+          "reference_id": 121,
+          "intersection_px": 62,
+          "display_IoU": 0.96875
+        },
+        {
+          "predicted_local_id": 367,
+          "reference_id": 125,
+          "intersection_px": 295,
+          "display_IoU": 0.9966216216216216
+        },
+        {
+          "predicted_local_id": 452,
+          "reference_id": 126,
+          "intersection_px": 517,
+          "display_IoU": 0.7091906721536351
+        },
+        {
+          "predicted_local_id": 638,
+          "reference_id": 128,
+          "intersection_px": 1603,
+          "display_IoU": 0.6659742417947653
+        },
+        {
+          "predicted_local_id": 133,
+          "reference_id": 129,
+          "intersection_px": 385,
+          "display_IoU": 0.3869346733668342
+        },
+        {
+          "predicted_local_id": 170,
+          "reference_id": 130,
+          "intersection_px": 1683,
+          "display_IoU": 0.9767846778874056
+        },
+        {
+          "predicted_local_id": 105,
+          "reference_id": 131,
+          "intersection_px": 1166,
+          "display_IoU": 0.399725745629071
+        },
+        {
+          "predicted_local_id": 609,
+          "reference_id": 132,
+          "intersection_px": 93,
+          "display_IoU": 0.96875
+        },
+        {
+          "predicted_local_id": 382,
+          "reference_id": 133,
+          "intersection_px": 1355,
+          "display_IoU": 0.6593673965936739
+        },
+        {
+          "predicted_local_id": 234,
+          "reference_id": 134,
+          "intersection_px": 456,
+          "display_IoU": 0.4519326065411298
+        },
+        {
+          "predicted_local_id": 541,
+          "reference_id": 135,
+          "intersection_px": 1114,
+          "display_IoU": 0.48245993936769166
+        },
+        {
+          "predicted_local_id": 273,
+          "reference_id": 136,
+          "intersection_px": 188,
+          "display_IoU": 0.8034188034188035
+        },
+        {
+          "predicted_local_id": 459,
+          "reference_id": 137,
+          "intersection_px": 930,
+          "display_IoU": 0.49206349206349204
+        },
+        {
+          "predicted_local_id": 408,
+          "reference_id": 138,
+          "intersection_px": 655,
+          "display_IoU": 0.8249370277078085
+        },
+        {
+          "predicted_local_id": 472,
+          "reference_id": 139,
+          "intersection_px": 206,
+          "display_IoU": 0.5392670157068062
+        },
+        {
+          "predicted_local_id": 504,
+          "reference_id": 140,
+          "intersection_px": 287,
+          "display_IoU": 0.9896551724137931
+        },
+        {
+          "predicted_local_id": 482,
+          "reference_id": 141,
+          "intersection_px": 181,
+          "display_IoU": 0.9945054945054945
+        }
+      ],
+      "difference_counts": {
+        "0": 2654009,
+        "1": 88222,
+        "2": 34864,
+        "3": 2855,
+        "4": 35478
+      }
+    },
+    {
+      "period": "T3",
+      "shape": [
+        1108,
+        2541
+      ],
+      "original_reference_key": "T3_root_id",
+      "source_prediction_sha256": "2d2cc7df31e5d82406fe4d9d9ca83c5c2ad740886ff93bcd0c286a8fcc6803e3",
+      "rgb_sha256": "feddee57c19f6b1371b3f980f330e96498e3fd657978e99ab75b1c0f3a256bf0",
+      "source_temporal_sha256": "60a9cdb0651a216d781762fb3874eeba766ea76914b9b62fff2b11d0b10a03c7",
+      "display_mapping": [
+        {
+          "predicted_local_id": 5,
+          "reference_id": 0,
+          "intersection_px": 2001,
+          "display_IoU": 0.9648023143683703
+        },
+        {
+          "predicted_local_id": 37,
+          "reference_id": 1,
+          "intersection_px": 688,
+          "display_IoU": 0.31807674526121127
+        },
+        {
+          "predicted_local_id": 56,
+          "reference_id": 2,
+          "intersection_px": 486,
+          "display_IoU": 0.6328125
+        },
+        {
+          "predicted_local_id": 2,
+          "reference_id": 3,
+          "intersection_px": 434,
+          "display_IoU": 0.9538461538461539
+        },
+        {
+          "predicted_local_id": 51,
+          "reference_id": 4,
+          "intersection_px": 744,
+          "display_IoU": 0.5166666666666667
+        },
+        {
+          "predicted_local_id": 4,
+          "reference_id": 5,
+          "intersection_px": 617,
+          "display_IoU": 0.9840510366826156
+        },
+        {
+          "predicted_local_id": 45,
+          "reference_id": 6,
+          "intersection_px": 613,
+          "display_IoU": 0.5951456310679611
+        },
+        {
+          "predicted_local_id": 33,
+          "reference_id": 7,
+          "intersection_px": 1255,
+          "display_IoU": 0.9797033567525371
+        },
+        {
+          "predicted_local_id": 40,
+          "reference_id": 8,
+          "intersection_px": 2564,
+          "display_IoU": 0.8027551659361303
+        },
+        {
+          "predicted_local_id": 164,
+          "reference_id": 9,
+          "intersection_px": 1018,
+          "display_IoU": 0.28499440089585665
+        },
+        {
+          "predicted_local_id": 64,
+          "reference_id": 10,
+          "intersection_px": 144,
+          "display_IoU": 0.602510460251046
+        },
+        {
+          "predicted_local_id": 62,
+          "reference_id": 11,
+          "intersection_px": 630,
+          "display_IoU": 0.7216494845360825
+        },
+        {
+          "predicted_local_id": 52,
+          "reference_id": 12,
+          "intersection_px": 1009,
+          "display_IoU": 0.7227793696275072
+        },
+        {
+          "predicted_local_id": 69,
+          "reference_id": 13,
+          "intersection_px": 635,
+          "display_IoU": 0.9045584045584045
+        },
+        {
+          "predicted_local_id": 83,
+          "reference_id": 14,
+          "intersection_px": 1307,
+          "display_IoU": 0.9724702380952381
+        },
+        {
+          "predicted_local_id": 92,
+          "reference_id": 15,
+          "intersection_px": 215,
+          "display_IoU": 0.9907834101382489
+        },
+        {
+          "predicted_local_id": 109,
+          "reference_id": 16,
+          "intersection_px": 103,
+          "display_IoU": 0.4703196347031963
+        },
+        {
+          "predicted_local_id": 101,
+          "reference_id": 17,
+          "intersection_px": 195,
+          "display_IoU": 0.9948979591836735
+        },
+        {
+          "predicted_local_id": 216,
+          "reference_id": 18,
+          "intersection_px": 496,
+          "display_IoU": 0.7075606276747504
+        },
+        {
+          "predicted_local_id": 123,
+          "reference_id": 19,
+          "intersection_px": 397,
+          "display_IoU": 0.9168591224018475
+        },
+        {
+          "predicted_local_id": 137,
+          "reference_id": 21,
+          "intersection_px": 519,
+          "display_IoU": 0.6856010568031704
+        },
+        {
+          "predicted_local_id": 151,
+          "reference_id": 22,
+          "intersection_px": 549,
+          "display_IoU": 0.9481865284974094
+        },
+        {
+          "predicted_local_id": 66,
+          "reference_id": 23,
+          "intersection_px": 29,
+          "display_IoU": 0.018941868060091443
+        },
+        {
+          "predicted_local_id": 240,
+          "reference_id": 24,
+          "intersection_px": 767,
+          "display_IoU": 0.38159203980099504
+        },
+        {
+          "predicted_local_id": 154,
+          "reference_id": 25,
+          "intersection_px": 618,
+          "display_IoU": 0.9671361502347418
+        },
+        {
+          "predicted_local_id": 163,
+          "reference_id": 26,
+          "intersection_px": 238,
+          "display_IoU": 0.967479674796748
+        },
+        {
+          "predicted_local_id": 274,
+          "reference_id": 27,
+          "intersection_px": 1000,
+          "display_IoU": 0.5157297576070139
+        },
+        {
+          "predicted_local_id": 631,
+          "reference_id": 28,
+          "intersection_px": 70,
+          "display_IoU": 0.8433734939759037
+        },
+        {
+          "predicted_local_id": 174,
+          "reference_id": 29,
+          "intersection_px": 545,
+          "display_IoU": 0.3507078507078507
+        },
+        {
+          "predicted_local_id": 198,
+          "reference_id": 30,
+          "intersection_px": 384,
+          "display_IoU": 0.9746192893401016
+        },
+        {
+          "predicted_local_id": 215,
+          "reference_id": 31,
+          "intersection_px": 1420,
+          "display_IoU": 0.9766162310866575
+        },
+        {
+          "predicted_local_id": 270,
+          "reference_id": 32,
+          "intersection_px": 248,
+          "display_IoU": 0.5794392523364486
+        },
+        {
+          "predicted_local_id": 155,
+          "reference_id": 33,
+          "intersection_px": 270,
+          "display_IoU": 0.2928416485900217
+        },
+        {
+          "predicted_local_id": 212,
+          "reference_id": 34,
+          "intersection_px": 494,
+          "display_IoU": 0.5846153846153846
+        },
+        {
+          "predicted_local_id": 243,
+          "reference_id": 35,
+          "intersection_px": 831,
+          "display_IoU": 0.9295302013422819
+        },
+        {
+          "predicted_local_id": 242,
+          "reference_id": 36,
+          "intersection_px": 294,
+          "display_IoU": 0.7538461538461538
+        },
+        {
+          "predicted_local_id": 247,
+          "reference_id": 37,
+          "intersection_px": 469,
+          "display_IoU": 0.37670682730923694
+        },
+        {
+          "predicted_local_id": 282,
+          "reference_id": 38,
+          "intersection_px": 139,
+          "display_IoU": 0.9788732394366197
+        },
+        {
+          "predicted_local_id": 324,
+          "reference_id": 39,
+          "intersection_px": 499,
+          "display_IoU": 0.5025176233635448
+        },
+        {
+          "predicted_local_id": 347,
+          "reference_id": 40,
+          "intersection_px": 1260,
+          "display_IoU": 0.7763401109057301
+        },
+        {
+          "predicted_local_id": 352,
+          "reference_id": 41,
+          "intersection_px": 460,
+          "display_IoU": 0.9311740890688259
+        },
+        {
+          "predicted_local_id": 383,
+          "reference_id": 42,
+          "intersection_px": 16,
+          "display_IoU": 0.14285714285714285
+        },
+        {
+          "predicted_local_id": 393,
+          "reference_id": 43,
+          "intersection_px": 303,
+          "display_IoU": 0.5016556291390728
+        },
+        {
+          "predicted_local_id": 449,
+          "reference_id": 44,
+          "intersection_px": 980,
+          "display_IoU": 0.4682274247491639
+        },
+        {
+          "predicted_local_id": 390,
+          "reference_id": 45,
+          "intersection_px": 2043,
+          "display_IoU": 0.6475435816164817
+        },
+        {
+          "predicted_local_id": 419,
+          "reference_id": 46,
+          "intersection_px": 1262,
+          "display_IoU": 0.9745173745173745
+        },
+        {
+          "predicted_local_id": 374,
+          "reference_id": 47,
+          "intersection_px": 958,
+          "display_IoU": 0.4682306940371456
+        },
+        {
+          "predicted_local_id": 422,
+          "reference_id": 48,
+          "intersection_px": 1040,
+          "display_IoU": 0.5488126649076517
+        },
+        {
+          "predicted_local_id": 454,
+          "reference_id": 49,
+          "intersection_px": 2055,
+          "display_IoU": 0.9387848332571951
+        },
+        {
+          "predicted_local_id": 468,
+          "reference_id": 50,
+          "intersection_px": 1302,
+          "display_IoU": 0.9041666666666667
+        },
+        {
+          "predicted_local_id": 456,
+          "reference_id": 51,
+          "intersection_px": 557,
+          "display_IoU": 0.5402521823472357
+        },
+        {
+          "predicted_local_id": 480,
+          "reference_id": 52,
+          "intersection_px": 453,
+          "display_IoU": 0.3991189427312775
+        },
+        {
+          "predicted_local_id": 502,
+          "reference_id": 53,
+          "intersection_px": 249,
+          "display_IoU": 0.4407079646017699
+        },
+        {
+          "predicted_local_id": 322,
+          "reference_id": 54,
+          "intersection_px": 2465,
+          "display_IoU": 0.8570931849791377
+        },
+        {
+          "predicted_local_id": 549,
+          "reference_id": 55,
+          "intersection_px": 175,
+          "display_IoU": 0.3006872852233677
+        },
+        {
+          "predicted_local_id": 533,
+          "reference_id": 56,
+          "intersection_px": 212,
+          "display_IoU": 0.762589928057554
+        },
+        {
+          "predicted_local_id": 699,
+          "reference_id": 57,
+          "intersection_px": 642,
+          "display_IoU": 0.240990990990991
+        },
+        {
+          "predicted_local_id": 584,
+          "reference_id": 58,
+          "intersection_px": 297,
+          "display_IoU": 0.35106382978723405
+        },
+        {
+          "predicted_local_id": 538,
+          "reference_id": 59,
+          "intersection_px": 845,
+          "display_IoU": 0.858739837398374
+        },
+        {
+          "predicted_local_id": 515,
+          "reference_id": 61,
+          "intersection_px": 245,
+          "display_IoU": 0.3465346534653465
+        },
+        {
+          "predicted_local_id": 572,
+          "reference_id": 62,
+          "intersection_px": 561,
+          "display_IoU": 0.9639175257731959
+        },
+        {
+          "predicted_local_id": 543,
+          "reference_id": 63,
+          "intersection_px": 156,
+          "display_IoU": 0.3832923832923833
+        },
+        {
+          "predicted_local_id": 564,
+          "reference_id": 64,
+          "intersection_px": 145,
+          "display_IoU": 0.6331877729257642
+        },
+        {
+          "predicted_local_id": 602,
+          "reference_id": 65,
+          "intersection_px": 260,
+          "display_IoU": 0.5158730158730159
+        },
+        {
+          "predicted_local_id": 593,
+          "reference_id": 66,
+          "intersection_px": 384,
+          "display_IoU": 0.9770992366412213
+        },
+        {
+          "predicted_local_id": 610,
+          "reference_id": 68,
+          "intersection_px": 79,
+          "display_IoU": 0.9294117647058824
+        },
+        {
+          "predicted_local_id": 432,
+          "reference_id": 69,
+          "intersection_px": 985,
+          "display_IoU": 0.984015984015984
+        },
+        {
+          "predicted_local_id": 633,
+          "reference_id": 70,
+          "intersection_px": 44,
+          "display_IoU": 0.34108527131782945
+        },
+        {
+          "predicted_local_id": 556,
+          "reference_id": 71,
+          "intersection_px": 595,
+          "display_IoU": 0.9883720930232558
+        },
+        {
+          "predicted_local_id": 612,
+          "reference_id": 72,
+          "intersection_px": 240,
+          "display_IoU": 0.46875
+        },
+        {
+          "predicted_local_id": 597,
+          "reference_id": 73,
+          "intersection_px": 49,
+          "display_IoU": 0.3181818181818182
+        },
+        {
+          "predicted_local_id": 645,
+          "reference_id": 74,
+          "intersection_px": 83,
+          "display_IoU": 0.6484375
+        },
+        {
+          "predicted_local_id": 567,
+          "reference_id": 75,
+          "intersection_px": 683,
+          "display_IoU": 0.44321868916288126
+        },
+        {
+          "predicted_local_id": 680,
+          "reference_id": 77,
+          "intersection_px": 208,
+          "display_IoU": 0.9719626168224299
+        },
+        {
+          "predicted_local_id": 6,
+          "reference_id": 78,
+          "intersection_px": 990,
+          "display_IoU": 0.6648757555406313
+        },
+        {
+          "predicted_local_id": 38,
+          "reference_id": 79,
+          "intersection_px": 344,
+          "display_IoU": 0.6153846153846154
+        },
+        {
+          "predicted_local_id": 32,
+          "reference_id": 80,
+          "intersection_px": 1217,
+          "display_IoU": 0.9806607574536664
+        },
+        {
+          "predicted_local_id": 98,
+          "reference_id": 81,
+          "intersection_px": 1056,
+          "display_IoU": 0.9786839666357738
+        },
+        {
+          "predicted_local_id": 149,
+          "reference_id": 82,
+          "intersection_px": 605,
+          "display_IoU": 0.6512378902045209
+        },
+        {
+          "predicted_local_id": 138,
+          "reference_id": 83,
+          "intersection_px": 2802,
+          "display_IoU": 0.9540347293156282
+        },
+        {
+          "predicted_local_id": 150,
+          "reference_id": 84,
+          "intersection_px": 607,
+          "display_IoU": 0.5533272561531449
+        },
+        {
+          "predicted_local_id": 173,
+          "reference_id": 85,
+          "intersection_px": 1263,
+          "display_IoU": 0.5603371783496007
+        },
+        {
+          "predicted_local_id": 143,
+          "reference_id": 86,
+          "intersection_px": 435,
+          "display_IoU": 0.5357142857142857
+        },
+        {
+          "predicted_local_id": 190,
+          "reference_id": 87,
+          "intersection_px": 452,
+          "display_IoU": 0.9868995633187773
+        },
+        {
+          "predicted_local_id": 126,
+          "reference_id": 88,
+          "intersection_px": 688,
+          "display_IoU": 0.4308077645585473
+        },
+        {
+          "predicted_local_id": 249,
+          "reference_id": 89,
+          "intersection_px": 612,
+          "display_IoU": 0.8281461434370772
+        },
+        {
+          "predicted_local_id": 263,
+          "reference_id": 90,
+          "intersection_px": 215,
+          "display_IoU": 0.9684684684684685
+        },
+        {
+          "predicted_local_id": 292,
+          "reference_id": 91,
+          "intersection_px": 1749,
+          "display_IoU": 0.5607566527733248
+        },
+        {
+          "predicted_local_id": 295,
+          "reference_id": 92,
+          "intersection_px": 910,
+          "display_IoU": 0.4683479155944416
+        },
+        {
+          "predicted_local_id": 184,
+          "reference_id": 93,
+          "intersection_px": 939,
+          "display_IoU": 0.8025641025641026
+        },
+        {
+          "predicted_local_id": 343,
+          "reference_id": 94,
+          "intersection_px": 433,
+          "display_IoU": 0.9774266365688488
+        },
+        {
+          "predicted_local_id": 371,
+          "reference_id": 95,
+          "intersection_px": 683,
+          "display_IoU": 0.9956268221574344
+        },
+        {
+          "predicted_local_id": 415,
+          "reference_id": 96,
+          "intersection_px": 494,
+          "display_IoU": 0.5020325203252033
+        },
+        {
+          "predicted_local_id": 388,
+          "reference_id": 97,
+          "intersection_px": 594,
+          "display_IoU": 0.9413629160063391
+        },
+        {
+          "predicted_local_id": 376,
+          "reference_id": 98,
+          "intersection_px": 696,
+          "display_IoU": 0.934228187919463
+        },
+        {
+          "predicted_local_id": 392,
+          "reference_id": 99,
+          "intersection_px": 612,
+          "display_IoU": 0.9577464788732394
+        },
+        {
+          "predicted_local_id": 398,
+          "reference_id": 100,
+          "intersection_px": 1367,
+          "display_IoU": 0.960646521433591
+        },
+        {
+          "predicted_local_id": 404,
+          "reference_id": 101,
+          "intersection_px": 296,
+          "display_IoU": 0.9899665551839465
+        },
+        {
+          "predicted_local_id": 450,
+          "reference_id": 102,
+          "intersection_px": 1196,
+          "display_IoU": 0.7873601053324556
+        },
+        {
+          "predicted_local_id": 417,
+          "reference_id": 103,
+          "intersection_px": 843,
+          "display_IoU": 0.9377085650723026
+        },
+        {
+          "predicted_local_id": 433,
+          "reference_id": 104,
+          "intersection_px": 290,
+          "display_IoU": 1.0
+        },
+        {
+          "predicted_local_id": 426,
+          "reference_id": 105,
+          "intersection_px": 659,
+          "display_IoU": 0.9865269461077845
+        },
+        {
+          "predicted_local_id": 459,
+          "reference_id": 106,
+          "intersection_px": 538,
+          "display_IoU": 0.990791896869245
+        },
+        {
+          "predicted_local_id": 466,
+          "reference_id": 107,
+          "intersection_px": 388,
+          "display_IoU": 0.9897959183673469
+        },
+        {
+          "predicted_local_id": 483,
+          "reference_id": 108,
+          "intersection_px": 429,
+          "display_IoU": 0.9449339207048458
+        },
+        {
+          "predicted_local_id": 520,
+          "reference_id": 109,
+          "intersection_px": 148,
+          "display_IoU": 0.5606060606060606
+        },
+        {
+          "predicted_local_id": 509,
+          "reference_id": 110,
+          "intersection_px": 582,
+          "display_IoU": 0.9326923076923077
+        },
+        {
+          "predicted_local_id": 521,
+          "reference_id": 111,
+          "intersection_px": 163,
+          "display_IoU": 0.9878787878787879
+        },
+        {
+          "predicted_local_id": 537,
+          "reference_id": 112,
+          "intersection_px": 211,
+          "display_IoU": 0.6098265895953757
+        },
+        {
+          "predicted_local_id": 536,
+          "reference_id": 113,
+          "intersection_px": 583,
+          "display_IoU": 0.6810747663551402
+        },
+        {
+          "predicted_local_id": 552,
+          "reference_id": 114,
+          "intersection_px": 145,
+          "display_IoU": 0.9354838709677419
+        },
+        {
+          "predicted_local_id": 566,
+          "reference_id": 115,
+          "intersection_px": 124,
+          "display_IoU": 0.9763779527559056
+        },
+        {
+          "predicted_local_id": 569,
+          "reference_id": 116,
+          "intersection_px": 362,
+          "display_IoU": 0.9282051282051282
+        },
+        {
+          "predicted_local_id": 577,
+          "reference_id": 117,
+          "intersection_px": 218,
+          "display_IoU": 0.9646017699115044
+        },
+        {
+          "predicted_local_id": 596,
+          "reference_id": 118,
+          "intersection_px": 248,
+          "display_IoU": 0.9725490196078431
+        },
+        {
+          "predicted_local_id": 659,
+          "reference_id": 119,
+          "intersection_px": 120,
+          "display_IoU": 0.916030534351145
+        },
+        {
+          "predicted_local_id": 491,
+          "reference_id": 120,
+          "intersection_px": 1040,
+          "display_IoU": 0.7137954701441318
+        },
+        {
+          "predicted_local_id": 703,
+          "reference_id": 121,
+          "intersection_px": 57,
+          "display_IoU": 0.9193548387096774
+        },
+        {
+          "predicted_local_id": 365,
+          "reference_id": 122,
+          "intersection_px": 1844,
+          "display_IoU": 0.280328367284889
+        },
+        {
+          "predicted_local_id": 259,
+          "reference_id": 123,
+          "intersection_px": 282,
+          "display_IoU": 0.962457337883959
+        },
+        {
+          "predicted_local_id": 361,
+          "reference_id": 124,
+          "intersection_px": 187,
+          "display_IoU": 0.518005540166205
+        },
+        {
+          "predicted_local_id": 373,
+          "reference_id": 125,
+          "intersection_px": 148,
+          "display_IoU": 0.9801324503311258
+        },
+        {
+          "predicted_local_id": 472,
+          "reference_id": 126,
+          "intersection_px": 409,
+          "display_IoU": 0.6816666666666666
+        },
+        {
+          "predicted_local_id": 516,
+          "reference_id": 127,
+          "intersection_px": 1102,
+          "display_IoU": 0.9025389025389026
+        },
+        {
+          "predicted_local_id": 661,
+          "reference_id": 128,
+          "intersection_px": 1363,
+          "display_IoU": 0.5854810996563574
+        },
+        {
+          "predicted_local_id": 142,
+          "reference_id": 129,
+          "intersection_px": 764,
+          "display_IoU": 0.3993727130162049
+        },
+        {
+          "predicted_local_id": 187,
+          "reference_id": 130,
+          "intersection_px": 1610,
+          "display_IoU": 0.9817073170731707
+        },
+        {
+          "predicted_local_id": 78,
+          "reference_id": 131,
+          "intersection_px": 599,
+          "display_IoU": 0.32466124661246615
+        },
+        {
+          "predicted_local_id": 609,
+          "reference_id": 132,
+          "intersection_px": 74,
+          "display_IoU": 1.0
+        },
+        {
+          "predicted_local_id": 377,
+          "reference_id": 133,
+          "intersection_px": 1457,
+          "display_IoU": 0.6444051304732419
+        },
+        {
+          "predicted_local_id": 169,
+          "reference_id": 134,
+          "intersection_px": 419,
+          "display_IoU": 0.5337579617834395
+        },
+        {
+          "predicted_local_id": 562,
+          "reference_id": 135,
+          "intersection_px": 1535,
+          "display_IoU": 0.709990749306198
+        },
+        {
+          "predicted_local_id": 286,
+          "reference_id": 136,
+          "intersection_px": 247,
+          "display_IoU": 0.7553516819571865
+        },
+        {
+          "predicted_local_id": 455,
+          "reference_id": 137,
+          "intersection_px": 1363,
+          "display_IoU": 0.619263970922308
+        },
+        {
+          "predicted_local_id": 403,
+          "reference_id": 138,
+          "intersection_px": 412,
+          "display_IoU": 0.6103703703703703
+        },
+        {
+          "predicted_local_id": 490,
+          "reference_id": 139,
+          "intersection_px": 178,
+          "display_IoU": 0.34970530451866405
+        },
+        {
+          "predicted_local_id": 523,
+          "reference_id": 140,
+          "intersection_px": 48,
+          "display_IoU": 0.46153846153846156
+        },
+        {
+          "predicted_local_id": 485,
+          "reference_id": 141,
+          "intersection_px": 212,
+          "display_IoU": 0.8122605363984674
+        }
+      ],
+      "difference_counts": {
+        "0": 2634720,
+        "1": 89881,
+        "2": 40643,
+        "3": 2992,
+        "4": 47192
+      }
+    },
+    {
+      "period": "T4",
+      "shape": [
+        1108,
+        2541
+      ],
+      "original_reference_key": "T4_root_id",
+      "source_prediction_sha256": "0d0ddaad4511e3cfab0fd1c70f3bcda03de174e66f6d58a4d561c2fba8482323",
+      "rgb_sha256": "272302b28020ae8d628bf5340552bb1c5916392069311fcb83695b28f4bb4790",
+      "source_temporal_sha256": "b324b671c555b9c5428adfad087ef0d30cdd0e914b380515fcf1a892e2c168db",
+      "display_mapping": [
+        {
+          "predicted_local_id": 26,
+          "reference_id": 0,
+          "intersection_px": 1648,
+          "display_IoU": 0.9059923034634415
+        },
+        {
+          "predicted_local_id": 0,
+          "reference_id": 1,
+          "intersection_px": 979,
+          "display_IoU": 0.48561507936507936
+        },
+        {
+          "predicted_local_id": 64,
+          "reference_id": 2,
+          "intersection_px": 222,
+          "display_IoU": 0.48366013071895425
+        },
+        {
+          "predicted_local_id": 20,
+          "reference_id": 3,
+          "intersection_px": 390,
+          "display_IoU": 0.9701492537313433
+        },
+        {
+          "predicted_local_id": 18,
+          "reference_id": 4,
+          "intersection_px": 821,
+          "display_IoU": 0.5061652281134402
+        },
+        {
+          "predicted_local_id": 7,
+          "reference_id": 5,
+          "intersection_px": 551,
+          "display_IoU": 0.9892280071813285
+        },
+        {
+          "predicted_local_id": 47,
+          "reference_id": 6,
+          "intersection_px": 423,
+          "display_IoU": 0.527431421446384
+        },
+        {
+          "predicted_local_id": 44,
+          "reference_id": 7,
+          "intersection_px": 1223,
+          "display_IoU": 0.9776179056754596
+        },
+        {
+          "predicted_local_id": 37,
+          "reference_id": 8,
+          "intersection_px": 2830,
+          "display_IoU": 0.8257951561132185
+        },
+        {
+          "predicted_local_id": 119,
+          "reference_id": 9,
+          "intersection_px": 1410,
+          "display_IoU": 0.41678983151049365
+        },
+        {
+          "predicted_local_id": 61,
+          "reference_id": 10,
+          "intersection_px": 142,
+          "display_IoU": 0.46557377049180326
+        },
+        {
+          "predicted_local_id": 60,
+          "reference_id": 11,
+          "intersection_px": 642,
+          "display_IoU": 0.5656387665198238
+        },
+        {
+          "predicted_local_id": 54,
+          "reference_id": 12,
+          "intersection_px": 926,
+          "display_IoU": 0.6793837123991195
+        },
+        {
+          "predicted_local_id": 69,
+          "reference_id": 13,
+          "intersection_px": 637,
+          "display_IoU": 0.9231884057971015
+        },
+        {
+          "predicted_local_id": 82,
+          "reference_id": 14,
+          "intersection_px": 1211,
+          "display_IoU": 0.9805668016194332
+        },
+        {
+          "predicted_local_id": 88,
+          "reference_id": 15,
+          "intersection_px": 231,
+          "display_IoU": 0.9871794871794872
+        },
+        {
+          "predicted_local_id": 107,
+          "reference_id": 16,
+          "intersection_px": 98,
+          "display_IoU": 0.8305084745762712
+        },
+        {
+          "predicted_local_id": 100,
+          "reference_id": 17,
+          "intersection_px": 182,
+          "display_IoU": 0.9732620320855615
+        },
+        {
+          "predicted_local_id": 109,
+          "reference_id": 18,
+          "intersection_px": 209,
+          "display_IoU": 0.5903954802259888
+        },
+        {
+          "predicted_local_id": 121,
+          "reference_id": 19,
+          "intersection_px": 502,
+          "display_IoU": 0.9383177570093458
+        },
+        {
+          "predicted_local_id": 134,
+          "reference_id": 21,
+          "intersection_px": 647,
+          "display_IoU": 0.9892966360856269
+        },
+        {
+          "predicted_local_id": 146,
+          "reference_id": 22,
+          "intersection_px": 587,
+          "display_IoU": 0.9452495974235104
+        },
+        {
+          "predicted_local_id": 247,
+          "reference_id": 24,
+          "intersection_px": 1016,
+          "display_IoU": 0.5245224574083635
+        },
+        {
+          "predicted_local_id": 149,
+          "reference_id": 25,
+          "intersection_px": 632,
+          "display_IoU": 0.9475262368815592
+        },
+        {
+          "predicted_local_id": 159,
+          "reference_id": 26,
+          "intersection_px": 235,
+          "display_IoU": 0.9832635983263598
+        },
+        {
+          "predicted_local_id": 281,
+          "reference_id": 27,
+          "intersection_px": 819,
+          "display_IoU": 0.4690721649484536
+        },
+        {
+          "predicted_local_id": 706,
+          "reference_id": 28,
+          "intersection_px": 331,
+          "display_IoU": 0.2981981981981982
+        },
+        {
+          "predicted_local_id": 174,
+          "reference_id": 29,
+          "intersection_px": 550,
+          "display_IoU": 0.3706199460916442
+        },
+        {
+          "predicted_local_id": 198,
+          "reference_id": 30,
+          "intersection_px": 355,
+          "display_IoU": 0.9888579387186629
+        },
+        {
+          "predicted_local_id": 221,
+          "reference_id": 31,
+          "intersection_px": 1341,
+          "display_IoU": 0.9731494920174165
+        },
+        {
+          "predicted_local_id": 276,
+          "reference_id": 32,
+          "intersection_px": 263,
+          "display_IoU": 0.5595744680851064
+        },
+        {
+          "predicted_local_id": 270,
+          "reference_id": 33,
+          "intersection_px": 296,
+          "display_IoU": 0.2945273631840796
+        },
+        {
+          "predicted_local_id": 288,
+          "reference_id": 34,
+          "intersection_px": 253,
+          "display_IoU": 0.9844357976653697
+        },
+        {
+          "predicted_local_id": 252,
+          "reference_id": 35,
+          "intersection_px": 677,
+          "display_IoU": 0.8049940546967895
+        },
+        {
+          "predicted_local_id": 249,
+          "reference_id": 36,
+          "intersection_px": 365,
+          "display_IoU": 0.9240506329113924
+        },
+        {
+          "predicted_local_id": 256,
+          "reference_id": 37,
+          "intersection_px": 460,
+          "display_IoU": 0.499457111834962
+        },
+        {
+          "predicted_local_id": 311,
+          "reference_id": 39,
+          "intersection_px": 542,
+          "display_IoU": 0.6475507765830346
+        },
+        {
+          "predicted_local_id": 340,
+          "reference_id": 40,
+          "intersection_px": 906,
+          "display_IoU": 0.6806912096168295
+        },
+        {
+          "predicted_local_id": 357,
+          "reference_id": 41,
+          "intersection_px": 329,
+          "display_IoU": 0.9619883040935673
+        },
+        {
+          "predicted_local_id": 374,
+          "reference_id": 42,
+          "intersection_px": 250,
+          "display_IoU": 0.9157509157509157
+        },
+        {
+          "predicted_local_id": 385,
+          "reference_id": 43,
+          "intersection_px": 311,
+          "display_IoU": 0.42778541953232463
+        },
+        {
+          "predicted_local_id": 395,
+          "reference_id": 44,
+          "intersection_px": 1729,
+          "display_IoU": 0.9386536373507057
+        },
+        {
+          "predicted_local_id": 532,
+          "reference_id": 45,
+          "intersection_px": 1186,
+          "display_IoU": 0.5185832968954963
+        },
+        {
+          "predicted_local_id": 420,
+          "reference_id": 46,
+          "intersection_px": 1469,
+          "display_IoU": 0.9734923790589795
+        },
+        {
+          "predicted_local_id": 380,
+          "reference_id": 47,
+          "intersection_px": 902,
+          "display_IoU": 0.4642305712815234
+        },
+        {
+          "predicted_local_id": 439,
+          "reference_id": 48,
+          "intersection_px": 1780,
+          "display_IoU": 0.9295039164490861
+        },
+        {
+          "predicted_local_id": 493,
+          "reference_id": 49,
+          "intersection_px": 1348,
+          "display_IoU": 0.8057381948595338
+        },
+        {
+          "predicted_local_id": 479,
+          "reference_id": 50,
+          "intersection_px": 1239,
+          "display_IoU": 0.9225614296351452
+        },
+        {
+          "predicted_local_id": 629,
+          "reference_id": 51,
+          "intersection_px": 194,
+          "display_IoU": 0.5388888888888889
+        },
+        {
+          "predicted_local_id": 494,
+          "reference_id": 52,
+          "intersection_px": 497,
+          "display_IoU": 0.5076608784473953
+        },
+        {
+          "predicted_local_id": 541,
+          "reference_id": 53,
+          "intersection_px": 186,
+          "display_IoU": 0.484375
+        },
+        {
+          "predicted_local_id": 528,
+          "reference_id": 54,
+          "intersection_px": 840,
+          "display_IoU": 0.46901172529313234
+        },
+        {
+          "predicted_local_id": 516,
+          "reference_id": 55,
+          "intersection_px": 413,
+          "display_IoU": 0.8227091633466136
+        },
+        {
+          "predicted_local_id": 572,
+          "reference_id": 56,
+          "intersection_px": 300,
+          "display_IoU": 0.6550218340611353
+        },
+        {
+          "predicted_local_id": 370,
+          "reference_id": 57,
+          "intersection_px": 537,
+          "display_IoU": 0.44937238493723847
+        },
+        {
+          "predicted_local_id": 577,
+          "reference_id": 58,
+          "intersection_px": 827,
+          "display_IoU": 0.8245264207377866
+        },
+        {
+          "predicted_local_id": 592,
+          "reference_id": 59,
+          "intersection_px": 311,
+          "display_IoU": 0.31414141414141417
+        },
+        {
+          "predicted_local_id": 526,
+          "reference_id": 61,
+          "intersection_px": 171,
+          "display_IoU": 0.26594090202177295
+        },
+        {
+          "predicted_local_id": 640,
+          "reference_id": 62,
+          "intersection_px": 324,
+          "display_IoU": 0.588021778584392
+        },
+        {
+          "predicted_local_id": 502,
+          "reference_id": 63,
+          "intersection_px": 223,
+          "display_IoU": 0.2477777777777778
+        },
+        {
+          "predicted_local_id": 620,
+          "reference_id": 65,
+          "intersection_px": 529,
+          "display_IoU": 0.9429590017825312
+        },
+        {
+          "predicted_local_id": 715,
+          "reference_id": 66,
+          "intersection_px": 223,
+          "display_IoU": 0.5915119363395226
+        },
+        {
+          "predicted_local_id": 649,
+          "reference_id": 68,
+          "intersection_px": 85,
+          "display_IoU": 0.9340659340659341
+        },
+        {
+          "predicted_local_id": 433,
+          "reference_id": 69,
+          "intersection_px": 686,
+          "display_IoU": 0.6608863198458574
+        },
+        {
+          "predicted_local_id": 652,
+          "reference_id": 70,
+          "intersection_px": 79,
+          "display_IoU": 0.9186046511627907
+        },
+        {
+          "predicted_local_id": 661,
+          "reference_id": 71,
+          "intersection_px": 322,
+          "display_IoU": 0.6984815618221258
+        },
+        {
+          "predicted_local_id": 578,
+          "reference_id": 72,
+          "intersection_px": 329,
+          "display_IoU": 0.37175141242937854
+        },
+        {
+          "predicted_local_id": 696,
+          "reference_id": 73,
+          "intersection_px": 74,
+          "display_IoU": 0.9367088607594937
+        },
+        {
+          "predicted_local_id": 709,
+          "reference_id": 74,
+          "intersection_px": 64,
+          "display_IoU": 0.9696969696969697
+        },
+        {
+          "predicted_local_id": 601,
+          "reference_id": 75,
+          "intersection_px": 1194,
+          "display_IoU": 0.903177004538578
+        },
+        {
+          "predicted_local_id": 747,
+          "reference_id": 76,
+          "intersection_px": 54,
+          "display_IoU": 0.9473684210526315
+        },
+        {
+          "predicted_local_id": 742,
+          "reference_id": 77,
+          "intersection_px": 202,
+          "display_IoU": 0.7651515151515151
+        },
+        {
+          "predicted_local_id": 11,
+          "reference_id": 78,
+          "intersection_px": 472,
+          "display_IoU": 0.4079515989628349
+        },
+        {
+          "predicted_local_id": 12,
+          "reference_id": 79,
+          "intersection_px": 447,
+          "display_IoU": 0.8781925343811395
+        },
+        {
+          "predicted_local_id": 36,
+          "reference_id": 80,
+          "intersection_px": 1119,
+          "display_IoU": 0.9747386759581882
+        },
+        {
+          "predicted_local_id": 94,
+          "reference_id": 81,
+          "intersection_px": 1031,
+          "display_IoU": 0.9608574091332712
+        },
+        {
+          "predicted_local_id": 130,
+          "reference_id": 82,
+          "intersection_px": 568,
+          "display_IoU": 0.9265905383360522
+        },
+        {
+          "predicted_local_id": 132,
+          "reference_id": 83,
+          "intersection_px": 2584,
+          "display_IoU": 0.9616672869371046
+        },
+        {
+          "predicted_local_id": 144,
+          "reference_id": 84,
+          "intersection_px": 549,
+          "display_IoU": 0.5706860706860707
+        },
+        {
+          "predicted_local_id": 167,
+          "reference_id": 85,
+          "intersection_px": 871,
+          "display_IoU": 0.39917506874427133
+        },
+        {
+          "predicted_local_id": 142,
+          "reference_id": 86,
+          "intersection_px": 412,
+          "display_IoU": 0.6176911544227887
+        },
+        {
+          "predicted_local_id": 192,
+          "reference_id": 87,
+          "intersection_px": 433,
+          "display_IoU": 0.9931192660550459
+        },
+        {
+          "predicted_local_id": 259,
+          "reference_id": 89,
+          "intersection_px": 590,
+          "display_IoU": 0.8501440922190202
+        },
+        {
+          "predicted_local_id": 272,
+          "reference_id": 90,
+          "intersection_px": 169,
+          "display_IoU": 0.6123188405797102
+        },
+        {
+          "predicted_local_id": 283,
+          "reference_id": 91,
+          "intersection_px": 2850,
+          "display_IoU": 0.8686376104846083
+        },
+        {
+          "predicted_local_id": 293,
+          "reference_id": 92,
+          "intersection_px": 897,
+          "display_IoU": 0.43927522037218414
+        },
+        {
+          "predicted_local_id": 226,
+          "reference_id": 93,
+          "intersection_px": 634,
+          "display_IoU": 0.6391129032258065
+        },
+        {
+          "predicted_local_id": 329,
+          "reference_id": 94,
+          "intersection_px": 409,
+          "display_IoU": 0.9191011235955057
+        },
+        {
+          "predicted_local_id": 387,
+          "reference_id": 95,
+          "intersection_px": 376,
+          "display_IoU": 0.8526077097505669
+        },
+        {
+          "predicted_local_id": 397,
+          "reference_id": 97,
+          "intersection_px": 348,
+          "display_IoU": 1.0
+        },
+        {
+          "predicted_local_id": 383,
+          "reference_id": 98,
+          "intersection_px": 250,
+          "display_IoU": 0.9689922480620154
+        },
+        {
+          "predicted_local_id": 405,
+          "reference_id": 99,
+          "intersection_px": 619,
+          "display_IoU": 0.9611801242236024
+        },
+        {
+          "predicted_local_id": 404,
+          "reference_id": 100,
+          "intersection_px": 1284,
+          "display_IoU": 0.9358600583090378
+        },
+        {
+          "predicted_local_id": 410,
+          "reference_id": 102,
+          "intersection_px": 1171,
+          "display_IoU": 0.8217543859649122
+        },
+        {
+          "predicted_local_id": 386,
+          "reference_id": 103,
+          "intersection_px": 880,
+          "display_IoU": 0.6853582554517134
+        },
+        {
+          "predicted_local_id": 434,
+          "reference_id": 104,
+          "intersection_px": 72,
+          "display_IoU": 1.0
+        },
+        {
+          "predicted_local_id": 430,
+          "reference_id": 105,
+          "intersection_px": 468,
+          "display_IoU": 0.9894291754756871
+        },
+        {
+          "predicted_local_id": 499,
+          "reference_id": 106,
+          "intersection_px": 301,
+          "display_IoU": 0.6983758700696056
+        },
+        {
+          "predicted_local_id": 471,
+          "reference_id": 107,
+          "intersection_px": 157,
+          "display_IoU": 0.6916299559471366
+        },
+        {
+          "predicted_local_id": 518,
+          "reference_id": 108,
+          "intersection_px": 278,
+          "display_IoU": 0.8633540372670807
+        },
+        {
+          "predicted_local_id": 559,
+          "reference_id": 109,
+          "intersection_px": 164,
+          "display_IoU": 0.5857142857142857
+        },
+        {
+          "predicted_local_id": 546,
+          "reference_id": 110,
+          "intersection_px": 592,
+          "display_IoU": 0.891566265060241
+        },
+        {
+          "predicted_local_id": 560,
+          "reference_id": 111,
+          "intersection_px": 154,
+          "display_IoU": 0.9746835443037974
+        },
+        {
+          "predicted_local_id": 557,
+          "reference_id": 112,
+          "intersection_px": 237,
+          "display_IoU": 0.9556451612903226
+        },
+        {
+          "predicted_local_id": 571,
+          "reference_id": 113,
+          "intersection_px": 558,
+          "display_IoU": 0.9670710571923743
+        },
+        {
+          "predicted_local_id": 587,
+          "reference_id": 114,
+          "intersection_px": 168,
+          "display_IoU": 0.9438202247191011
+        },
+        {
+          "predicted_local_id": 597,
+          "reference_id": 115,
+          "intersection_px": 184,
+          "display_IoU": 0.968421052631579
+        },
+        {
+          "predicted_local_id": 599,
+          "reference_id": 116,
+          "intersection_px": 344,
+          "display_IoU": 0.9717514124293786
+        },
+        {
+          "predicted_local_id": 611,
+          "reference_id": 117,
+          "intersection_px": 224,
+          "display_IoU": 0.9142857142857143
+        },
+        {
+          "predicted_local_id": 639,
+          "reference_id": 118,
+          "intersection_px": 231,
+          "display_IoU": 0.65625
+        },
+        {
+          "predicted_local_id": 506,
+          "reference_id": 120,
+          "intersection_px": 1297,
+          "display_IoU": 0.9529757531227039
+        },
+        {
+          "predicted_local_id": 358,
+          "reference_id": 122,
+          "intersection_px": 1458,
+          "display_IoU": 0.24019769357495882
+        },
+        {
+          "predicted_local_id": 268,
+          "reference_id": 123,
+          "intersection_px": 278,
+          "display_IoU": 0.9858156028368794
+        },
+        {
+          "predicted_local_id": 363,
+          "reference_id": 124,
+          "intersection_px": 394,
+          "display_IoU": 0.7665369649805448
+        },
+        {
+          "predicted_local_id": 393,
+          "reference_id": 125,
+          "intersection_px": 126,
+          "display_IoU": 0.9618320610687023
+        },
+        {
+          "predicted_local_id": 492,
+          "reference_id": 126,
+          "intersection_px": 507,
+          "display_IoU": 0.9675572519083969
+        },
+        {
+          "predicted_local_id": 614,
+          "reference_id": 127,
+          "intersection_px": 608,
+          "display_IoU": 0.5394853593611357
+        },
+        {
+          "predicted_local_id": 718,
+          "reference_id": 128,
+          "intersection_px": 950,
+          "display_IoU": 0.4886831275720165
+        },
+        {
+          "predicted_local_id": 137,
+          "reference_id": 129,
+          "intersection_px": 372,
+          "display_IoU": 0.2473404255319149
+        },
+        {
+          "predicted_local_id": 190,
+          "reference_id": 130,
+          "intersection_px": 1624,
+          "display_IoU": 0.9508196721311475
+        },
+        {
+          "predicted_local_id": 123,
+          "reference_id": 131,
+          "intersection_px": 863,
+          "display_IoU": 0.5317313616759088
+        },
+        {
+          "predicted_local_id": 665,
+          "reference_id": 132,
+          "intersection_px": 168,
+          "display_IoU": 0.9824561403508771
+        },
+        {
+          "predicted_local_id": 375,
+          "reference_id": 133,
+          "intersection_px": 1214,
+          "display_IoU": 0.5505668934240363
+        },
+        {
+          "predicted_local_id": 177,
+          "reference_id": 134,
+          "intersection_px": 740,
+          "display_IoU": 0.9736842105263158
+        },
+        {
+          "predicted_local_id": 593,
+          "reference_id": 135,
+          "intersection_px": 1486,
+          "display_IoU": 0.7147667147667147
+        },
+        {
+          "predicted_local_id": 213,
+          "reference_id": 136,
+          "intersection_px": 538,
+          "display_IoU": 0.6155606407322655
+        },
+        {
+          "predicted_local_id": 626,
+          "reference_id": 137,
+          "intersection_px": 457,
+          "display_IoU": 0.3946459412780656
+        },
+        {
+          "predicted_local_id": 464,
+          "reference_id": 138,
+          "intersection_px": 353,
+          "display_IoU": 0.7045908183632734
+        },
+        {
+          "predicted_local_id": 562,
+          "reference_id": 140,
+          "intersection_px": 72,
+          "display_IoU": 0.4768211920529801
+        },
+        {
+          "predicted_local_id": 519,
+          "reference_id": 141,
+          "intersection_px": 226,
+          "display_IoU": 0.9495798319327731
+        }
+      ],
+      "difference_counts": {
+        "0": 2654545,
+        "1": 81585,
+        "2": 31930,
+        "3": 3087,
+        "4": 44281
+      }
+    }
+  ],
+  "visualization_roi": [
+    865,
+    650,
+    1285,
+    970
+  ],
+  "label_origin": "TRGD model prediction; not an independent human reference",
+  "source_reference_sha256": "34956d047c0ef7322e3ef942b3f47d917532cba55dd616760befa8173136ff1e",
+  "root_id_npz_encoding": "Original predicted integer root_id; -1 means unassigned.",
+  "root_id_png_encoding": "uint16: 0 means unassigned, other values equal predicted root_id + 1.",
+  "binary_mask_encoding": {
+    "background": 0,
+    "root": 255
+  },
+  "temporal_encoding": {
+    "background": 0,
+    "existing_root": 1,
+    "new_root": 2
+  },
+  "difference_encoding": {
+    "0": "Outside reference without predicted ID",
+    "1": "Matched assignment on reference support",
+    "2": "Different or unmatched assignment on reference support",
+    "3": "Reference support without predicted ID",
+    "4": "Predicted ID outside known reference support; not necessarily false positive"
+  },
+  "scope": "Full four-period development field candidates. Figure shows only three selected clusters per period. IDs remain period-local.",
+  "evaluation": "Original training and evaluation reference, weights, and published metrics are unchanged. These candidates are not independent validation labels."
+}
