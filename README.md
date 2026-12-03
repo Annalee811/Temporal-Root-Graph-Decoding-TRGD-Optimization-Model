@@ -4,6 +4,8 @@ Adjacent-period field-of-view alignment, root/background segmentation, temporal 
 
 ## Current release
 
+The [RGB-backed comparison figure](figures/axis_comparison/README.md) shows four periods with matched original images, root-ID reference support, selected white segmentation overlays and labeled TRGD ownership. A square comprehensive version also includes the current association-stage learning curves and internal evaluation.
+
 The current coupled profile is `configs/association_release.json`, with nonlinear continuation parameters in `weights/trgd_association.json` and retained ConvLSTM/GAT weights. The [latest publication figure](figures/latest_trgd/README.md) shows three selected predicted root axes, their extracted pixels and colored ID labels, association-stage learning curves and current precision/F1 results. Validation B³ precision and F1 are 97.17% and 81.80%; internal spatial-holdout values are 94.21% and 79.20%. These are internal development measurements, with unchanged foreground and semantic pixels. See [the release report](results/association/README.md) for scope and reproduction.
 
 ```bash

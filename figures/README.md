@@ -1,5 +1,9 @@
 # Reproducible figures
 
+## Selected root-axis comparison
+
+The [RGB-backed four-period comparison](axis_comparison/README.md) displays original images, selected reference ownership, white selected segmentation masks and labeled TRGD ownership. The comprehensive square version includes current association-stage training curves and internal precision/F1 evaluation. Reproduce with `python scripts/plot_axis_comparison.py` after setting `ROOTGRAPH_FONT_DIR`.
+
 ## Root/background segmentation
 
 `segmentation_evaluation.pdf` shows pixel ROC, foreground operating-point metrics, parent-image skeleton-length agreement and the row-normalized confusion matrix. Evaluation uses 48 parent grids; each grid is reconstructed from native250 windows before scoring.

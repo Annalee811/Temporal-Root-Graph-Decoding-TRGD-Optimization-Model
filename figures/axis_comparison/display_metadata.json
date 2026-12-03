@@ -1,0 +1,109 @@
+{
+  "roi": [
+    865,
+    650,
+    1285,
+    970
+  ],
+  "periods": [
+    "T1",
+    "T2",
+    "T3",
+    "T4"
+  ],
+  "selection": [
+    {
+      "period": "T1",
+      "predicted_local_id": 274,
+      "display_label": "R45",
+      "selected_pixels": 752
+    },
+    {
+      "period": "T1",
+      "predicted_local_id": 275,
+      "display_label": "R46",
+      "selected_pixels": 1003
+    },
+    {
+      "period": "T1",
+      "predicted_local_id": 279,
+      "display_label": "R48",
+      "selected_pixels": 1688
+    },
+    {
+      "period": "T2",
+      "predicted_local_id": 395,
+      "display_label": "R45",
+      "selected_pixels": 1511
+    },
+    {
+      "period": "T2",
+      "predicted_local_id": 411,
+      "display_label": "R46",
+      "selected_pixels": 980
+    },
+    {
+      "period": "T2",
+      "predicted_local_id": 415,
+      "display_label": "R48",
+      "selected_pixels": 1361
+    },
+    {
+      "period": "T3",
+      "predicted_local_id": 390,
+      "display_label": "R45",
+      "selected_pixels": 1627
+    },
+    {
+      "period": "T3",
+      "predicted_local_id": 419,
+      "display_label": "R46",
+      "selected_pixels": 893
+    },
+    {
+      "period": "T3",
+      "predicted_local_id": 422,
+      "display_label": "R48",
+      "selected_pixels": 1168
+    },
+    {
+      "period": "T4",
+      "predicted_local_id": 413,
+      "display_label": "R45",
+      "selected_pixels": 1343
+    },
+    {
+      "period": "T4",
+      "predicted_local_id": 420,
+      "display_label": "R46",
+      "selected_pixels": 1002
+    },
+    {
+      "period": "T4",
+      "predicted_local_id": 439,
+      "display_label": "R48",
+      "selected_pixels": 1166
+    }
+  ],
+  "palette": {
+    "45": [
+      78,
+      121,
+      167
+    ],
+    "46": [
+      73,
+      143,
+      125
+    ],
+    "48": [
+      188,
+      152,
+      84
+    ]
+  },
+  "reference": "Saved human root-ID supervision projected through original graph ownership; not complete pixel-instance masks.",
+  "prediction": "Current predicted clusters, selected by one-to-one reference overlap matching for display only; selected cluster pixels are not clipped to reference support.",
+  "background": "Original native RGB values retained outside each selected overlay; no contrast adjustment, interpolation, gap filling or mask dilation.",
+  "scope": "Three illustrative clusters per period in one development field; display IDs do not establish persistent model tracking IDs."
+}
