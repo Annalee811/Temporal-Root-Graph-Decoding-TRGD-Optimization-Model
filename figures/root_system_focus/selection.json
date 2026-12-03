@@ -1,0 +1,350 @@
+{
+  "config": {
+    "roi": [
+      865,
+      650,
+      1285,
+      970
+    ],
+    "periods": [
+      "T1",
+      "T2",
+      "T3",
+      "T4"
+    ],
+    "display_axes": {
+      "45": {
+        "label": "R45",
+        "color": [
+          78,
+          121,
+          167
+        ]
+      },
+      "46": {
+        "label": "R46",
+        "color": [
+          73,
+          143,
+          125
+        ]
+      },
+      "99": {
+        "label": "R99",
+        "color": [
+          111,
+          148,
+          164
+        ]
+      },
+      "107": {
+        "label": "R107",
+        "color": [
+          188,
+          152,
+          84
+        ]
+      },
+      "106": {
+        "label": "R106",
+        "color": [
+          153,
+          127,
+          156
+        ]
+      },
+      "140": {
+        "label": "R140",
+        "color": [
+          169,
+          129,
+          101
+        ]
+      },
+      "57": {
+        "label": "R57",
+        "color": [
+          133,
+          142,
+          152
+        ]
+      }
+    },
+    "additional_predicted_branch": {
+      "T3": [
+        495
+      ],
+      "T4": [
+        497
+      ]
+    },
+    "additional_branch_color": [
+      160,
+      104,
+      128
+    ],
+    "detail_roi": [
+      83,
+      210,
+      151,
+      292
+    ],
+    "scope": "Illustrative selection of both connected R45/R46 axes and visually associated lateral branches R99/R107/R106/R140/R57. Branch roles are image-based display choices, not verified biological parent-child labels or a new model output. The additional fine branch has no known reference root ID."
+  },
+  "selections": [
+    {
+      "period": "T1",
+      "predicted_clusters": [
+        {
+          "local_id": 274,
+          "display_role": "45",
+          "pixels": 752
+        },
+        {
+          "local_id": 275,
+          "display_role": "46",
+          "pixels": 1003
+        },
+        {
+          "local_id": 313,
+          "display_role": "45",
+          "pixels": 667
+        },
+        {
+          "local_id": 342,
+          "display_role": "140",
+          "pixels": 216
+        },
+        {
+          "local_id": 348,
+          "display_role": "140",
+          "pixels": 76
+        }
+      ]
+    },
+    {
+      "period": "T2",
+      "predicted_clusters": [
+        {
+          "local_id": 395,
+          "display_role": "45",
+          "pixels": 1511
+        },
+        {
+          "local_id": 397,
+          "display_role": "99",
+          "pixels": 683
+        },
+        {
+          "local_id": 411,
+          "display_role": "46",
+          "pixels": 980
+        },
+        {
+          "local_id": 432,
+          "display_role": "106",
+          "pixels": 19
+        },
+        {
+          "local_id": 440,
+          "display_role": "106",
+          "pixels": 630
+        },
+        {
+          "local_id": 447,
+          "display_role": "45",
+          "pixels": 39
+        },
+        {
+          "local_id": 450,
+          "display_role": "107",
+          "pixels": 342
+        },
+        {
+          "local_id": 483,
+          "display_role": "107",
+          "pixels": 27
+        },
+        {
+          "local_id": 504,
+          "display_role": "140",
+          "pixels": 315
+        }
+      ]
+    },
+    {
+      "period": "T3",
+      "predicted_clusters": [
+        {
+          "local_id": 348,
+          "display_role": "45",
+          "pixels": 59
+        },
+        {
+          "local_id": 390,
+          "display_role": "45",
+          "pixels": 1627
+        },
+        {
+          "local_id": 392,
+          "display_role": "99",
+          "pixels": 741
+        },
+        {
+          "local_id": 408,
+          "display_role": "45",
+          "pixels": 116
+        },
+        {
+          "local_id": 419,
+          "display_role": "46",
+          "pixels": 893
+        },
+        {
+          "local_id": 459,
+          "display_role": "106",
+          "pixels": 587
+        },
+        {
+          "local_id": 466,
+          "display_role": "107",
+          "pixels": 418
+        },
+        {
+          "local_id": 477,
+          "display_role": "45",
+          "pixels": 622
+        },
+        {
+          "local_id": 498,
+          "display_role": "107",
+          "pixels": 43
+        },
+        {
+          "local_id": 523,
+          "display_role": "140",
+          "pixels": 59
+        },
+        {
+          "local_id": 544,
+          "display_role": "57",
+          "pixels": 82
+        },
+        {
+          "local_id": 495,
+          "display_role": "fine_branch",
+          "pixels": 103
+        }
+      ]
+    },
+    {
+      "period": "T4",
+      "predicted_clusters": [
+        {
+          "local_id": 353,
+          "display_role": "45",
+          "pixels": 39
+        },
+        {
+          "local_id": 405,
+          "display_role": "99",
+          "pixels": 738
+        },
+        {
+          "local_id": 413,
+          "display_role": "45",
+          "pixels": 1343
+        },
+        {
+          "local_id": 415,
+          "display_role": "45",
+          "pixels": 113
+        },
+        {
+          "local_id": 420,
+          "display_role": "46",
+          "pixels": 1002
+        },
+        {
+          "local_id": 441,
+          "display_role": "45",
+          "pixels": 7
+        },
+        {
+          "local_id": 445,
+          "display_role": "106",
+          "pixels": 39
+        },
+        {
+          "local_id": 458,
+          "display_role": "106",
+          "pixels": 25
+        },
+        {
+          "local_id": 459,
+          "display_role": "106",
+          "pixels": 116
+        },
+        {
+          "local_id": 470,
+          "display_role": "106",
+          "pixels": 46
+        },
+        {
+          "local_id": 471,
+          "display_role": "107",
+          "pixels": 384
+        },
+        {
+          "local_id": 499,
+          "display_role": "106",
+          "pixels": 349
+        },
+        {
+          "local_id": 532,
+          "display_role": "45",
+          "pixels": 419
+        },
+        {
+          "local_id": 533,
+          "display_role": "107",
+          "pixels": 37
+        },
+        {
+          "local_id": 536,
+          "display_role": "107",
+          "pixels": 8
+        },
+        {
+          "local_id": 538,
+          "display_role": "107",
+          "pixels": 25
+        },
+        {
+          "local_id": 562,
+          "display_role": "140",
+          "pixels": 75
+        },
+        {
+          "local_id": 591,
+          "display_role": "140",
+          "pixels": 19
+        },
+        {
+          "local_id": 497,
+          "display_role": "fine_branch",
+          "pixels": 168
+        }
+      ]
+    }
+  ],
+  "source_pdf_sha256": "cffdb9d5d80d169c67bc09bf9cee9863d8b1dcc95e29373960aab7a59ccf3b55",
+  "unchanged_pdf_region": [
+    0,
+    528,
+    864,
+    864
+  ],
+  "selection": "Complete predicted clusters chosen by dominant reference overlap plus explicit image-selected fine branch clusters. Roles are display choices, not predicted biological genealogy. No reference or model labels changed.",
+  "reference": "Saved partial graph-projected human root-ID support. Unknown fine branch has no reference overlay."
+}
