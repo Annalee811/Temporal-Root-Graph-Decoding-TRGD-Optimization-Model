@@ -274,10 +274,20 @@ See [the ownership report](results/ownership/README.md) for measured comparisons
 
 ## Root-ID supervision visualization
 
-The [root-ID supervision figure](figures/root_id_supervision/README.md) compares the stored human reference with the latest TRGD ownership across four periods. It also shows the measured training trajectory of the released neural checkpoint and same-root precision–recall curves on labeled validation edges. Display matching is one-to-one and preserves unmatched fragments and missing ownership.
+The [root-ID supervision figure](figures/root_id_supervision/README.md) compares the stored human reference with the latest TRGD ownership across four periods. It also shows the measured training trajectory of the released neural checkpoint and same-root precision–recall curves on labeled validation edges. White root traces and black ID tags provide a monochrome display. Matching is one-to-one and preserves distinct fragment identifiers and missing ownership.
 
 ```bash
 python scripts/plot_root_id_supervision.py
+```
+
+## Learned root continuity
+
+The coupled TRGD decoder now includes a root-ID-supervised association head and global endpoint matching to reduce fragmented root ownership. The neural checkpoint and two-state semantic maps are retained. The default CLI profile is `configs/continuity_release.json`; the additional learned head is `weights/trgd_continuity.json`.
+
+Validation B³ F1 is 80.7785% (previously 76.5899%), and internal spatial-holdout B³ F1 is 77.3844% (previously 74.6927%). Ownership precision decreases by 0.52 and 0.41 percentage points, respectively. These are development-sequence ownership measurements, with unchanged semantic Dice. See [the complete report](results/continuity/README.md) and [publication comparison](figures/continuity/README.md) for results, scope and reproduction commands.
+
+```bash
+python scripts/plot_continuity.py
 ```
 
 ## Docker

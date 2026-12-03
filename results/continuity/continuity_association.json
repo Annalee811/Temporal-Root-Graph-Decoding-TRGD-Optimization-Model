@@ -1,0 +1,5339 @@
+{
+  "threshold": 0.65,
+  "accepted": [
+    {
+      "period": "T1",
+      "axis_a": 191,
+      "axis_b": 206,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 12.36931687685298,
+      "facing": 0.9994449069791544,
+      "alignment": 1.0,
+      "point_a": [
+        285.0,
+        475.0
+      ],
+      "point_b": [
+        273.0,
+        478.0
+      ],
+      "same_root_probability": 0.9713843464851379,
+      "continuity_score": 0.9225807392996763,
+      "matching_weight": 1.958900090058681
+    },
+    {
+      "period": "T1",
+      "axis_a": 193,
+      "axis_b": 203,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9701425001453318,
+      "alignment": 0.9960973129748616,
+      "point_a": [
+        255.0,
+        467.0
+      ],
+      "point_b": [
+        254.0,
+        469.0
+      ],
+      "same_root_probability": 0.9241096377372742,
+      "continuity_score": 0.916829271003094,
+      "matching_weight": 1.880596324716732
+    },
+    {
+      "period": "T1",
+      "axis_a": 180,
+      "axis_b": 183,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.0,
+      "facing": 0.9899494936611665,
+      "alignment": 0.9999999999999999,
+      "point_a": [
+        107.0,
+        437.0
+      ],
+      "point_b": [
+        109.0,
+        437.0
+      ],
+      "same_root_probability": 0.9351926445960999,
+      "continuity_score": 0.9134162420168822,
+      "matching_weight": 1.8370402282984994
+    },
+    {
+      "period": "T1",
+      "axis_a": 185,
+      "axis_b": 209,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 15.264337522473747,
+      "facing": 0.9892495993773688,
+      "alignment": 0.9999999999999998,
+      "point_a": [
+        102.0,
+        475.0
+      ],
+      "point_b": [
+        89.0,
+        483.0
+      ],
+      "same_root_probability": 0.9275321364402771,
+      "continuity_score": 0.9027887604090452,
+      "matching_weight": 1.7095630483245343
+    },
+    {
+      "period": "T1",
+      "axis_a": 179,
+      "axis_b": 198,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 10.295630140987,
+      "facing": 0.9947814386110521,
+      "alignment": 0.9999999999999998,
+      "point_a": [
+        266.0,
+        453.0
+      ],
+      "point_b": [
+        275.0,
+        458.0
+      ],
+      "same_root_probability": 0.9364631175994873,
+      "continuity_score": 0.8956948498445876,
+      "matching_weight": 1.6312398381164983
+    },
+    {
+      "period": "T1",
+      "axis_a": 198,
+      "axis_b": 223,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 11.313708498984761,
+      "facing": 0.9970544855015814,
+      "alignment": 0.9970544855015816,
+      "point_a": [
+        323.0,
+        489.0
+      ],
+      "point_b": [
+        331.0,
+        497.0
+      ],
+      "same_root_probability": 0.9154916405677795,
+      "continuity_score": 0.8883377832927865,
+      "matching_weight": 1.5545399054186957
+    },
+    {
+      "period": "T1",
+      "axis_a": 197,
+      "axis_b": 213,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 8.48528137423857,
+      "facing": 0.993883734673619,
+      "alignment": 0.9938837346736189,
+      "point_a": [
+        250.0,
+        478.0
+      ],
+      "point_b": [
+        244.0,
+        484.0
+      ],
+      "same_root_probability": 0.9021226167678833,
+      "continuity_score": 0.8838334981851279,
+      "matching_weight": 1.5095933370550578
+    },
+    {
+      "period": "T1",
+      "axis_a": 117,
+      "axis_b": 119,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.385164807134504,
+      "facing": 0.99970269064305,
+      "alignment": 0.9999999999999998,
+      "point_a": [
+        164.0,
+        328.0
+      ],
+      "point_b": [
+        169.0,
+        330.0
+      ],
+      "same_root_probability": 0.8969514966011047,
+      "continuity_score": 0.8741127051244355,
+      "matching_weight": 1.4187830906207983
+    },
+    {
+      "period": "T1",
+      "axis_a": 260,
+      "axis_b": 265,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9982743731749958,
+      "alignment": 0.9999999999999998,
+      "point_a": [
+        1310.0,
+        667.0
+      ],
+      "point_b": [
+        1311.0,
+        669.0
+      ],
+      "same_root_probability": 0.837090253829956,
+      "continuity_score": 0.8718534803535046,
+      "matching_weight": 1.3984078802612583
+    },
+    {
+      "period": "T1",
+      "axis_a": 18,
+      "axis_b": 49,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9647638212377322,
+      "alignment": 0.9846232660466405,
+      "point_a": [
+        138.0,
+        112.0
+      ],
+      "point_b": [
+        139.0,
+        113.0
+      ],
+      "same_root_probability": 0.9369310736656189,
+      "continuity_score": 0.8525427300132918,
+      "matching_weight": 1.2341080104779323
+    },
+    {
+      "period": "T1",
+      "axis_a": 92,
+      "axis_b": 108,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.8284271247461903,
+      "facing": 0.9284766908852592,
+      "alignment": 0.9769000173962618,
+      "point_a": [
+        354.0,
+        292.0
+      ],
+      "point_b": [
+        352.0,
+        294.0
+      ],
+      "same_root_probability": 0.868131697177887,
+      "continuity_score": 0.8512840722982914,
+      "matching_weight": 1.223358715470295
+    },
+    {
+      "period": "T1",
+      "axis_a": 366,
+      "axis_b": 404,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 6.4031242374328485,
+      "facing": 0.9638111202541978,
+      "alignment": 0.9934800715262959,
+      "point_a": [
+        153.0,
+        1045.0
+      ],
+      "point_b": [
+        158.0,
+        1049.0
+      ],
+      "same_root_probability": 0.9078174233436584,
+      "continuity_score": 0.8495954344141771,
+      "matching_weight": 1.2117403080696396
+    },
+    {
+      "period": "T1",
+      "axis_a": 120,
+      "axis_b": 131,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 3.605551275463989,
+      "facing": 0.9805806756909202,
+      "alignment": 0.9863939238321439,
+      "point_a": [
+        308.0,
+        352.0
+      ],
+      "point_b": [
+        310.0,
+        355.0
+      ],
+      "same_root_probability": 0.8391212821006775,
+      "continuity_score": 0.8467164414780378,
+      "matching_weight": 1.1886765129606731
+    },
+    {
+      "period": "T1",
+      "axis_a": 262,
+      "axis_b": 267,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.0,
+      "facing": 0.9615239476408232,
+      "alignment": 0.9907115796044094,
+      "point_a": [
+        1530.0,
+        688.0
+      ],
+      "point_b": [
+        1528.0,
+        688.0
+      ],
+      "same_root_probability": 0.8791931867599487,
+      "continuity_score": 0.8433845459919369,
+      "matching_weight": 1.1636615039507463
+    },
+    {
+      "period": "T1",
+      "axis_a": 111,
+      "axis_b": 114,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9863939238321437,
+      "alignment": 0.9708796594818272,
+      "point_a": [
+        414.0,
+        316.0
+      ],
+      "point_b": [
+        415.0,
+        317.0
+      ],
+      "same_root_probability": 0.8977603316307068,
+      "continuity_score": 0.8433090029302555,
+      "matching_weight": 1.1611065054756018
+    },
+    {
+      "period": "T1",
+      "axis_a": 4,
+      "axis_b": 42,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 3.605551275463989,
+      "facing": 0.9587981127083873,
+      "alignment": 0.9860160138437979,
+      "point_a": [
+        626.0,
+        96.0
+      ],
+      "point_b": [
+        623.0,
+        98.0
+      ],
+      "same_root_probability": 0.8163402676582336,
+      "continuity_score": 0.8407397526354093,
+      "matching_weight": 1.1433049151227705
+    },
+    {
+      "period": "T1",
+      "axis_a": 355,
+      "axis_b": 440,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 6.082762530298219,
+      "facing": 0.9997296931968458,
+      "alignment": 0.9999999999999999,
+      "point_a": [
+        1018.0,
+        1074.0
+      ],
+      "point_b": [
+        1012.0,
+        1075.0
+      ],
+      "same_root_probability": 0.8210912346839905,
+      "continuity_score": 0.8106181952679359,
+      "matching_weight": 0.934992844006019
+    },
+    {
+      "period": "T1",
+      "axis_a": 113,
+      "axis_b": 117,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 6.324555320336759,
+      "facing": 0.9805806756909202,
+      "alignment": 0.9934800715262959,
+      "point_a": [
+        146.0,
+        320.0
+      ],
+      "point_b": [
+        152.0,
+        322.0
+      ],
+      "same_root_probability": 0.8567230701446533,
+      "continuity_score": 0.8081418827003516,
+      "matching_weight": 0.9182903127980802
+    },
+    {
+      "period": "T1",
+      "axis_a": 353,
+      "axis_b": 366,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.0,
+      "facing": 0.8682431421244593,
+      "alignment": 0.9934800715262959,
+      "point_a": [
+        33.0,
+        987.0
+      ],
+      "point_b": [
+        35.0,
+        987.0
+      ],
+      "same_root_probability": 0.9150621294975281,
+      "continuity_score": 0.806120589364028,
+      "matching_weight": 0.9053057735241203
+    },
+    {
+      "period": "T1",
+      "axis_a": 368,
+      "axis_b": 397,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 7.810249675906654,
+      "facing": 0.9674590226811287,
+      "alignment": 0.993671178023366,
+      "point_a": [
+        165.0,
+        1037.0
+      ],
+      "point_b": [
+        171.0,
+        1042.0
+      ],
+      "same_root_probability": 0.8202735781669617,
+      "continuity_score": 0.7783642454666299,
+      "matching_weight": 0.7364872168149784
+    },
+    {
+      "period": "T1",
+      "axis_a": 369,
+      "axis_b": 376,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.0,
+      "facing": 0.9730802874900095,
+      "alignment": 0.995893206467704,
+      "point_a": [
+        200.0,
+        1008.0
+      ],
+      "point_b": [
+        196.0,
+        1011.0
+      ],
+      "same_root_probability": 0.7610145211219788,
+      "continuity_score": 0.7572794526249059,
+      "matching_weight": 0.6183716848122778
+    },
+    {
+      "period": "T1",
+      "axis_a": 131,
+      "axis_b": 139,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 11.704699910719626,
+      "facing": 0.9633754854170542,
+      "alignment": 0.9769000173962616,
+      "point_a": [
+        315.0,
+        362.0
+      ],
+      "point_b": [
+        319.0,
+        373.0
+      ],
+      "same_root_probability": 0.8650963306427002,
+      "continuity_score": 0.7571638988363082,
+      "matching_weight": 0.6158437993798361
+    },
+    {
+      "period": "T1",
+      "axis_a": 300,
+      "axis_b": 302,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9486832980505137,
+      "alignment": 0.9296815004654511,
+      "point_a": [
+        719.0,
+        820.0
+      ],
+      "point_b": [
+        721.0,
+        821.0
+      ],
+      "same_root_probability": 0.9087803363800049,
+      "continuity_score": 0.7567151839332665,
+      "matching_weight": 0.6086830415605045
+    },
+    {
+      "period": "T1",
+      "axis_a": 108,
+      "axis_b": 143,
+      "end_a": 1,
+      "end_b": 1,
+      "distance_px": 12.206555615733702,
+      "facing": 0.978890832630392,
+      "alignment": 0.9934800715262959,
+      "point_a": [
+        161.0,
+        396.0
+      ],
+      "point_b": [
+        151.0,
+        389.0
+      ],
+      "same_root_probability": 0.46326324343681335,
+      "continuity_score": 0.7520795906473614,
+      "matching_weight": 0.5900431910963078
+    },
+    {
+      "period": "T1",
+      "axis_a": 279,
+      "axis_b": 289,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9647638212377322,
+      "alignment": 0.9083809361473442,
+      "point_a": [
+        1100.0,
+        796.0
+      ],
+      "point_b": [
+        1101.0,
+        797.0
+      ],
+      "same_root_probability": 0.9291338920593262,
+      "continuity_score": 0.7416369324143085,
+      "matching_weight": 0.5262928648168845
+    },
+    {
+      "period": "T1",
+      "axis_a": 306,
+      "axis_b": 323,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 7.0710678118654755,
+      "facing": 0.9907115796044094,
+      "alignment": 0.9907115796044094,
+      "point_a": [
+        196.0,
+        903.0
+      ],
+      "point_b": [
+        203.0,
+        904.0
+      ],
+      "same_root_probability": 0.7940548062324524,
+      "continuity_score": 0.7280675680388055,
+      "matching_weight": 0.4648721831548628
+    },
+    {
+      "period": "T1",
+      "axis_a": 432,
+      "axis_b": 436,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 11.0,
+      "facing": 1.0,
+      "alignment": 1.0,
+      "point_a": [
+        818.0,
+        1073.0
+      ],
+      "point_b": [
+        807.0,
+        1073.0
+      ],
+      "same_root_probability": 0.796746551990509,
+      "continuity_score": 0.712947666678261,
+      "matching_weight": 0.3907042653406594
+    },
+    {
+      "period": "T1",
+      "axis_a": 376,
+      "axis_b": 390,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9863939238321437,
+      "alignment": 0.9863939238321439,
+      "point_a": [
+        180.0,
+        1031.0
+      ],
+      "point_b": [
+        179.0,
+        1032.0
+      ],
+      "same_root_probability": 0.629385769367218,
+      "continuity_score": 0.7056194107958949,
+      "matching_weight": 0.35380274665151035
+    },
+    {
+      "period": "T1",
+      "axis_a": 55,
+      "axis_b": 70,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 10.770329614269007,
+      "facing": 0.9716676031619469,
+      "alignment": 0.9486832980505137,
+      "point_a": [
+        647.0,
+        180.0
+      ],
+      "point_b": [
+        657.0,
+        184.0
+      ],
+      "same_root_probability": 0.8955639004707336,
+      "continuity_score": 0.7050279296555213,
+      "matching_weight": 0.3471858648997252
+    },
+    {
+      "period": "T1",
+      "axis_a": 294,
+      "axis_b": 300,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 9.219544457292887,
+      "facing": 0.9827105785204017,
+      "alignment": 0.9919979117236187,
+      "point_a": [
+        696.0,
+        815.0
+      ],
+      "point_b": [
+        705.0,
+        817.0
+      ],
+      "same_root_probability": 0.9129009246826172,
+      "continuity_score": 0.6978030528337393,
+      "matching_weight": 0.3170185386934036
+    },
+    {
+      "period": "T1",
+      "axis_a": 189,
+      "axis_b": 193,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 3.605551275463989,
+      "facing": 0.9927337820337082,
+      "alignment": 0.9960973129748616,
+      "point_a": [
+        268.0,
+        452.0
+      ],
+      "point_b": [
+        266.0,
+        455.0
+      ],
+      "same_root_probability": 0.825705349445343,
+      "continuity_score": 0.6970822155301575,
+      "matching_weight": 0.31401245267269995
+    },
+    {
+      "period": "T1",
+      "axis_a": 163,
+      "axis_b": 197,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 18.027756377319946,
+      "facing": 0.962650940153899,
+      "alignment": 0.9708796594818271,
+      "point_a": [
+        279.0,
+        443.0
+      ],
+      "point_b": [
+        269.0,
+        458.0
+      ],
+      "same_root_probability": 0.7893718481063843,
+      "continuity_score": 0.6970346306217994,
+      "matching_weight": 0.31126534582556964
+    },
+    {
+      "period": "T1",
+      "axis_a": 358,
+      "axis_b": 417,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 8.246211251235321,
+      "facing": 0.9946917938265512,
+      "alignment": 0.9907115796044094,
+      "point_a": [
+        1871.0,
+        1058.0
+      ],
+      "point_b": [
+        1863.0,
+        1060.0
+      ],
+      "same_root_probability": 0.7532033324241638,
+      "continuity_score": 0.6945559473427194,
+      "matching_weight": 0.3015380380836753
+    },
+    {
+      "period": "T1",
+      "axis_a": 61,
+      "axis_b": 67,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 13.0,
+      "facing": 0.9615239476408232,
+      "alignment": 1.0,
+      "point_a": [
+        42.0,
+        169.0
+      ],
+      "point_b": [
+        29.0,
+        169.0
+      ],
+      "same_root_probability": 0.9069945812225342,
+      "continuity_score": 0.6863231230340998,
+      "matching_weight": 0.2639459314336535
+    },
+    {
+      "period": "T1",
+      "axis_a": 332,
+      "axis_b": 340,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9647638212377322,
+      "alignment": 0.9083809361473442,
+      "point_a": [
+        782.0,
+        931.0
+      ],
+      "point_b": [
+        783.0,
+        932.0
+      ],
+      "same_root_probability": 0.9284711480140686,
+      "continuity_score": 0.687687640892078,
+      "matching_weight": 0.26112977173768
+    },
+    {
+      "period": "T1",
+      "axis_a": 276,
+      "axis_b": 278,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9486832980505137,
+      "alignment": 0.9656157585206695,
+      "point_a": [
+        1587.0,
+        779.0
+      ],
+      "point_b": [
+        1585.0,
+        780.0
+      ],
+      "same_root_probability": 0.7597548961639404,
+      "continuity_score": 0.6823457259066606,
+      "matching_weight": 0.24209522334940495
+    },
+    {
+      "period": "T1",
+      "axis_a": 31,
+      "axis_b": 41,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 14.212670403551895,
+      "facing": 0.9861570423161174,
+      "alignment": 0.994893406256615,
+      "point_a": [
+        122.0,
+        87.0
+      ],
+      "point_b": [
+        113.0,
+        98.0
+      ],
+      "same_root_probability": 0.5120927095413208,
+      "continuity_score": 0.6690517822007376,
+      "matching_weight": 0.18434967030027416
+    },
+    {
+      "period": "T1",
+      "axis_a": 149,
+      "axis_b": 218,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9970544855015814,
+      "alignment": 0.988235294117647,
+      "point_a": [
+        1227.0,
+        491.0
+      ],
+      "point_b": [
+        1226.0,
+        492.0
+      ],
+      "same_root_probability": 0.5976048707962036,
+      "continuity_score": 0.6567300598598514,
+      "matching_weight": 0.1285402521286873
+    },
+    {
+      "period": "T2",
+      "axis_a": 32,
+      "axis_b": 39,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.0,
+      "facing": 0.9340518348510854,
+      "alignment": 1.0,
+      "point_a": [
+        1431.0,
+        50.0
+      ],
+      "point_b": [
+        1427.0,
+        53.0
+      ],
+      "same_root_probability": 0.9466367363929749,
+      "continuity_score": 0.9403969462846409,
+      "matching_weight": 2.2395560514092403
+    },
+    {
+      "period": "T2",
+      "axis_a": 428,
+      "axis_b": 449,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 9.899494936611665,
+      "facing": 0.995893206467704,
+      "alignment": 0.995893206467704,
+      "point_a": [
+        1104.0,
+        795.0
+      ],
+      "point_b": [
+        1111.0,
+        802.0
+      ],
+      "same_root_probability": 0.9438784122467041,
+      "continuity_score": 0.92065118002548,
+      "matching_weight": 1.931777760568499
+    },
+    {
+      "period": "T2",
+      "axis_a": 415,
+      "axis_b": 428,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9958932064677037,
+      "alignment": 0.9860160138437979,
+      "point_a": [
+        1098.0,
+        788.0
+      ],
+      "point_b": [
+        1099.0,
+        789.0
+      ],
+      "same_root_probability": 0.8812559247016907,
+      "continuity_score": 0.9163839116176169,
+      "matching_weight": 1.8737618409926813
+    },
+    {
+      "period": "T2",
+      "axis_a": 577,
+      "axis_b": 617,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.385164807134504,
+      "facing": 0.9904048953654894,
+      "alignment": 1.0000000000000002,
+      "point_a": [
+        152.0,
+        1044.0
+      ],
+      "point_b": [
+        157.0,
+        1046.0
+      ],
+      "same_root_probability": 0.9152503609657288,
+      "continuity_score": 0.914130791146139,
+      "matching_weight": 1.8461091390033617
+    },
+    {
+      "period": "T2",
+      "axis_a": 508,
+      "axis_b": 528,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9828721869343219,
+      "alignment": 0.9711364222667794,
+      "point_a": [
+        1521.0,
+        951.0
+      ],
+      "point_b": [
+        1519.0,
+        952.0
+      ],
+      "same_root_probability": 0.9324295520782471,
+      "continuity_score": 0.9118629792034343,
+      "matching_weight": 1.8146715124736965
+    },
+    {
+      "period": "T2",
+      "axis_a": 219,
+      "axis_b": 265,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 14.142135623730951,
+      "facing": 0.9899494936611665,
+      "alignment": 0.9899494936611665,
+      "point_a": [
+        1771.0,
+        434.0
+      ],
+      "point_b": [
+        1785.0,
+        436.0
+      ],
+      "same_root_probability": 0.8849836587905884,
+      "continuity_score": 0.8971173041549699,
+      "matching_weight": 1.6455529044039834
+    },
+    {
+      "period": "T2",
+      "axis_a": 494,
+      "axis_b": 498,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.0990195135927845,
+      "facing": 0.9967290481146759,
+      "alignment": 1.0,
+      "point_a": [
+        256.0,
+        909.0
+      ],
+      "point_b": [
+        261.0,
+        910.0
+      ],
+      "same_root_probability": 0.8964000940322876,
+      "continuity_score": 0.8946886820294535,
+      "matching_weight": 1.6205157115847972
+    },
+    {
+      "period": "T2",
+      "axis_a": 477,
+      "axis_b": 479,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 6.082762530298219,
+      "facing": 0.9713990064967775,
+      "alignment": 0.9919979117236187,
+      "point_a": [
+        95.0,
+        873.0
+      ],
+      "point_b": [
+        101.0,
+        874.0
+      ],
+      "same_root_probability": 0.9383078217506409,
+      "continuity_score": 0.8859416241080927,
+      "matching_weight": 1.5301012576303472
+    },
+    {
+      "period": "T2",
+      "axis_a": 69,
+      "axis_b": 75,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.987762965329069,
+      "alignment": 0.9948934062566152,
+      "point_a": [
+        148.0,
+        126.0
+      ],
+      "point_b": [
+        150.0,
+        127.0
+      ],
+      "same_root_probability": 0.8805481791496277,
+      "continuity_score": 0.8840679436484883,
+      "matching_weight": 1.511979752837335
+    },
+    {
+      "period": "T2",
+      "axis_a": 6,
+      "axis_b": 27,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 8.94427190999916,
+      "facing": 0.9161573349021892,
+      "alignment": 0.9999035633345557,
+      "point_a": [
+        705.0,
+        28.0
+      ],
+      "point_b": [
+        697.0,
+        32.0
+      ],
+      "same_root_probability": 0.859975278377533,
+      "continuity_score": 0.8799264870481314,
+      "matching_weight": 1.4726853513180873
+    },
+    {
+      "period": "T2",
+      "axis_a": 70,
+      "axis_b": 72,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 8.246211251235321,
+      "facing": 0.9946917938265512,
+      "alignment": 0.9999999999999999,
+      "point_a": [
+        212.0,
+        117.0
+      ],
+      "point_b": [
+        220.0,
+        119.0
+      ],
+      "same_root_probability": 0.8940430283546448,
+      "continuity_score": 0.8746164201405056,
+      "matching_weight": 1.4233685273379724
+    },
+    {
+      "period": "T2",
+      "axis_a": 271,
+      "axis_b": 274,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 3.605551275463989,
+      "facing": 0.9832820049844602,
+      "alignment": 0.9934800715262959,
+      "point_a": [
+        250.0,
+        450.0
+      ],
+      "point_b": [
+        253.0,
+        452.0
+      ],
+      "same_root_probability": 0.9195486903190613,
+      "continuity_score": 0.8740210308894221,
+      "matching_weight": 1.4172982557156397
+    },
+    {
+      "period": "T2",
+      "axis_a": 667,
+      "axis_b": 687,
+      "end_a": 1,
+      "end_b": 1,
+      "distance_px": 2.0,
+      "facing": 0.9899494936611665,
+      "alignment": 0.9899494936611665,
+      "point_a": [
+        2331.0,
+        1082.0
+      ],
+      "point_b": [
+        2333.0,
+        1082.0
+      ],
+      "same_root_probability": 0.8518310189247131,
+      "continuity_score": 0.8736133165940977,
+      "matching_weight": 1.4132474658270495
+    },
+    {
+      "period": "T2",
+      "axis_a": 127,
+      "axis_b": 261,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 12.041594578792296,
+      "facing": 0.9486832980505137,
+      "alignment": 0.9919979117236187,
+      "point_a": [
+        1551.0,
+        431.0
+      ],
+      "point_b": [
+        1539.0,
+        432.0
+      ],
+      "same_root_probability": 0.9176954030990601,
+      "continuity_score": 0.862502274533401,
+      "matching_weight": 1.3163909938996448
+    },
+    {
+      "period": "T2",
+      "axis_a": 61,
+      "axis_b": 93,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.0,
+      "facing": 0.9899494936611665,
+      "alignment": 0.9899494936611665,
+      "point_a": [
+        1355.0,
+        152.0
+      ],
+      "point_b": [
+        1360.0,
+        152.0
+      ],
+      "same_root_probability": 0.8695626258850098,
+      "continuity_score": 0.8597417304137314,
+      "matching_weight": 1.2931022657854234
+    },
+    {
+      "period": "T2",
+      "axis_a": 395,
+      "axis_b": 693,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 8.602325267042627,
+      "facing": 0.9769000173962616,
+      "alignment": 0.9882102372837738,
+      "point_a": [
+        1251.0,
+        1076.0
+      ],
+      "point_b": [
+        1256.0,
+        1083.0
+      ],
+      "same_root_probability": 0.9223618507385254,
+      "continuity_score": 0.8578895385335805,
+      "matching_weight": 1.2776525107076324
+    },
+    {
+      "period": "T2",
+      "axis_a": 364,
+      "axis_b": 399,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.8284271247461903,
+      "facing": 0.9647638212377322,
+      "alignment": 1.0000000000000002,
+      "point_a": [
+        2421.0,
+        707.0
+      ],
+      "point_b": [
+        2419.0,
+        709.0
+      ],
+      "same_root_probability": 0.8878136277198792,
+      "continuity_score": 0.8465853649052032,
+      "matching_weight": 1.1890275434524915
+    },
+    {
+      "period": "T2",
+      "axis_a": 528,
+      "axis_b": 537,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 3.0,
+      "facing": 0.9191450300180578,
+      "alignment": 0.9656157585206695,
+      "point_a": [
+        1481.0,
+        963.0
+      ],
+      "point_b": [
+        1478.0,
+        963.0
+      ],
+      "same_root_probability": 0.9215421080589294,
+      "continuity_score": 0.839268583142903,
+      "matching_weight": 1.1303183919401707
+    },
+    {
+      "period": "T2",
+      "axis_a": 553,
+      "axis_b": 565,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 13.038404810405298,
+      "facing": 0.9978801059658182,
+      "alignment": 0.9999999999999999,
+      "point_a": [
+        1397.0,
+        1003.0
+      ],
+      "point_b": [
+        1384.0,
+        1002.0
+      ],
+      "same_root_probability": 0.8673765063285828,
+      "continuity_score": 0.8350749108075329,
+      "matching_weight": 1.1029908600475529
+    },
+    {
+      "period": "T2",
+      "axis_a": 73,
+      "axis_b": 79,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 17.029386365926403,
+      "facing": 0.940690666396463,
+      "alignment": 0.9919979117236187,
+      "point_a": [
+        289.0,
+        129.0
+      ],
+      "point_b": [
+        306.0,
+        130.0
+      ],
+      "same_root_probability": 0.9627977013587952,
+      "continuity_score": 0.829616076161846,
+      "matching_weight": 1.0630693514305243
+    },
+    {
+      "period": "T2",
+      "axis_a": 341,
+      "axis_b": 376,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9284766908852592,
+      "alignment": 0.9542262139256074,
+      "point_a": [
+        1409.0,
+        667.0
+      ],
+      "point_b": [
+        1410.0,
+        668.0
+      ],
+      "same_root_probability": 0.899246335029602,
+      "continuity_score": 0.8269421533562314,
+      "matching_weight": 1.0404922457187316
+    },
+    {
+      "period": "T2",
+      "axis_a": 444,
+      "axis_b": 456,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 9.219544457292887,
+      "facing": 0.9088295457203461,
+      "alignment": 1.0,
+      "point_a": [
+        1243.0,
+        818.0
+      ],
+      "point_b": [
+        1250.0,
+        824.0
+      ],
+      "same_root_probability": 0.8903597593307495,
+      "continuity_score": 0.8237629225317266,
+      "matching_weight": 1.0230134450556814
+    },
+    {
+      "period": "T2",
+      "axis_a": 638,
+      "axis_b": 690,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 19.235384061671343,
+      "facing": 0.9877629653290692,
+      "alignment": 0.9899494936611665,
+      "point_a": [
+        1799.0,
+        1079.0
+      ],
+      "point_b": [
+        1818.0,
+        1082.0
+      ],
+      "same_root_probability": 0.7678282260894775,
+      "continuity_score": 0.8200747117431838,
+      "matching_weight": 0.9968094894628075
+    },
+    {
+      "period": "T2",
+      "axis_a": 125,
+      "axis_b": 128,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 3.1622776601683795,
+      "facing": 0.9805806756909202,
+      "alignment": 0.9711364222667794,
+      "point_a": [
+        335.0,
+        204.0
+      ],
+      "point_b": [
+        332.0,
+        205.0
+      ],
+      "same_root_probability": 0.8404797315597534,
+      "continuity_score": 0.8187204231186963,
+      "matching_weight": 0.9857766324669127
+    },
+    {
+      "period": "T2",
+      "axis_a": 131,
+      "axis_b": 139,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9982743731749959,
+      "alignment": 0.9999999999999998,
+      "point_a": [
+        1543.0,
+        225.0
+      ],
+      "point_b": [
+        1545.0,
+        226.0
+      ],
+      "same_root_probability": 0.8430651426315308,
+      "continuity_score": 0.8180225545123211,
+      "matching_weight": 0.9839679470643775
+    },
+    {
+      "period": "T2",
+      "axis_a": 193,
+      "axis_b": 252,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 17.029386365926403,
+      "facing": 0.9965457582448796,
+      "alignment": 0.9922778767136677,
+      "point_a": [
+        778.0,
+        410.0
+      ],
+      "point_b": [
+        765.0,
+        421.0
+      ],
+      "same_root_probability": 0.8380606174468994,
+      "continuity_score": 0.8153745662294375,
+      "matching_weight": 0.9655070870752605
+    },
+    {
+      "period": "T2",
+      "axis_a": 39,
+      "axis_b": 53,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 9.848857801796104,
+      "facing": 0.9333456062030597,
+      "alignment": 0.9970544855015816,
+      "point_a": [
+        1371.0,
+        81.0
+      ],
+      "point_b": [
+        1362.0,
+        85.0
+      ],
+      "same_root_probability": 0.8181342482566833,
+      "continuity_score": 0.8140004578877887,
+      "matching_weight": 0.9568829567141616
+    },
+    {
+      "period": "T2",
+      "axis_a": 455,
+      "axis_b": 502,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 10.295630140987,
+      "facing": 0.9376216162330755,
+      "alignment": 1.0,
+      "point_a": [
+        779.0,
+        919.0
+      ],
+      "point_b": [
+        788.0,
+        924.0
+      ],
+      "same_root_probability": 0.8942933082580566,
+      "continuity_score": 0.8120056916216534,
+      "matching_weight": 0.9440564533287593
+    },
+    {
+      "period": "T2",
+      "axis_a": 664,
+      "axis_b": 718,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.830951894845301,
+      "facing": 0.9486832980505137,
+      "alignment": 0.9999999999999999,
+      "point_a": [
+        29.0,
+        1095.0
+      ],
+      "point_b": [
+        32.0,
+        1100.0
+      ],
+      "same_root_probability": 0.8792344331741333,
+      "continuity_score": 0.80827755002223,
+      "matching_weight": 0.9198175404875385
+    },
+    {
+      "period": "T2",
+      "axis_a": 276,
+      "axis_b": 282,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 14.035668847618199,
+      "facing": 0.9395073567378919,
+      "alignment": 0.9907115796044094,
+      "point_a": [
+        186.0,
+        466.0
+      ],
+      "point_b": [
+        200.0,
+        465.0
+      ],
+      "same_root_probability": 0.9242534041404724,
+      "continuity_score": 0.8067595715143524,
+      "matching_weight": 0.9091224876446405
+    },
+    {
+      "period": "T2",
+      "axis_a": 33,
+      "axis_b": 43,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.0,
+      "facing": 0.9716676031619469,
+      "alignment": 0.9999999999999998,
+      "point_a": [
+        1454.0,
+        50.0
+      ],
+      "point_b": [
+        1451.0,
+        54.0
+      ],
+      "same_root_probability": 0.730777382850647,
+      "continuity_score": 0.8053611677563619,
+      "matching_weight": 0.9011059251074994
+    },
+    {
+      "period": "T2",
+      "axis_a": 599,
+      "axis_b": 603,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9828721869343219,
+      "alignment": 0.9711364222667794,
+      "point_a": [
+        181.0,
+        1029.0
+      ],
+      "point_b": [
+        179.0,
+        1030.0
+      ],
+      "same_root_probability": 0.9290204644203186,
+      "continuity_score": 0.7909397838129435,
+      "matching_weight": 0.8086739458366076
+    },
+    {
+      "period": "T2",
+      "axis_a": 369,
+      "axis_b": 381,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 8.602325267042627,
+      "facing": 0.9960973129748616,
+      "alignment": 0.9999035633345557,
+      "point_a": [
+        1577.0,
+        668.0
+      ],
+      "point_b": [
+        1570.0,
+        673.0
+      ],
+      "same_root_probability": 0.7821955680847168,
+      "continuity_score": 0.7890409225963915,
+      "matching_weight": 0.8001051651250425
+    },
+    {
+      "period": "T2",
+      "axis_a": 174,
+      "axis_b": 192,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 9.486832980505138,
+      "facing": 0.9557790087219502,
+      "alignment": 0.9769000173962618,
+      "point_a": [
+        891.0,
+        312.0
+      ],
+      "point_b": [
+        882.0,
+        315.0
+      ],
+      "same_root_probability": 0.9337066411972046,
+      "continuity_score": 0.7857073199565423,
+      "matching_weight": 0.777892405573377
+    },
+    {
+      "period": "T2",
+      "axis_a": 504,
+      "axis_b": 535,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.0,
+      "facing": 0.9191450300180578,
+      "alignment": 0.9656157585206695,
+      "point_a": [
+        1203.0,
+        962.0
+      ],
+      "point_b": [
+        1201.0,
+        962.0
+      ],
+      "same_root_probability": 0.8843518495559692,
+      "continuity_score": 0.785289009704154,
+      "matching_weight": 0.7742812900439436
+    },
+    {
+      "period": "T2",
+      "axis_a": 240,
+      "axis_b": 253,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.0,
+      "facing": 0.9899494936611665,
+      "alignment": 0.9998461420100133,
+      "point_a": [
+        770.0,
+        419.0
+      ],
+      "point_b": [
+        770.0,
+        421.0
+      ],
+      "same_root_probability": 0.5871912837028503,
+      "continuity_score": 0.7808214296017502,
+      "matching_weight": 0.7514050987029358
+    },
+    {
+      "period": "T2",
+      "axis_a": 182,
+      "axis_b": 198,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 7.615773105863909,
+      "facing": 0.9582877607731982,
+      "alignment": 0.9972269926097789,
+      "point_a": [
+        1451.0,
+        316.0
+      ],
+      "point_b": [
+        1444.0,
+        319.0
+      ],
+      "same_root_probability": 0.8988685607910156,
+      "continuity_score": 0.7805312047218207,
+      "matching_weight": 0.749448150768818
+    },
+    {
+      "period": "T2",
+      "axis_a": 485,
+      "axis_b": 501,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 14.7648230602334,
+      "facing": 0.9386697595167284,
+      "alignment": 0.9999999999999999,
+      "point_a": [
+        772.0,
+        908.0
+      ],
+      "point_b": [
+        779.0,
+        921.0
+      ],
+      "same_root_probability": 0.7904139757156372,
+      "continuity_score": 0.7777334545822165,
+      "matching_weight": 0.7334673370079589
+    },
+    {
+      "period": "T2",
+      "axis_a": 626,
+      "axis_b": 670,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 9.055385138137417,
+      "facing": 0.9859808854580929,
+      "alignment": 0.9907115796044094,
+      "point_a": [
+        1269.0,
+        1074.0
+      ],
+      "point_b": [
+        1260.0,
+        1075.0
+      ],
+      "same_root_probability": 0.926767885684967,
+      "continuity_score": 0.772673326295833,
+      "matching_weight": 0.7035002295784812
+    },
+    {
+      "period": "T2",
+      "axis_a": 13,
+      "axis_b": 30,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9486832980505139,
+      "alignment": 0.9647638212377323,
+      "point_a": [
+        25.0,
+        33.0
+      ],
+      "point_b": [
+        26.0,
+        35.0
+      ],
+      "same_root_probability": 0.8993191719055176,
+      "continuity_score": 0.770662940541413,
+      "matching_weight": 0.6894954831199771
+    },
+    {
+      "period": "T2",
+      "axis_a": 603,
+      "axis_b": 615,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 9.219544457292887,
+      "facing": 0.9088295457203461,
+      "alignment": 0.9919979117236187,
+      "point_a": [
+        158.0,
+        1040.0
+      ],
+      "point_b": [
+        151.0,
+        1046.0
+      ],
+      "same_root_probability": 0.8888257741928101,
+      "continuity_score": 0.762637967176921,
+      "matching_weight": 0.6473574751904387
+    },
+    {
+      "period": "T2",
+      "axis_a": 36,
+      "axis_b": 136,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 6.708203932499369,
+      "facing": 0.973417168333576,
+      "alignment": 0.9582877607731982,
+      "point_a": [
+        1295.0,
+        216.0
+      ],
+      "point_b": [
+        1298.0,
+        222.0
+      ],
+      "same_root_probability": 0.8601853847503662,
+      "continuity_score": 0.763096211784528,
+      "matching_weight": 0.6465195858936343
+    },
+    {
+      "period": "T2",
+      "axis_a": 541,
+      "axis_b": 649,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9647638212377322,
+      "alignment": 0.9647638212377322,
+      "point_a": [
+        1169.0,
+        1061.0
+      ],
+      "point_b": [
+        1170.0,
+        1062.0
+      ],
+      "same_root_probability": 0.1748972088098526,
+      "continuity_score": 0.7578380799875216,
+      "matching_weight": 0.6183003283730634
+    },
+    {
+      "period": "T2",
+      "axis_a": 159,
+      "axis_b": 200,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 13.601470508735444,
+      "facing": 0.9392023045613876,
+      "alignment": 0.9711364222667794,
+      "point_a": [
+        769.0,
+        312.0
+      ],
+      "point_b": [
+        758.0,
+        320.0
+      ],
+      "same_root_probability": 0.8848389983177185,
+      "continuity_score": 0.7497780159162704,
+      "matching_weight": 0.5755031575472399
+    },
+    {
+      "period": "T2",
+      "axis_a": 151,
+      "axis_b": 166,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.0,
+      "facing": 0.9716676031619469,
+      "alignment": 0.9582877607731982,
+      "point_a": [
+        663.0,
+        283.0
+      ],
+      "point_b": [
+        667.0,
+        286.0
+      ],
+      "same_root_probability": 0.8421254754066467,
+      "continuity_score": 0.7470978446026445,
+      "matching_weight": 0.5599830512647404
+    },
+    {
+      "period": "T2",
+      "axis_a": 641,
+      "axis_b": 695,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.8741572761215377,
+      "alignment": 0.9919979117236187,
+      "point_a": [
+        1809.0,
+        1083.0
+      ],
+      "point_b": [
+        1808.0,
+        1084.0
+      ],
+      "same_root_probability": 0.8058282732963562,
+      "continuity_score": 0.7403408429937796,
+      "matching_weight": 0.5279014251639951
+    },
+    {
+      "period": "T2",
+      "axis_a": 106,
+      "axis_b": 111,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9828721869343219,
+      "alignment": 0.9919979117236187,
+      "point_a": [
+        1639.0,
+        175.0
+      ],
+      "point_b": [
+        1641.0,
+        176.0
+      ],
+      "same_root_probability": 0.7190792560577393,
+      "continuity_score": 0.7399158022623308,
+      "matching_weight": 0.5256915657201844
+    },
+    {
+      "period": "T2",
+      "axis_a": 10,
+      "axis_b": 42,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.0990195135927845,
+      "facing": 0.9984603532054124,
+      "alignment": 0.9999999999999999,
+      "point_a": [
+        1429.0,
+        49.0
+      ],
+      "point_b": [
+        1428.0,
+        54.0
+      ],
+      "same_root_probability": 0.716773509979248,
+      "continuity_score": 0.7387407501770349,
+      "matching_weight": 0.5203946306515846
+    },
+    {
+      "period": "T2",
+      "axis_a": 387,
+      "axis_b": 441,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 11.180339887498949,
+      "facing": 0.9828721869343219,
+      "alignment": 0.9711364222667794,
+      "point_a": [
+        2069.0,
+        792.0
+      ],
+      "point_b": [
+        2079.0,
+        797.0
+      ],
+      "same_root_probability": 0.8712067008018494,
+      "continuity_score": 0.7347098165031051,
+      "matching_weight": 0.4967257886578408
+    },
+    {
+      "period": "T2",
+      "axis_a": 75,
+      "axis_b": 89,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.0,
+      "facing": 0.9922778767136679,
+      "alignment": 0.9821022792346162,
+      "point_a": [
+        172.0,
+        145.0
+      ],
+      "point_b": [
+        176.0,
+        148.0
+      ],
+      "same_root_probability": 0.8434804677963257,
+      "continuity_score": 0.7340797621604483,
+      "matching_weight": 0.4945923039520335
+    },
+    {
+      "period": "T2",
+      "axis_a": 652,
+      "axis_b": 696,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.656854249492381,
+      "facing": 0.9284766908852591,
+      "alignment": 0.9934800715262958,
+      "point_a": [
+        2362.0,
+        1080.0
+      ],
+      "point_b": [
+        2358.0,
+        1084.0
+      ],
+      "same_root_probability": 0.8056154847145081,
+      "continuity_score": 0.731640434230217,
+      "matching_weight": 0.48327023735159425
+    },
+    {
+      "period": "T2",
+      "axis_a": 214,
+      "axis_b": 219,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 15.264337522473747,
+      "facing": 0.9628705026255098,
+      "alignment": 0.9421026317177148,
+      "point_a": [
+        1564.0,
+        356.0
+      ],
+      "point_b": [
+        1577.0,
+        364.0
+      ],
+      "same_root_probability": 0.68702232837677,
+      "continuity_score": 0.7298758404795712,
+      "matching_weight": 0.469163789532253
+    },
+    {
+      "period": "T2",
+      "axis_a": 654,
+      "axis_b": 682,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 4.47213595499958,
+      "facing": 0.987762965329069,
+      "alignment": 0.9994801143396996,
+      "point_a": [
+        1667.0,
+        1077.0
+      ],
+      "point_b": [
+        1663.0,
+        1079.0
+      ],
+      "same_root_probability": 0.3917725086212158,
+      "continuity_score": 0.7241128643217559,
+      "matching_weight": 0.44586421983007124
+    },
+    {
+      "period": "T2",
+      "axis_a": 651,
+      "axis_b": 714,
+      "end_a": 1,
+      "end_b": 1,
+      "distance_px": 13.92838827718412,
+      "facing": 0.9747323185282742,
+      "alignment": 0.9999999999999999,
+      "point_a": [
+        1406.0,
+        1094.0
+      ],
+      "point_b": [
+        1393.0,
+        1099.0
+      ],
+      "same_root_probability": 0.3348439633846283,
+      "continuity_score": 0.7240765872968361,
+      "matching_weight": 0.4457346249402816
+    },
+    {
+      "period": "T2",
+      "axis_a": 501,
+      "axis_b": 522,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 9.848857801796104,
+      "facing": 0.9620639325477691,
+      "alignment": 0.9656157585206695,
+      "point_a": [
+        785.0,
+        938.0
+      ],
+      "point_b": [
+        789.0,
+        947.0
+      ],
+      "same_root_probability": 0.6984804272651672,
+      "continuity_score": 0.7239120435354724,
+      "matching_weight": 0.4414727678309295
+    },
+    {
+      "period": "T2",
+      "axis_a": 411,
+      "axis_b": 506,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 4.123105625617661,
+      "facing": 0.8661855860486004,
+      "alignment": 0.9907115796044094,
+      "point_a": [
+        969.0,
+        922.0
+      ],
+      "point_b": [
+        970.0,
+        926.0
+      ],
+      "same_root_probability": 0.8845149278640747,
+      "continuity_score": 0.7172201045035402,
+      "matching_weight": 0.41074588222109365
+    },
+    {
+      "period": "T2",
+      "axis_a": 500,
+      "axis_b": 521,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 6.4031242374328485,
+      "facing": 0.8613659033838031,
+      "alignment": 0.9907115796044094,
+      "point_a": [
+        785.0,
+        942.0
+      ],
+      "point_b": [
+        790.0,
+        946.0
+      ],
+      "same_root_probability": 0.726138710975647,
+      "continuity_score": 0.71665857668461,
+      "matching_weight": 0.4079788803105726
+    },
+    {
+      "period": "T2",
+      "axis_a": 550,
+      "axis_b": 567,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 8.94427190999916,
+      "facing": 0.9984603532054125,
+      "alignment": 1.0000000000000002,
+      "point_a": [
+        1561.0,
+        998.0
+      ],
+      "point_b": [
+        1553.0,
+        1002.0
+      ],
+      "same_root_probability": 0.674400806427002,
+      "continuity_score": 0.7164497422296173,
+      "matching_weight": 0.4078795094256826
+    },
+    {
+      "period": "T2",
+      "axis_a": 218,
+      "axis_b": 220,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.8944271909999159,
+      "alignment": 1.0,
+      "point_a": [
+        779.0,
+        364.0
+      ],
+      "point_b": [
+        781.0,
+        365.0
+      ],
+      "same_root_probability": 0.9313244819641113,
+      "continuity_score": 0.7140530252621206,
+      "matching_weight": 0.3961116256326632
+    },
+    {
+      "period": "T2",
+      "axis_a": 536,
+      "axis_b": 653,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 13.0,
+      "facing": 0.9922778767136679,
+      "alignment": 0.9711364222667794,
+      "point_a": [
+        1059.0,
+        1059.0
+      ],
+      "point_b": [
+        1047.0,
+        1064.0
+      ],
+      "same_root_probability": 0.8804611563682556,
+      "continuity_score": 0.7141347801058874,
+      "matching_weight": 0.3936257053700869
+    },
+    {
+      "period": "T2",
+      "axis_a": 107,
+      "axis_b": 114,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9828721869343219,
+      "alignment": 0.9919979117236187,
+      "point_a": [
+        1638.0,
+        179.0
+      ],
+      "point_b": [
+        1640.0,
+        180.0
+      ],
+      "same_root_probability": 0.6922422051429749,
+      "continuity_score": 0.712753773938202,
+      "matching_weight": 0.3889568269659204
+    },
+    {
+      "period": "T2",
+      "axis_a": 66,
+      "axis_b": 121,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9863939238321437,
+      "alignment": 0.9708796594818272,
+      "point_a": [
+        986.0,
+        195.0
+      ],
+      "point_b": [
+        987.0,
+        196.0
+      ],
+      "same_root_probability": 0.7864171266555786,
+      "continuity_score": 0.7087107368259761,
+      "matching_weight": 0.36717940829783957
+    },
+    {
+      "period": "T2",
+      "axis_a": 29,
+      "axis_b": 67,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.0,
+      "facing": 0.9191450300180578,
+      "alignment": 0.9656157585206695,
+      "point_a": [
+        137.0,
+        116.0
+      ],
+      "point_b": [
+        139.0,
+        116.0
+      ],
+      "same_root_probability": 0.8218573331832886,
+      "continuity_score": 0.7078601493884491,
+      "matching_weight": 0.36253628445233044
+    },
+    {
+      "period": "T2",
+      "axis_a": 145,
+      "axis_b": 182,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 6.324555320336759,
+      "facing": 0.9647638212377322,
+      "alignment": 0.9524241471993243,
+      "point_a": [
+        1471.0,
+        304.0
+      ],
+      "point_b": [
+        1465.0,
+        306.0
+      ],
+      "same_root_probability": 0.9281104803085327,
+      "continuity_score": 0.7074611501599444,
+      "matching_weight": 0.35928844507058344
+    },
+    {
+      "period": "T2",
+      "axis_a": 153,
+      "axis_b": 175,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.0,
+      "facing": 1.0,
+      "alignment": 1.0,
+      "point_a": [
+        759.0,
+        294.0
+      ],
+      "point_b": [
+        759.0,
+        296.0
+      ],
+      "same_root_probability": 0.6310424208641052,
+      "continuity_score": 0.7042969227605496,
+      "matching_weight": 0.34880499068794957
+    },
+    {
+      "period": "T2",
+      "axis_a": 505,
+      "axis_b": 516,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 6.4031242374328485,
+      "facing": 0.9622060458243664,
+      "alignment": 0.945945945945946,
+      "point_a": [
+        234.0,
+        934.0
+      ],
+      "point_b": [
+        229.0,
+        938.0
+      ],
+      "same_root_probability": 0.8380784392356873,
+      "continuity_score": 0.7029815392759001,
+      "matching_weight": 0.3370917235425398
+    },
+    {
+      "period": "T2",
+      "axis_a": 343,
+      "axis_b": 345,
+      "end_a": 1,
+      "end_b": 1,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9486832980505137,
+      "alignment": 0.9656157585206695,
+      "point_a": [
+        2183.0,
+        612.0
+      ],
+      "point_b": [
+        2181.0,
+        611.0
+      ],
+      "same_root_probability": 0.7931560277938843,
+      "continuity_score": 0.70124387240291,
+      "matching_weight": 0.33075047231758903
+    },
+    {
+      "period": "T2",
+      "axis_a": 295,
+      "axis_b": 310,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9863939238321437,
+      "alignment": 0.945945945945946,
+      "point_a": [
+        1925.0,
+        505.0
+      ],
+      "point_b": [
+        1926.0,
+        506.0
+      ],
+      "same_root_probability": 0.8701891899108887,
+      "continuity_score": 0.6986342057357614,
+      "matching_weight": 0.3163578903753266
+    },
+    {
+      "period": "T2",
+      "axis_a": 290,
+      "axis_b": 302,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.8741572761215377,
+      "alignment": 0.9421026317177148,
+      "point_a": [
+        2236.0,
+        502.0
+      ],
+      "point_b": [
+        2237.0,
+        503.0
+      ],
+      "same_root_probability": 0.8573923110961914,
+      "continuity_score": 0.6984919927369385,
+      "matching_weight": 0.31529819598393916
+    },
+    {
+      "period": "T2",
+      "axis_a": 655,
+      "axis_b": 660,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.0,
+      "facing": 0.9899494936611665,
+      "alignment": 0.9899494936611665,
+      "point_a": [
+        952.0,
+        1071.0
+      ],
+      "point_b": [
+        950.0,
+        1071.0
+      ],
+      "same_root_probability": 0.8272300362586975,
+      "continuity_score": 0.6960906056497388,
+      "matching_weight": 0.30870596127124006
+    },
+    {
+      "period": "T2",
+      "axis_a": 524,
+      "axis_b": 539,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 4.123105625617661,
+      "facing": 0.8574929257125442,
+      "alignment": 0.9970544855015816,
+      "point_a": [
+        1628.0,
+        960.0
+      ],
+      "point_b": [
+        1627.0,
+        964.0
+      ],
+      "same_root_probability": 0.6634879112243652,
+      "continuity_score": 0.6955976269934456,
+      "matching_weight": 0.3070871895231856
+    },
+    {
+      "period": "T2",
+      "axis_a": 526,
+      "axis_b": 600,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 10.63014581273465,
+      "facing": 0.9511248018899604,
+      "alignment": 0.9769000173962618,
+      "point_a": [
+        448.0,
+        1018.0
+      ],
+      "point_b": [
+        456.0,
+        1025.0
+      ],
+      "same_root_probability": 0.879179835319519,
+      "continuity_score": 0.6956597188756888,
+      "matching_weight": 0.3053650032416977
+    },
+    {
+      "period": "T2",
+      "axis_a": 31,
+      "axis_b": 71,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.0,
+      "facing": 0.8666224568741688,
+      "alignment": 0.9999999999999998,
+      "point_a": [
+        166.0,
+        116.0
+      ],
+      "point_b": [
+        170.0,
+        119.0
+      ],
+      "same_root_probability": 0.30742254853248596,
+      "continuity_score": 0.6950055789601378,
+      "matching_weight": 0.30458717963959014
+    },
+    {
+      "period": "T2",
+      "axis_a": 668,
+      "axis_b": 687,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 12.0,
+      "facing": 1.0,
+      "alignment": 1.0,
+      "point_a": [
+        2369.0,
+        1082.0
+      ],
+      "point_b": [
+        2357.0,
+        1082.0
+      ],
+      "same_root_probability": 0.7465858459472656,
+      "continuity_score": 0.694772452652387,
+      "matching_weight": 0.3034876219711401
+    },
+    {
+      "period": "T2",
+      "axis_a": 367,
+      "axis_b": 392,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 12.806248474865697,
+      "facing": 0.9985157079309462,
+      "alignment": 0.9960973129748616,
+      "point_a": [
+        841.0,
+        691.0
+      ],
+      "point_b": [
+        831.0,
+        699.0
+      ],
+      "same_root_probability": 0.7940153479576111,
+      "continuity_score": 0.6946204515788644,
+      "matching_weight": 0.30238068243575944
+    },
+    {
+      "period": "T2",
+      "axis_a": 531,
+      "axis_b": 701,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 6.4031242374328485,
+      "facing": 0.9824865243069563,
+      "alignment": 0.9970544855015816,
+      "point_a": [
+        946.0,
+        1083.0
+      ],
+      "point_b": [
+        951.0,
+        1087.0
+      ],
+      "same_root_probability": 0.560482382774353,
+      "continuity_score": 0.6922266025809578,
+      "matching_weight": 0.29121581300387567
+    },
+    {
+      "period": "T2",
+      "axis_a": 389,
+      "axis_b": 406,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 6.082762530298219,
+      "facing": 0.9997296931968458,
+      "alignment": 0.9999999999999999,
+      "point_a": [
+        1364.0,
+        732.0
+      ],
+      "point_b": [
+        1365.0,
+        738.0
+      ],
+      "same_root_probability": 0.5554062724113464,
+      "continuity_score": 0.6921298252084576,
+      "matching_weight": 0.29105615460186274
+    },
+    {
+      "period": "T2",
+      "axis_a": 601,
+      "axis_b": 608,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 13.416407864998739,
+      "facing": 0.9828721869343219,
+      "alignment": 1.0,
+      "point_a": [
+        244.0,
+        1031.0
+      ],
+      "point_b": [
+        256.0,
+        1037.0
+      ],
+      "same_root_probability": 0.8380458950996399,
+      "continuity_score": 0.6838692217528428,
+      "matching_weight": 0.25257151148322987
+    },
+    {
+      "period": "T2",
+      "axis_a": 11,
+      "axis_b": 41,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 9.219544457292887,
+      "facing": 0.9356972863937919,
+      "alignment": 0.9599999999999999,
+      "point_a": [
+        1480.0,
+        44.0
+      ],
+      "point_b": [
+        1482.0,
+        53.0
+      ],
+      "same_root_probability": 0.42686694860458374,
+      "continuity_score": 0.6841219758746397,
+      "matching_weight": 0.24974088115340998
+    },
+    {
+      "period": "T2",
+      "axis_a": 409,
+      "axis_b": 439,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9284766908852591,
+      "alignment": 0.9934800715262958,
+      "point_a": [
+        1211.0,
+        795.0
+      ],
+      "point_b": [
+        1212.0,
+        796.0
+      ],
+      "same_root_probability": 0.5431967973709106,
+      "continuity_score": 0.6821289497600505,
+      "matching_weight": 0.243881716460022
+    },
+    {
+      "period": "T2",
+      "axis_a": 122,
+      "axis_b": 131,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.8221921916437785,
+      "alignment": 0.9999999999999999,
+      "point_a": [
+        1498.0,
+        211.0
+      ],
+      "point_b": [
+        1500.0,
+        210.0
+      ],
+      "same_root_probability": 0.8817355632781982,
+      "continuity_score": 0.6793330821061255,
+      "matching_weight": 0.23166940144380843
+    },
+    {
+      "period": "T2",
+      "axis_a": 223,
+      "axis_b": 260,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 17.029386365926403,
+      "facing": 0.9561118248619789,
+      "alignment": 0.9999999999999998,
+      "point_a": [
+        765.0,
+        419.0
+      ],
+      "point_b": [
+        776.0,
+        432.0
+      ],
+      "same_root_probability": 0.6762566566467285,
+      "continuity_score": 0.6790902354529285,
+      "matching_weight": 0.2305548286695751
+    },
+    {
+      "period": "T2",
+      "axis_a": 588,
+      "axis_b": 604,
+      "end_a": 0,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9701425001453318,
+      "alignment": 0.9999035633345557,
+      "point_a": [
+        1431.0,
+        1028.0
+      ],
+      "point_b": [
+        1430.0,
+        1030.0
+      ],
+      "same_root_probability": 0.5676083564758301,
+      "continuity_score": 0.6775652665148445,
+      "matching_weight": 0.2235562914158216
+    },
+    {
+      "period": "T2",
+      "axis_a": 245,
+      "axis_b": 278,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 11.180339887498949,
+      "facing": 0.8320502943378437,
+      "alignment": 0.9948934062566152,
+      "point_a": [
+        688.0,
+        450.0
+      ],
+      "point_b": [
+        693.0,
+        460.0
+      ],
+      "same_root_probability": 0.820586085319519,
+      "continuity_score": 0.6774511270624826,
+      "matching_weight": 0.22253287644763664
+    },
+    {
+      "period": "T2",
+      "axis_a": 554,
+      "axis_b": 612,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.0,
+      "facing": 0.8682431421244593,
+      "alignment": 1.0000000000000002,
+      "point_a": [
+        1524.0,
+        1038.0
+      ],
+      "point_b": [
+        1524.0,
+        1040.0
+      ],
+      "same_root_probability": 0.7098913192749023,
+      "continuity_score": 0.6569934976920848,
+      "matching_weight": 0.13088550890931566
+    },
+    {
+      "period": "T2",
+      "axis_a": 385,
+      "axis_b": 400,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 3.605551275463989,
+      "facing": 0.9832820049844602,
+      "alignment": 0.9934800715262958,
+      "point_a": [
+        2419.0,
+        706.0
+      ],
+      "point_b": [
+        2421.0,
+        709.0
+      ],
+      "same_root_probability": 0.33789384365081787,
+      "continuity_score": 0.6520155763517572,
+      "matching_weight": 0.1082195313565062
+    },
+    {
+      "period": "T2",
+      "axis_a": 117,
+      "axis_b": 172,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.0,
+      "facing": 0.9615239476408232,
+      "alignment": 0.9615239476408232,
+      "point_a": [
+        1188.0,
+        282.0
+      ],
+      "point_b": [
+        1188.0,
+        287.0
+      ],
+      "same_root_probability": 0.7482858896255493,
+      "continuity_score": 0.6506505049529769,
+      "matching_weight": 0.09901298606468678
+    },
+    {
+      "period": "T3",
+      "axis_a": 25,
+      "axis_b": 27,
+      "end_a": 1,
+      "end_b": 1,
+      "distance_px": 6.082762530298219,
+      "facing": 0.9863939238321437,
+      "alignment": 0.9899494936611665,
+      "point_a": [
+        1520.0,
+        26.0
+      ],
+      "point_b": [
+        1514.0,
+        25.0
+      ],
+      "same_root_probability": 0.8912420272827148,
+      "continuity_score": 0.908380974154089,
+      "matching_weight": 1.7739806507701343
+    },
+    {
+      "period": "T3",
+      "axis_a": 664,
+      "axis_b": 667,
+      "end_a": 1,
+      "end_b": 1,
+      "distance_px": 5.0,
+      "facing": 0.9965457582448796,
+      "alignment": 0.9965457582448796,
+      "point_a": [
+        1423.0,
+        1065.0
+      ],
+      "point_b": [
+        1418.0,
+        1065.0
+      ],
+      "same_root_probability": 0.8970664143562317,
+      "continuity_score": 0.8824086621497941,
+      "matching_weight": 1.496055276873606
+    },
+    {
+      "period": "T3",
+      "axis_a": 162,
+      "axis_b": 171,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9982743731749958,
+      "alignment": 0.9999999999999998,
+      "point_a": [
+        588.0,
+        261.0
+      ],
+      "point_b": [
+        589.0,
+        263.0
+      ],
+      "same_root_probability": 0.8474370241165161,
+      "continuity_score": 0.8697096557012366,
+      "matching_weight": 1.3793548406949858
+    },
+    {
+      "period": "T3",
+      "axis_a": 522,
+      "axis_b": 550,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 3.605551275463989,
+      "facing": 0.962650940153899,
+      "alignment": 0.9708796594818272,
+      "point_a": [
+        820.0,
+        960.0
+      ],
+      "point_b": [
+        823.0,
+        962.0
+      ],
+      "same_root_probability": 0.9443197846412659,
+      "continuity_score": 0.8636317892410866,
+      "matching_weight": 1.3238366063553224
+    },
+    {
+      "period": "T3",
+      "axis_a": 285,
+      "axis_b": 290,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9982743731749959,
+      "alignment": 0.9999999999999998,
+      "point_a": [
+        1240.0,
+        447.0
+      ],
+      "point_b": [
+        1238.0,
+        448.0
+      ],
+      "same_root_probability": 0.904506266117096,
+      "continuity_score": 0.8561163526480028,
+      "matching_weight": 1.264362116024678
+    },
+    {
+      "period": "T3",
+      "axis_a": 422,
+      "axis_b": 443,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9863939238321437,
+      "alignment": 0.9708796594818271,
+      "point_a": [
+        1098.0,
+        792.0
+      ],
+      "point_b": [
+        1099.0,
+        793.0
+      ],
+      "same_root_probability": 0.8641514182090759,
+      "continuity_score": 0.8563143003063358,
+      "matching_weight": 1.2630579664199466
+    },
+    {
+      "period": "T3",
+      "axis_a": 52,
+      "axis_b": 120,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9863939238321437,
+      "alignment": 0.986393923832144,
+      "point_a": [
+        974.0,
+        179.0
+      ],
+      "point_b": [
+        975.0,
+        180.0
+      ],
+      "same_root_probability": 0.8500775098800659,
+      "continuity_score": 0.8532273744280983,
+      "matching_weight": 1.2397416299945374
+    },
+    {
+      "period": "T3",
+      "axis_a": 315,
+      "axis_b": 323,
+      "end_a": 1,
+      "end_b": 1,
+      "distance_px": 2.23606797749979,
+      "facing": 0.8944271909999159,
+      "alignment": 0.9615239476408232,
+      "point_a": [
+        69.0,
+        515.0
+      ],
+      "point_b": [
+        71.0,
+        514.0
+      ],
+      "same_root_probability": 0.921129047870636,
+      "continuity_score": 0.8524014323174511,
+      "matching_weight": 1.230674558844273
+    },
+    {
+      "period": "T3",
+      "axis_a": 321,
+      "axis_b": 335,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.0990195135927845,
+      "facing": 0.948683298050514,
+      "alignment": 0.9934800715262959,
+      "point_a": [
+        2187.0,
+        520.0
+      ],
+      "point_b": [
+        2182.0,
+        521.0
+      ],
+      "same_root_probability": 0.891330361366272,
+      "continuity_score": 0.8402369713739686,
+      "matching_weight": 1.1403011133005092
+    },
+    {
+      "period": "T3",
+      "axis_a": 641,
+      "axis_b": 657,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.0,
+      "facing": 0.9615239476408232,
+      "alignment": 0.9907115796044094,
+      "point_a": [
+        1895.0,
+        1061.0
+      ],
+      "point_b": [
+        1893.0,
+        1061.0
+      ],
+      "same_root_probability": 0.8594241738319397,
+      "continuity_score": 0.8287365205354641,
+      "matching_weight": 1.056731039861735
+    },
+    {
+      "period": "T3",
+      "axis_a": 21,
+      "axis_b": 37,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 4.47213595499958,
+      "facing": 0.9486832980505139,
+      "alignment": 0.9647638212377323,
+      "point_a": [
+        26.0,
+        35.0
+      ],
+      "point_b": [
+        30.0,
+        37.0
+      ],
+      "same_root_probability": 0.9291903972625732,
+      "continuity_score": 0.8211469860820924,
+      "matching_weight": 1.0015749829174543
+    },
+    {
+      "period": "T3",
+      "axis_a": 149,
+      "axis_b": 175,
+      "end_a": 0,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9828721869343219,
+      "alignment": 0.9711364222667794,
+      "point_a": [
+        1212.0,
+        267.0
+      ],
+      "point_b": [
+        1210.0,
+        268.0
+      ],
+      "same_root_probability": 0.8768913149833679,
+      "continuity_score": 0.8192884669049213,
+      "matching_weight": 0.9896086539969356
+    },
+    {
+      "period": "T3",
+      "axis_a": 374,
+      "axis_b": 427,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 8.06225774829855,
+      "facing": 0.9711364222667794,
+      "alignment": 0.9919979117236187,
+      "point_a": [
+        1623.0,
+        761.0
+      ],
+      "point_b": [
+        1616.0,
+        765.0
+      ],
+      "same_root_probability": 0.8582376837730408,
+      "continuity_score": 0.8112069262003505,
+      "matching_weight": 0.9380321861267662
+    },
+    {
+      "period": "T3",
+      "axis_a": 89,
+      "axis_b": 90,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 8.246211251235321,
+      "facing": 0.9994449069791543,
+      "alignment": 1.0,
+      "point_a": [
+        1968.0,
+        146.0
+      ],
+      "point_b": [
+        1976.0,
+        148.0
+      ],
+      "same_root_probability": 0.8522336483001709,
+      "continuity_score": 0.8051019014286268,
+      "matching_weight": 0.8994527960798234
+    },
+    {
+      "period": "T3",
+      "axis_a": 164,
+      "axis_b": 200,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 9.219544457292887,
+      "facing": 0.9551953674747639,
+      "alignment": 1.0000000000000002,
+      "point_a": [
+        1475.0,
+        300.0
+      ],
+      "point_b": [
+        1466.0,
+        302.0
+      ],
+      "same_root_probability": 0.8517665266990662,
+      "continuity_score": 0.7830748402784568,
+      "matching_weight": 0.7646366564931899
+    },
+    {
+      "period": "T3",
+      "axis_a": 200,
+      "axis_b": 211,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 6.4031242374328485,
+      "facing": 0.9879195263882263,
+      "alignment": 1.0000000000000002,
+      "point_a": [
+        1451.0,
+        311.0
+      ],
+      "point_b": [
+        1446.0,
+        315.0
+      ],
+      "same_root_probability": 0.8456559777259827,
+      "continuity_score": 0.7819743234223723,
+      "matching_weight": 0.7581698587823174
+    },
+    {
+      "period": "T3",
+      "axis_a": 40,
+      "axis_b": 63,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.987762965329069,
+      "alignment": 0.9769000173962618,
+      "point_a": [
+        1353.0,
+        97.0
+      ],
+      "point_b": [
+        1351.0,
+        98.0
+      ],
+      "same_root_probability": 0.8681281805038452,
+      "continuity_score": 0.766600157501558,
+      "matching_weight": 0.6678631066961617
+    },
+    {
+      "period": "T3",
+      "axis_a": 197,
+      "axis_b": 214,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 4.123105625617661,
+      "facing": 0.9946917938265512,
+      "alignment": 0.9999999999999999,
+      "point_a": [
+        761.0,
+        312.0
+      ],
+      "point_b": [
+        762.0,
+        316.0
+      ],
+      "same_root_probability": 0.7848984003067017,
+      "continuity_score": 0.7633339791116786,
+      "matching_weight": 0.6520064927487931
+    },
+    {
+      "period": "T3",
+      "axis_a": 37,
+      "axis_b": 74,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 4.242640687119285,
+      "facing": 0.9647638212377323,
+      "alignment": 0.9948934062566152,
+      "point_a": [
+        141.0,
+        118.0
+      ],
+      "point_b": [
+        144.0,
+        121.0
+      ],
+      "same_root_probability": 0.8987528681755066,
+      "continuity_score": 0.7591906201573442,
+      "matching_weight": 0.6286973590244674
+    },
+    {
+      "period": "T3",
+      "axis_a": 401,
+      "axis_b": 409,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9828721869343219,
+      "alignment": 0.9919979117236188,
+      "point_a": [
+        1994.0,
+        714.0
+      ],
+      "point_b": [
+        1995.0,
+        716.0
+      ],
+      "same_root_probability": 0.8266680240631104,
+      "continuity_score": 0.7562734859826438,
+      "matching_weight": 0.6125168949873605
+    },
+    {
+      "period": "T3",
+      "axis_a": 114,
+      "axis_b": 136,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.0,
+      "facing": 0.9899494936611665,
+      "alignment": 0.9999999999999999,
+      "point_a": [
+        2111.0,
+        199.0
+      ],
+      "point_b": [
+        2113.0,
+        199.0
+      ],
+      "same_root_probability": 0.7720605731010437,
+      "continuity_score": 0.7491726445444596,
+      "matching_weight": 0.5751653730093002
+    },
+    {
+      "period": "T3",
+      "axis_a": 627,
+      "axis_b": 632,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 4.123105625617661,
+      "facing": 0.987241120712647,
+      "alignment": 0.9656157585206695,
+      "point_a": [
+        136.0,
+        1053.0
+      ],
+      "point_b": [
+        132.0,
+        1054.0
+      ],
+      "same_root_probability": 0.9002402424812317,
+      "continuity_score": 0.7496347711286542,
+      "matching_weight": 0.5741877162896539
+    },
+    {
+      "period": "T3",
+      "axis_a": 593,
+      "axis_b": 653,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 10.295630140987,
+      "facing": 0.9797619135918655,
+      "alignment": 0.9960973129748616,
+      "point_a": [
+        1172.0,
+        1056.0
+      ],
+      "point_b": [
+        1163.0,
+        1061.0
+      ],
+      "same_root_probability": 0.7612561583518982,
+      "continuity_score": 0.7469714628775582,
+      "matching_weight": 0.5630952276715302
+    },
+    {
+      "period": "T3",
+      "axis_a": 70,
+      "axis_b": 71,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 9.055385138137417,
+      "facing": 0.9938837346736188,
+      "alignment": 0.9899494936611665,
+      "point_a": [
+        211.0,
+        118.0
+      ],
+      "point_b": [
+        220.0,
+        119.0
+      ],
+      "same_root_probability": 0.9339377284049988,
+      "continuity_score": 0.7428818981519301,
+      "matching_weight": 0.5409573007503496
+    },
+    {
+      "period": "T3",
+      "axis_a": 236,
+      "axis_b": 273,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.0,
+      "facing": 0.9899494936611665,
+      "alignment": 0.9999999999999999,
+      "point_a": [
+        774.0,
+        429.0
+      ],
+      "point_b": [
+        774.0,
+        431.0
+      ],
+      "same_root_probability": 0.7135147452354431,
+      "continuity_score": 0.7424379578657009,
+      "matching_weight": 0.5396394689396916
+    },
+    {
+      "period": "T3",
+      "axis_a": 358,
+      "axis_b": 362,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9647638212377322,
+      "alignment": 0.9948934062566152,
+      "point_a": [
+        1190.0,
+        619.0
+      ],
+      "point_b": [
+        1191.0,
+        620.0
+      ],
+      "same_root_probability": 0.45450150966644287,
+      "continuity_score": 0.7406199181123833,
+      "matching_weight": 0.5296432112862289
+    },
+    {
+      "period": "T3",
+      "axis_a": 123,
+      "axis_b": 207,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 8.06225774829855,
+      "facing": 0.9711364222667795,
+      "alignment": 0.9919979117236188,
+      "point_a": [
+        1192.0,
+        305.0
+      ],
+      "point_b": [
+        1196.0,
+        312.0
+      ],
+      "same_root_probability": 0.7517130374908447,
+      "continuity_score": 0.7387680234818559,
+      "matching_weight": 0.5197357369620921
+    },
+    {
+      "period": "T3",
+      "axis_a": 185,
+      "axis_b": 196,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 7.615773105863909,
+      "facing": 0.9542262139256074,
+      "alignment": 0.9960973129748616,
+      "point_a": [
+        407.0,
+        287.0
+      ],
+      "point_b": [
+        410.0,
+        294.0
+      ],
+      "same_root_probability": 0.825490415096283,
+      "continuity_score": 0.7381221944621447,
+      "matching_weight": 0.5168019050475781
+    },
+    {
+      "period": "T3",
+      "axis_a": 726,
+      "axis_b": 731,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 6.082762530298219,
+      "facing": 0.9863939238321437,
+      "alignment": 0.9899494936611665,
+      "point_a": [
+        1443.0,
+        1104.0
+      ],
+      "point_b": [
+        1449.0,
+        1105.0
+      ],
+      "same_root_probability": 0.8509097099304199,
+      "continuity_score": 0.7382187583159651,
+      "matching_weight": 0.5166867425315969
+    },
+    {
+      "period": "T3",
+      "axis_a": 419,
+      "axis_b": 525,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 4.123105625617661,
+      "facing": 0.9260923597695476,
+      "alignment": 0.9899494936611665,
+      "point_a": [
+        971.0,
+        927.0
+      ],
+      "point_b": [
+        972.0,
+        931.0
+      ],
+      "same_root_probability": 0.8214079141616821,
+      "continuity_score": 0.7337810341065967,
+      "matching_weight": 0.49384725620747316
+    },
+    {
+      "period": "T3",
+      "axis_a": 468,
+      "axis_b": 522,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 8.94427190999916,
+      "facing": 0.8837879163470618,
+      "alignment": 0.9863939238321439,
+      "point_a": [
+        780.0,
+        924.0
+      ],
+      "point_b": [
+        788.0,
+        928.0
+      ],
+      "same_root_probability": 0.889371395111084,
+      "continuity_score": 0.7267603597525064,
+      "matching_weight": 0.4578477649742868
+    },
+    {
+      "period": "T3",
+      "axis_a": 377,
+      "axis_b": 512,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9982743731749959,
+      "alignment": 0.9934800715262959,
+      "point_a": [
+        1719.0,
+        911.0
+      ],
+      "point_b": [
+        1717.0,
+        912.0
+      ],
+      "same_root_probability": 0.8284856677055359,
+      "continuity_score": 0.7175894422985261,
+      "matching_weight": 0.41284450631806235
+    },
+    {
+      "period": "T3",
+      "axis_a": 143,
+      "axis_b": 148,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 3.1622776601683795,
+      "facing": 0.9260923597695476,
+      "alignment": 0.9960973129748616,
+      "point_a": [
+        888.0,
+        215.0
+      ],
+      "point_b": [
+        885.0,
+        216.0
+      ],
+      "same_root_probability": 0.9001297354698181,
+      "continuity_score": 0.7106362601486467,
+      "matching_weight": 0.379046720563745
+    },
+    {
+      "period": "T3",
+      "axis_a": 79,
+      "axis_b": 143,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 15.811388300841896,
+      "facing": 0.8944271909999159,
+      "alignment": 0.9701425001453318,
+      "point_a": [
+        914.0,
+        200.0
+      ],
+      "point_b": [
+        899.0,
+        205.0
+      ],
+      "same_root_probability": 0.6684014797210693,
+      "continuity_score": 0.7052418845732918,
+      "matching_weight": 0.3503608119684459
+    },
+    {
+      "period": "T3",
+      "axis_a": 90,
+      "axis_b": 105,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.0,
+      "facing": 0.8768124086713189,
+      "alignment": 0.9907115796044094,
+      "point_a": [
+        2011.0,
+        157.0
+      ],
+      "point_b": [
+        2015.0,
+        160.0
+      ],
+      "same_root_probability": 0.880733072757721,
+      "continuity_score": 0.7038689865623461,
+      "matching_weight": 0.34582222039584654
+    },
+    {
+      "period": "T3",
+      "axis_a": 481,
+      "axis_b": 526,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.0,
+      "facing": 0.9340518348510854,
+      "alignment": 1.0,
+      "point_a": [
+        970.0,
+        928.0
+      ],
+      "point_b": [
+        974.0,
+        931.0
+      ],
+      "same_root_probability": 0.8770875334739685,
+      "continuity_score": 0.6987589061224416,
+      "matching_weight": 0.3223556412983397
+    },
+    {
+      "period": "T3",
+      "axis_a": 562,
+      "axis_b": 614,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 8.54400374531753,
+      "facing": 0.9765749485507941,
+      "alignment": 0.9907115796044094,
+      "point_a": [
+        1058.0,
+        1034.0
+      ],
+      "point_b": [
+        1066.0,
+        1037.0
+      ],
+      "same_root_probability": 0.7831948399543762,
+      "continuity_score": 0.6915240885190429,
+      "matching_weight": 0.2872861776437582
+    },
+    {
+      "period": "T3",
+      "axis_a": 602,
+      "axis_b": 635,
+      "end_a": 0,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.987762965329069,
+      "alignment": 0.9769000173962618,
+      "point_a": [
+        1372.0,
+        1055.0
+      ],
+      "point_b": [
+        1370.0,
+        1056.0
+      ],
+      "same_root_probability": 0.728726327419281,
+      "continuity_score": 0.6894113660849815,
+      "matching_weight": 0.2760196181218709
+    },
+    {
+      "period": "T3",
+      "axis_a": 538,
+      "axis_b": 563,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9863939238321437,
+      "alignment": 0.9708796594818272,
+      "point_a": [
+        1198.0,
+        974.0
+      ],
+      "point_b": [
+        1197.0,
+        975.0
+      ],
+      "same_root_probability": 0.748546838760376,
+      "continuity_score": 0.6880889109330997,
+      "matching_weight": 0.2692486418749812
+    },
+    {
+      "period": "T3",
+      "axis_a": 42,
+      "axis_b": 47,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9284766908852591,
+      "alignment": 0.9284766908852593,
+      "point_a": [
+        1458.0,
+        52.0
+      ],
+      "point_b": [
+        1457.0,
+        53.0
+      ],
+      "same_root_probability": 0.8078184127807617,
+      "continuity_score": 0.6886211207231572,
+      "matching_weight": 0.2674892510516862
+    },
+    {
+      "period": "T3",
+      "axis_a": 682,
+      "axis_b": 708,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9982743731749958,
+      "alignment": 0.998274373174996,
+      "point_a": [
+        110.0,
+        1092.0
+      ],
+      "point_b": [
+        111.0,
+        1093.0
+      ],
+      "same_root_probability": 0.8546367287635803,
+      "continuity_score": 0.6852968683512202,
+      "matching_weight": 0.2590106025035606
+    },
+    {
+      "period": "T3",
+      "axis_a": 268,
+      "axis_b": 328,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9863939238321437,
+      "alignment": 0.9708796594818271,
+      "point_a": [
+        1209.0,
+        503.0
+      ],
+      "point_b": [
+        1208.0,
+        504.0
+      ],
+      "same_root_probability": 0.8164407014846802,
+      "continuity_score": 0.6686598445586045,
+      "matching_weight": 0.18017872714939132
+    },
+    {
+      "period": "T3",
+      "axis_a": 51,
+      "axis_b": 87,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9647638212377322,
+      "alignment": 0.9369802047863192,
+      "point_a": [
+        1545.0,
+        143.0
+      ],
+      "point_b": [
+        1546.0,
+        144.0
+      ],
+      "same_root_probability": 0.8163219094276428,
+      "continuity_score": 0.660126989849885,
+      "matching_weight": 0.13851898916474187
+    },
+    {
+      "period": "T3",
+      "axis_a": 515,
+      "axis_b": 553,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 7.0710678118654755,
+      "facing": 0.9284766908852592,
+      "alignment": 0.9999999999999998,
+      "point_a": [
+        1651.0,
+        958.0
+      ],
+      "point_b": [
+        1646.0,
+        963.0
+      ],
+      "same_root_probability": 0.8308505415916443,
+      "continuity_score": 0.6585239848675835,
+      "matching_weight": 0.13768429293144424
+    },
+    {
+      "period": "T3",
+      "axis_a": 160,
+      "axis_b": 186,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9486832980505139,
+      "alignment": 0.9647638212377323,
+      "point_a": [
+        1652.0,
+        280.0
+      ],
+      "point_b": [
+        1654.0,
+        281.0
+      ],
+      "same_root_probability": 0.7800253629684448,
+      "continuity_score": 0.6583766020544084,
+      "matching_weight": 0.13350533013888782
+    },
+    {
+      "period": "T3",
+      "axis_a": 243,
+      "axis_b": 334,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.987762965329069,
+      "alignment": 0.9769000173962616,
+      "point_a": [
+        2054.0,
+        516.0
+      ],
+      "point_b": [
+        2055.0,
+        518.0
+      ],
+      "same_root_probability": 0.6125817894935608,
+      "continuity_score": 0.6568473871101396,
+      "matching_weight": 0.12792721358107384
+    },
+    {
+      "period": "T3",
+      "axis_a": 614,
+      "axis_b": 624,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 11.045361017187261,
+      "facing": 0.9510340687309481,
+      "alignment": 0.9999999999999998,
+      "point_a": [
+        1095.0,
+        1046.0
+      ],
+      "point_b": [
+        1106.0,
+        1047.0
+      ],
+      "same_root_probability": 0.7070527672767639,
+      "continuity_score": 0.6557356702977629,
+      "matching_weight": 0.1253087951135785
+    },
+    {
+      "period": "T3",
+      "axis_a": 403,
+      "axis_b": 416,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.385164807134504,
+      "facing": 0.919145030018058,
+      "alignment": 0.9970544855015816,
+      "point_a": [
+        1184.0,
+        733.0
+      ],
+      "point_b": [
+        1182.0,
+        738.0
+      ],
+      "same_root_probability": 0.7016890048980713,
+      "continuity_score": 0.6520273308313043,
+      "matching_weight": 0.10862877982622565
+    },
+    {
+      "period": "T3",
+      "axis_a": 113,
+      "axis_b": 128,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 6.708203932499369,
+      "facing": 0.987762965329069,
+      "alignment": 0.9769000173962618,
+      "point_a": [
+        222.0,
+        187.0
+      ],
+      "point_b": [
+        228.0,
+        190.0
+      ],
+      "same_root_probability": 0.8543230891227722,
+      "continuity_score": 0.6515476368116587,
+      "matching_weight": 0.10449977602963258
+    },
+    {
+      "period": "T3",
+      "axis_a": 443,
+      "axis_b": 462,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 4.47213595499958,
+      "facing": 0.8682431421244592,
+      "alignment": 0.9927337820337083,
+      "point_a": [
+        1109.0,
+        803.0
+      ],
+      "point_b": [
+        1111.0,
+        807.0
+      ],
+      "same_root_probability": 0.8790692687034607,
+      "continuity_score": 0.6506832214291874,
+      "matching_weight": 0.10227790504609408
+    },
+    {
+      "period": "T4",
+      "axis_a": 142,
+      "axis_b": 143,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.987762965329069,
+      "alignment": 0.9948934062566152,
+      "point_a": [
+        889.0,
+        216.0
+      ],
+      "point_b": [
+        887.0,
+        217.0
+      ],
+      "same_root_probability": 0.9357538223266602,
+      "continuity_score": 0.9104607305746564,
+      "matching_weight": 1.79972360735909
+    },
+    {
+      "period": "T4",
+      "axis_a": 225,
+      "axis_b": 278,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 11.045361017187261,
+      "facing": 0.9510340687309481,
+      "alignment": 0.9999999999999998,
+      "point_a": [
+        1552.0,
+        427.0
+      ],
+      "point_b": [
+        1541.0,
+        428.0
+      ],
+      "same_root_probability": 0.9392576813697815,
+      "continuity_score": 0.9025814130428583,
+      "matching_weight": 1.7072026624653325
+    },
+    {
+      "period": "T4",
+      "axis_a": 99,
+      "axis_b": 106,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 10.44030650891055,
+      "facing": 0.9888367737587506,
+      "alignment": 0.9907115796044094,
+      "point_a": [
+        106.0,
+        158.0
+      ],
+      "point_b": [
+        96.0,
+        161.0
+      ],
+      "same_root_probability": 0.9411314725875854,
+      "continuity_score": 0.8893602951373857,
+      "matching_weight": 1.5642553645271233
+    },
+    {
+      "period": "T4",
+      "axis_a": 493,
+      "axis_b": 544,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 10.770329614269007,
+      "facing": 0.99970269064305,
+      "alignment": 0.9999999999999998,
+      "point_a": [
+        895.0,
+        899.0
+      ],
+      "point_b": [
+        905.0,
+        903.0
+      ],
+      "same_root_probability": 0.9215382933616638,
+      "continuity_score": 0.8580826860504223,
+      "matching_weight": 1.2804166652552267
+    },
+    {
+      "period": "T4",
+      "axis_a": 479,
+      "axis_b": 586,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 4.47213595499958,
+      "facing": 0.9216353751380651,
+      "alignment": 0.9970544855015816,
+      "point_a": [
+        820.0,
+        960.0
+      ],
+      "point_b": [
+        824.0,
+        962.0
+      ],
+      "same_root_probability": 0.9241334795951843,
+      "continuity_score": 0.8516704580290606,
+      "matching_weight": 1.2284294723762494
+    },
+    {
+      "period": "T4",
+      "axis_a": 26,
+      "axis_b": 39,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 4.242640687119285,
+      "facing": 0.9970544855015816,
+      "alignment": 0.9999999999999999,
+      "point_a": [
+        705.0,
+        28.0
+      ],
+      "point_b": [
+        702.0,
+        31.0
+      ],
+      "same_root_probability": 0.844339907169342,
+      "continuity_score": 0.8509775879237024,
+      "matching_weight": 1.2232498724020249
+    },
+    {
+      "period": "T4",
+      "axis_a": 71,
+      "axis_b": 81,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9863939238321437,
+      "alignment": 0.9708796594818271,
+      "point_a": [
+        164.0,
+        134.0
+      ],
+      "point_b": [
+        165.0,
+        135.0
+      ],
+      "same_root_probability": 0.8833495378494263,
+      "continuity_score": 0.8499747332414681,
+      "matching_weight": 1.212451656018375
+    },
+    {
+      "period": "T4",
+      "axis_a": 7,
+      "axis_b": 27,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 4.242640687119285,
+      "facing": 0.9970544855015816,
+      "alignment": 0.9999999999999999,
+      "point_a": [
+        720.0,
+        12.0
+      ],
+      "point_b": [
+        723.0,
+        15.0
+      ],
+      "same_root_probability": 0.7964345812797546,
+      "continuity_score": 0.8401332291474243,
+      "matching_weight": 1.1401804907923436
+    },
+    {
+      "period": "T4",
+      "axis_a": 420,
+      "axis_b": 739,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 3.1622776601683795,
+      "facing": 0.9805806756909202,
+      "alignment": 0.9881739033591791,
+      "point_a": [
+        981.0,
+        1070.0
+      ],
+      "point_b": [
+        982.0,
+        1073.0
+      ],
+      "same_root_probability": 0.8673285841941833,
+      "continuity_score": 0.8375826365858293,
+      "matching_weight": 1.1201287717242976
+    },
+    {
+      "period": "T4",
+      "axis_a": 450,
+      "axis_b": 456,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 6.708203932499369,
+      "facing": 0.9486832980505137,
+      "alignment": 0.9907115796044094,
+      "point_a": [
+        641.0,
+        796.0
+      ],
+      "point_b": [
+        647.0,
+        799.0
+      ],
+      "same_root_probability": 0.9181690216064453,
+      "continuity_score": 0.8333709278217604,
+      "matching_weight": 1.0897405667314606
+    },
+    {
+      "period": "T4",
+      "axis_a": 446,
+      "axis_b": 465,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 10.63014581273465,
+      "facing": 0.9732735590329926,
+      "alignment": 0.9863939238321439,
+      "point_a": [
+        1105.0,
+        799.0
+      ],
+      "point_b": [
+        1113.0,
+        806.0
+      ],
+      "same_root_probability": 0.8711656928062439,
+      "continuity_score": 0.8287732835542867,
+      "matching_weight": 1.056558314331065
+    },
+    {
+      "period": "T4",
+      "axis_a": 85,
+      "axis_b": 117,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 7.280109889280518,
+      "facing": 0.9615239476408232,
+      "alignment": 1.0,
+      "point_a": [
+        1676.0,
+        177.0
+      ],
+      "point_b": [
+        1683.0,
+        175.0
+      ],
+      "same_root_probability": 0.9184061884880066,
+      "continuity_score": 0.8280145214269942,
+      "matching_weight": 1.0525814374323823
+    },
+    {
+      "period": "T4",
+      "axis_a": 713,
+      "axis_b": 729,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.0,
+      "facing": 0.9615239476408232,
+      "alignment": 0.9907115796044094,
+      "point_a": [
+        1865.0,
+        1066.0
+      ],
+      "point_b": [
+        1863.0,
+        1066.0
+      ],
+      "same_root_probability": 0.8887747526168823,
+      "continuity_score": 0.8258395106196206,
+      "matching_weight": 1.036455180256996
+    },
+    {
+      "period": "T4",
+      "axis_a": 466,
+      "axis_b": 480,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 9.486832980505138,
+      "facing": 0.9557790087219502,
+      "alignment": 0.9769000173962618,
+      "point_a": [
+        737.0,
+        825.0
+      ],
+      "point_b": [
+        746.0,
+        828.0
+      ],
+      "same_root_probability": 0.9105724692344666,
+      "continuity_score": 0.8211501720840604,
+      "matching_weight": 1.0028102961468486
+    },
+    {
+      "period": "T4",
+      "axis_a": 34,
+      "axis_b": 70,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9828721869343219,
+      "alignment": 0.9711364222667794,
+      "point_a": [
+        139.0,
+        112.0
+      ],
+      "point_b": [
+        141.0,
+        113.0
+      ],
+      "same_root_probability": 0.8676552176475525,
+      "continuity_score": 0.8176254605772714,
+      "matching_weight": 0.9784163120138826
+    },
+    {
+      "period": "T4",
+      "axis_a": 610,
+      "axis_b": 621,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 15.231546211727817,
+      "facing": 0.9934800715262959,
+      "alignment": 0.9984603532054125,
+      "point_a": [
+        789.0,
+        999.0
+      ],
+      "point_b": [
+        775.0,
+        1005.0
+      ],
+      "same_root_probability": 0.8724467754364014,
+      "continuity_score": 0.8125328885165282,
+      "matching_weight": 0.9473597938695277
+    },
+    {
+      "period": "T4",
+      "axis_a": 593,
+      "axis_b": 670,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 8.246211251235321,
+      "facing": 0.9994449069791543,
+      "alignment": 1.0,
+      "point_a": [
+        1058.0,
+        1036.0
+      ],
+      "point_b": [
+        1066.0,
+        1038.0
+      ],
+      "same_root_probability": 0.8196938037872314,
+      "continuity_score": 0.8103762713422696,
+      "matching_weight": 0.9334177307812154
+    },
+    {
+      "period": "T4",
+      "axis_a": 467,
+      "axis_b": 478,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.0,
+      "facing": 0.9922778767136677,
+      "alignment": 0.994893406256615,
+      "point_a": [
+        113.0,
+        823.0
+      ],
+      "point_b": [
+        110.0,
+        827.0
+      ],
+      "same_root_probability": 0.8170562386512756,
+      "continuity_score": 0.8102917187853054,
+      "matching_weight": 0.9323569314407713
+    },
+    {
+      "period": "T4",
+      "axis_a": 577,
+      "axis_b": 686,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 3.605551275463989,
+      "facing": 0.8376105968386143,
+      "alignment": 0.9999999999999998,
+      "point_a": [
+        157.0,
+        1049.0
+      ],
+      "point_b": [
+        159.0,
+        1052.0
+      ],
+      "same_root_probability": 0.9085131287574768,
+      "continuity_score": 0.8098658940777601,
+      "matching_weight": 0.9300998188566428
+    },
+    {
+      "period": "T4",
+      "axis_a": 554,
+      "axis_b": 556,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 4.47213595499958,
+      "facing": 0.9486832980505137,
+      "alignment": 0.9999999999999999,
+      "point_a": [
+        659.0,
+        917.0
+      ],
+      "point_b": [
+        663.0,
+        919.0
+      ],
+      "same_root_probability": 0.8860212564468384,
+      "continuity_score": 0.8092448632922175,
+      "matching_weight": 0.9260717380807307
+    },
+    {
+      "period": "T4",
+      "axis_a": 172,
+      "axis_b": 206,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 3.605551275463989,
+      "facing": 0.8376105968386143,
+      "alignment": 0.9997637888239161,
+      "point_a": [
+        1466.0,
+        302.0
+      ],
+      "point_b": [
+        1468.0,
+        305.0
+      ],
+      "same_root_probability": 0.8458062410354614,
+      "continuity_score": 0.8053494317091187,
+      "matching_weight": 0.9010074367633668
+    },
+    {
+      "period": "T4",
+      "axis_a": 439,
+      "axis_b": 446,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9863939238321437,
+      "alignment": 0.945945945945946,
+      "point_a": [
+        1099.0,
+        790.0
+      ],
+      "point_b": [
+        1100.0,
+        791.0
+      ],
+      "same_root_probability": 0.8557441234588623,
+      "continuity_score": 0.7918878282411168,
+      "matching_weight": 0.8118979153229845
+    },
+    {
+      "period": "T4",
+      "axis_a": 205,
+      "axis_b": 220,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 7.810249675906654,
+      "facing": 0.9846232660466405,
+      "alignment": 1.0000000000000002,
+      "point_a": [
+        1452.0,
+        312.0
+      ],
+      "point_b": [
+        1446.0,
+        317.0
+      ],
+      "same_root_probability": 0.8684326410293579,
+      "continuity_score": 0.7879942617475447,
+      "matching_weight": 0.7938382578446141
+    },
+    {
+      "period": "T4",
+      "axis_a": 388,
+      "axis_b": 394,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9922778767136676,
+      "alignment": 0.9922778767136676,
+      "point_a": [
+        1620.0,
+        669.0
+      ],
+      "point_b": [
+        1621.0,
+        671.0
+      ],
+      "same_root_probability": 0.7464354634284973,
+      "continuity_score": 0.7836967776204357,
+      "matching_weight": 0.7675295309834622
+    },
+    {
+      "period": "T4",
+      "axis_a": 308,
+      "axis_b": 318,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9958932064677037,
+      "alignment": 0.9860160138437979,
+      "point_a": [
+        1926.0,
+        502.0
+      ],
+      "point_b": [
+        1927.0,
+        503.0
+      ],
+      "same_root_probability": 0.8771171569824219,
+      "continuity_score": 0.783132859638188,
+      "matching_weight": 0.7635798451902136
+    },
+    {
+      "period": "T4",
+      "axis_a": 112,
+      "axis_b": 126,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 10.44030650891055,
+      "facing": 0.9888367737587506,
+      "alignment": 0.9907115796044094,
+      "point_a": [
+        1446.0,
+        187.0
+      ],
+      "point_b": [
+        1456.0,
+        190.0
+      ],
+      "same_root_probability": 0.8059104084968567,
+      "continuity_score": 0.7814348461092122,
+      "matching_weight": 0.7540795684086522
+    },
+    {
+      "period": "T4",
+      "axis_a": 741,
+      "axis_b": 764,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 8.06225774829855,
+      "facing": 0.9647638212377323,
+      "alignment": 0.9647638212377323,
+      "point_a": [
+        1669.0,
+        1085.0
+      ],
+      "point_b": [
+        1662.0,
+        1089.0
+      ],
+      "same_root_probability": 0.8584686517715454,
+      "continuity_score": 0.7763699252791956,
+      "matching_weight": 0.7220730535802058
+    },
+    {
+      "period": "T4",
+      "axis_a": 716,
+      "axis_b": 726,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 10.04987562112089,
+      "facing": 0.9294163132607087,
+      "alignment": 0.9615239476408232,
+      "point_a": [
+        1422.0,
+        1067.0
+      ],
+      "point_b": [
+        1412.0,
+        1066.0
+      ],
+      "same_root_probability": 0.9015607237815857,
+      "continuity_score": 0.775766339541862,
+      "matching_weight": 0.718275917139569
+    },
+    {
+      "period": "T4",
+      "axis_a": 84,
+      "axis_b": 91,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 15.297058540778355,
+      "facing": 0.9967290481146758,
+      "alignment": 1.0,
+      "point_a": [
+        1965.0,
+        144.0
+      ],
+      "point_b": [
+        1980.0,
+        147.0
+      ],
+      "same_root_probability": 0.9141198396682739,
+      "continuity_score": 0.7742224631258161,
+      "matching_weight": 0.7132698795781457
+    },
+    {
+      "period": "T4",
+      "axis_a": 204,
+      "axis_b": 211,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9647638212377322,
+      "alignment": 0.9846232660466405,
+      "point_a": [
+        1488.0,
+        309.0
+      ],
+      "point_b": [
+        1489.0,
+        310.0
+      ],
+      "same_root_probability": 0.7987005114555359,
+      "continuity_score": 0.7734319189876131,
+      "matching_weight": 0.7072152893355372
+    },
+    {
+      "period": "T4",
+      "axis_a": 91,
+      "axis_b": 105,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 4.47213595499958,
+      "facing": 0.9828721869343219,
+      "alignment": 0.9919979117236187,
+      "point_a": [
+        2015.0,
+        158.0
+      ],
+      "point_b": [
+        2019.0,
+        160.0
+      ],
+      "same_root_probability": 0.8365901112556458,
+      "continuity_score": 0.7713647442298697,
+      "matching_weight": 0.696193959693322
+    },
+    {
+      "period": "T4",
+      "axis_a": 539,
+      "axis_b": 616,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9701425001453318,
+      "alignment": 0.9960973129748616,
+      "point_a": [
+        788.0,
+        998.0
+      ],
+      "point_b": [
+        787.0,
+        1000.0
+      ],
+      "same_root_probability": 0.802120566368103,
+      "continuity_score": 0.7709992186678537,
+      "matching_weight": 0.6945324675739217
+    },
+    {
+      "period": "T4",
+      "axis_a": 756,
+      "axis_b": 763,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.385164807134504,
+      "facing": 0.9284766908852594,
+      "alignment": 0.9899494936611665,
+      "point_a": [
+        2430.0,
+        1086.0
+      ],
+      "point_b": [
+        2425.0,
+        1088.0
+      ],
+      "same_root_probability": 0.8902278542518616,
+      "continuity_score": 0.7647249996517342,
+      "matching_weight": 0.6587169883543418
+    },
+    {
+      "period": "T4",
+      "axis_a": 698,
+      "axis_b": 713,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.0,
+      "facing": 0.9899494936611665,
+      "alignment": 0.9999999999999999,
+      "point_a": [
+        1890.0,
+        1062.0
+      ],
+      "point_b": [
+        1888.0,
+        1062.0
+      ],
+      "same_root_probability": 0.8123646378517151,
+      "continuity_score": 0.7600354203876513,
+      "matching_weight": 0.6338345020596491
+    },
+    {
+      "period": "T4",
+      "axis_a": 304,
+      "axis_b": 309,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 4.242640687119285,
+      "facing": 0.9647638212377323,
+      "alignment": 0.9948934062566152,
+      "point_a": [
+        2030.0,
+        488.0
+      ],
+      "point_b": [
+        2033.0,
+        491.0
+      ],
+      "same_root_probability": 0.7413445115089417,
+      "continuity_score": 0.7599992509256323,
+      "matching_weight": 0.6331255353948414
+    },
+    {
+      "period": "T4",
+      "axis_a": 149,
+      "axis_b": 150,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.0,
+      "facing": 0.9701425001453319,
+      "alignment": 0.9701425001453319,
+      "point_a": [
+        1628.0,
+        241.0
+      ],
+      "point_b": [
+        1630.0,
+        241.0
+      ],
+      "same_root_probability": 0.7308605313301086,
+      "continuity_score": 0.7594675088720806,
+      "matching_weight": 0.6277374044346089
+    },
+    {
+      "period": "T4",
+      "axis_a": 252,
+      "axis_b": 305,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9863939238321437,
+      "alignment": 0.9674590226811288,
+      "point_a": [
+        2018.0,
+        483.0
+      ],
+      "point_b": [
+        2019.0,
+        484.0
+      ],
+      "same_root_probability": 0.7964674830436707,
+      "continuity_score": 0.7564044896650434,
+      "matching_weight": 0.6107738610130132
+    },
+    {
+      "period": "T4",
+      "axis_a": 119,
+      "axis_b": 160,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 14.422205101855956,
+      "facing": 0.9524241471993243,
+      "alignment": 0.9919979117236187,
+      "point_a": [
+        1596.0,
+        241.0
+      ],
+      "point_b": [
+        1584.0,
+        249.0
+      ],
+      "same_root_probability": 0.9028573036193848,
+      "continuity_score": 0.7553493532496037,
+      "matching_weight": 0.6075096832236817
+    },
+    {
+      "period": "T4",
+      "axis_a": 511,
+      "axis_b": 512,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.0990195135927845,
+      "facing": 0.8889745564266028,
+      "alignment": 0.9907115796044094,
+      "point_a": [
+        24.0,
+        874.0
+      ],
+      "point_b": [
+        29.0,
+        873.0
+      ],
+      "same_root_probability": 0.873043417930603,
+      "continuity_score": 0.7529448259975063,
+      "matching_weight": 0.5944122142104317
+    },
+    {
+      "period": "T4",
+      "axis_a": 578,
+      "axis_b": 643,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9701425001453319,
+      "alignment": 0.9999035633345557,
+      "point_a": [
+        1072.0,
+        1024.0
+      ],
+      "point_b": [
+        1070.0,
+        1025.0
+      ],
+      "same_root_probability": 0.7870560884475708,
+      "continuity_score": 0.7519051889627375,
+      "matching_weight": 0.5897504097459293
+    },
+    {
+      "period": "T4",
+      "axis_a": 631,
+      "axis_b": 638,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.987762965329069,
+      "alignment": 0.9769000173962618,
+      "point_a": [
+        1136.0,
+        1022.0
+      ],
+      "point_b": [
+        1134.0,
+        1023.0
+      ],
+      "same_root_probability": 0.7930733561515808,
+      "continuity_score": 0.7478811765119832,
+      "matching_weight": 0.5659944056007883
+    },
+    {
+      "period": "T4",
+      "axis_a": 132,
+      "axis_b": 225,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 10.770329614269007,
+      "facing": 0.9716676031619469,
+      "alignment": 0.9296815004654511,
+      "point_a": [
+        1857.0,
+        318.0
+      ],
+      "point_b": [
+        1847.0,
+        322.0
+      ],
+      "same_root_probability": 0.8743376731872559,
+      "continuity_score": 0.7467159112730317,
+      "matching_weight": 0.555102009131661
+    },
+    {
+      "period": "T4",
+      "axis_a": 355,
+      "axis_b": 359,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 6.0,
+      "facing": 0.9615239476408232,
+      "alignment": 0.9615239476408232,
+      "point_a": [
+        686.0,
+        590.0
+      ],
+      "point_b": [
+        686.0,
+        596.0
+      ],
+      "same_root_probability": 0.8687087893486023,
+      "continuity_score": 0.7414510271861101,
+      "matching_weight": 0.5306371741906017
+    },
+    {
+      "period": "T4",
+      "axis_a": 712,
+      "axis_b": 753,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.8944271909999159,
+      "alignment": 0.9899494936611665,
+      "point_a": [
+        1259.0,
+        1083.0
+      ],
+      "point_b": [
+        1261.0,
+        1084.0
+      ],
+      "same_root_probability": 0.8034954071044922,
+      "continuity_score": 0.7370181289608958,
+      "matching_weight": 0.5104831327737793
+    },
+    {
+      "period": "T4",
+      "axis_a": 306,
+      "axis_b": 312,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.987762965329069,
+      "alignment": 0.994893406256615,
+      "point_a": [
+        2237.0,
+        497.0
+      ],
+      "point_b": [
+        2238.0,
+        499.0
+      ],
+      "same_root_probability": 0.7204074263572693,
+      "continuity_score": 0.7368181134062156,
+      "matching_weight": 0.509945823592482
+    },
+    {
+      "period": "T4",
+      "axis_a": 321,
+      "axis_b": 327,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 7.0,
+      "facing": 0.9899494936611665,
+      "alignment": 0.9899494936611665,
+      "point_a": [
+        92.0,
+        520.0
+      ],
+      "point_b": [
+        92.0,
+        527.0
+      ],
+      "same_root_probability": 0.8099466562271118,
+      "continuity_score": 0.7350187959275926,
+      "matching_weight": 0.5001929170942969
+    },
+    {
+      "period": "T4",
+      "axis_a": 160,
+      "axis_b": 205,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 11.40175425099138,
+      "facing": 0.9486832980505139,
+      "alignment": 0.9976303284229833,
+      "point_a": [
+        1477.0,
+        301.0
+      ],
+      "point_b": [
+        1466.0,
+        304.0
+      ],
+      "same_root_probability": 0.8719836473464966,
+      "continuity_score": 0.7207781625386384,
+      "matching_weight": 0.42904865189341407
+    },
+    {
+      "period": "T4",
+      "axis_a": 682,
+      "axis_b": 698,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 18.110770276274835,
+      "facing": 0.9938837346736188,
+      "alignment": 1.0,
+      "point_a": [
+        1950.0,
+        1056.0
+      ],
+      "point_b": [
+        1932.0,
+        1058.0
+      ],
+      "same_root_probability": 0.8645207285881042,
+      "continuity_score": 0.7172146732885532,
+      "matching_weight": 0.4116479453144145
+    },
+    {
+      "period": "T4",
+      "axis_a": 480,
+      "axis_b": 493,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9647638212377322,
+      "alignment": 0.9846232660466405,
+      "point_a": [
+        789.0,
+        854.0
+      ],
+      "point_b": [
+        790.0,
+        855.0
+      ],
+      "same_root_probability": 0.9218782186508179,
+      "continuity_score": 0.7174369020765576,
+      "matching_weight": 0.4112062394808492
+    },
+    {
+      "period": "T4",
+      "axis_a": 81,
+      "axis_b": 95,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 5.0990195135927845,
+      "facing": 0.87214304111361,
+      "alignment": 0.9821022792346162,
+      "point_a": [
+        182.0,
+        150.0
+      ],
+      "point_b": [
+        187.0,
+        151.0
+      ],
+      "same_root_probability": 0.8790913820266724,
+      "continuity_score": 0.7164827005893085,
+      "matching_weight": 0.4062519800113226
+    },
+    {
+      "period": "T4",
+      "axis_a": 625,
+      "axis_b": 629,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 3.0,
+      "facing": 0.9899494936611665,
+      "alignment": 0.9899494936611665,
+      "point_a": [
+        1396.0,
+        1012.0
+      ],
+      "point_b": [
+        1393.0,
+        1012.0
+      ],
+      "same_root_probability": 0.8859564661979675,
+      "continuity_score": 0.7146914848807645,
+      "matching_weight": 0.3982355968898187
+    },
+    {
+      "period": "T4",
+      "axis_a": 592,
+      "axis_b": 631,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9284766908852592,
+      "alignment": 0.9582877607731982,
+      "point_a": [
+        1151.0,
+        1012.0
+      ],
+      "point_b": [
+        1150.0,
+        1013.0
+      ],
+      "same_root_probability": 0.8282842040061951,
+      "continuity_score": 0.7127731204525233,
+      "matching_weight": 0.3856803087800454
+    },
+    {
+      "period": "T4",
+      "axis_a": 18,
+      "axis_b": 85,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9863939238321437,
+      "alignment": 0.9708796594818272,
+      "point_a": [
+        1544.0,
+        140.0
+      ],
+      "point_b": [
+        1545.0,
+        141.0
+      ],
+      "same_root_probability": 0.8266980051994324,
+      "continuity_score": 0.7106399087479817,
+      "matching_weight": 0.3765426985932876
+    },
+    {
+      "period": "T4",
+      "axis_a": 258,
+      "axis_b": 277,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 16.1245154965971,
+      "facing": 0.9998461420100133,
+      "alignment": 0.9999999999999999,
+      "point_a": [
+        773.0,
+        412.0
+      ],
+      "point_b": [
+        775.0,
+        428.0
+      ],
+      "same_root_probability": 0.6747835278511047,
+      "continuity_score": 0.7094963424226871,
+      "matching_weight": 0.3738999661925704
+    },
+    {
+      "period": "T4",
+      "axis_a": 430,
+      "axis_b": 431,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 18.027756377319946,
+      "facing": 0.975282326732108,
+      "alignment": 0.9130087106158283,
+      "point_a": [
+        1602.0,
+        764.0
+      ],
+      "point_b": [
+        1620.0,
+        765.0
+      ],
+      "same_root_probability": 0.8938347697257996,
+      "continuity_score": 0.7072178962435072,
+      "matching_weight": 0.3541718202638377
+    },
+    {
+      "period": "T4",
+      "axis_a": 393,
+      "axis_b": 418,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 6.708203932499369,
+      "facing": 0.9701425001453319,
+      "alignment": 0.9960973129748616,
+      "point_a": [
+        774.0,
+        733.0
+      ],
+      "point_b": [
+        768.0,
+        736.0
+      ],
+      "same_root_probability": 0.8054875135421753,
+      "continuity_score": 0.7012085886042342,
+      "matching_weight": 0.33363021511047664
+    },
+    {
+      "period": "T4",
+      "axis_a": 632,
+      "axis_b": 725,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.0,
+      "facing": 0.9615239476408232,
+      "alignment": 0.9907115796044094,
+      "point_a": [
+        1314.0,
+        1066.0
+      ],
+      "point_b": [
+        1312.0,
+        1066.0
+      ],
+      "same_root_probability": 0.8850555419921875,
+      "continuity_score": 0.7012526059609051,
+      "matching_weight": 0.33330174222351716
+    },
+    {
+      "period": "T4",
+      "axis_a": 380,
+      "axis_b": 429,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 9.486832980505138,
+      "facing": 0.9557790087219502,
+      "alignment": 0.9769000173962618,
+      "point_a": [
+        1625.0,
+        758.0
+      ],
+      "point_b": [
+        1616.0,
+        761.0
+      ],
+      "same_root_probability": 0.8543137311935425,
+      "continuity_score": 0.700314105828339,
+      "matching_weight": 0.3274448436221714
+    },
+    {
+      "period": "T4",
+      "axis_a": 521,
+      "axis_b": 524,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 12.165525060596439,
+      "facing": 0.9863939238321437,
+      "alignment": 0.9615239476408232,
+      "point_a": [
+        2472.0,
+        882.0
+      ],
+      "point_b": [
+        2484.0,
+        884.0
+      ],
+      "same_root_probability": 0.8909503817558289,
+      "continuity_score": 0.7005462730905128,
+      "matching_weight": 0.32701370270248276
+    },
+    {
+      "period": "T4",
+      "axis_a": 389,
+      "axis_b": 396,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.0,
+      "facing": 0.9615239476408232,
+      "alignment": 0.9615239476408232,
+      "point_a": [
+        1615.0,
+        671.0
+      ],
+      "point_b": [
+        1615.0,
+        673.0
+      ],
+      "same_root_probability": 0.8023166656494141,
+      "continuity_score": 0.7005247279752752,
+      "matching_weight": 0.32691100202056345
+    },
+    {
+      "period": "T4",
+      "axis_a": 105,
+      "axis_b": 113,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9647638212377322,
+      "alignment": 0.9417419115948376,
+      "point_a": [
+        2040.0,
+        169.0
+      ],
+      "point_b": [
+        2041.0,
+        170.0
+      ],
+      "same_root_probability": 0.8338409066200256,
+      "continuity_score": 0.7009044851189521,
+      "matching_weight": 0.326743635183643
+    },
+    {
+      "period": "T4",
+      "axis_a": 187,
+      "axis_b": 248,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9647638212377322,
+      "alignment": 0.9417419115948376,
+      "point_a": [
+        1751.0,
+        372.0
+      ],
+      "point_b": [
+        1752.0,
+        373.0
+      ],
+      "same_root_probability": 0.782354474067688,
+      "continuity_score": 0.6988418889952596,
+      "matching_weight": 0.316924090835182
+    },
+    {
+      "period": "T4",
+      "axis_a": 19,
+      "axis_b": 45,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 17.88854381999832,
+      "facing": 0.9899494936611665,
+      "alignment": 0.9965457582448795,
+      "point_a": [
+        23.0,
+        26.0
+      ],
+      "point_b": [
+        31.0,
+        42.0
+      ],
+      "same_root_probability": 0.7658262252807617,
+      "continuity_score": 0.6957627421599909,
+      "matching_weight": 0.3078162315042013
+    },
+    {
+      "period": "T4",
+      "axis_a": 174,
+      "axis_b": 353,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.23606797749979,
+      "facing": 0.9828721869343219,
+      "alignment": 0.9524241471993242,
+      "point_a": [
+        945.0,
+        576.0
+      ],
+      "point_b": [
+        946.0,
+        578.0
+      ],
+      "same_root_probability": 0.7899783849716187,
+      "continuity_score": 0.6961096881198381,
+      "matching_weight": 0.30504363199149653
+    },
+    {
+      "period": "T4",
+      "axis_a": 702,
+      "axis_b": 737,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 13.038404810405298,
+      "facing": 0.9466499060501438,
+      "alignment": 0.9656157585206695,
+      "point_a": [
+        983.0,
+        1071.0
+      ],
+      "point_b": [
+        970.0,
+        1072.0
+      ],
+      "same_root_probability": 0.8055218458175659,
+      "continuity_score": 0.6955554697624028,
+      "matching_weight": 0.30374422701078896
+    },
+    {
+      "period": "T4",
+      "axis_a": 572,
+      "axis_b": 591,
+      "end_a": 0,
+      "end_b": 0,
+      "distance_px": 2.0,
+      "facing": 0.9615239476408232,
+      "alignment": 0.9615239476408232,
+      "point_a": [
+        1205.0,
+        969.0
+      ],
+      "point_b": [
+        1203.0,
+        969.0
+      ],
+      "same_root_probability": 0.7864611148834229,
+      "continuity_score": 0.695265383945119,
+      "matching_weight": 0.3019655198951564
+    },
+    {
+      "period": "T4",
+      "axis_a": 769,
+      "axis_b": 770,
+      "end_a": 0,
+      "end_b": 0,
+      "distance_px": 7.0710678118654755,
+      "facing": 0.9899494936611665,
+      "alignment": 1.0,
+      "point_a": [
+        464.0,
+        1092.0
+      ],
+      "point_b": [
+        471.0,
+        1093.0
+      ],
+      "same_root_probability": 0.6757999062538147,
+      "continuity_score": 0.6913436219184509,
+      "matching_weight": 0.28736916076604035
+    },
+    {
+      "period": "T4",
+      "axis_a": 605,
+      "axis_b": 636,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 17.0,
+      "facing": 0.9915239775208116,
+      "alignment": 0.9769000173962618,
+      "point_a": [
+        1561.0,
+        1008.0
+      ],
+      "point_b": [
+        1546.0,
+        1016.0
+      ],
+      "same_root_probability": 0.7948354482650757,
+      "continuity_score": 0.685339155902886,
+      "matching_weight": 0.25706925379397594
+    },
+    {
+      "period": "T4",
+      "axis_a": 447,
+      "axis_b": 553,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.0,
+      "facing": 0.9191450300180578,
+      "alignment": 0.9656157585206695,
+      "point_a": [
+        1416.0,
+        914.0
+      ],
+      "point_b": [
+        1414.0,
+        914.0
+      ],
+      "same_root_probability": 0.8218165040016174,
+      "continuity_score": 0.6827743566827421,
+      "matching_weight": 0.24407347230954093
+    },
+    {
+      "period": "T4",
+      "axis_a": 552,
+      "axis_b": 613,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 7.280109889280518,
+      "facing": 0.9088295457203461,
+      "alignment": 0.9542262139256074,
+      "point_a": [
+        1783.0,
+        997.0
+      ],
+      "point_b": [
+        1776.0,
+        999.0
+      ],
+      "same_root_probability": 0.8287326693534851,
+      "continuity_score": 0.6816691191067095,
+      "matching_weight": 0.237836442717402
+    },
+    {
+      "period": "T4",
+      "axis_a": 200,
+      "axis_b": 214,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 4.0,
+      "facing": 0.9615239476408232,
+      "alignment": 0.9907115796044094,
+      "point_a": [
+        601.0,
+        308.0
+      ],
+      "point_b": [
+        601.0,
+        312.0
+      ],
+      "same_root_probability": 0.8120160102844238,
+      "continuity_score": 0.6792068655113641,
+      "matching_weight": 0.23016121818915933
+    },
+    {
+      "period": "T4",
+      "axis_a": 221,
+      "axis_b": 291,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 16.64331697709324,
+      "facing": 0.9573707837192664,
+      "alignment": 0.9919979117236187,
+      "point_a": [
+        1569.0,
+        437.0
+      ],
+      "point_b": [
+        1583.0,
+        446.0
+      ],
+      "same_root_probability": 0.7934602499008179,
+      "continuity_score": 0.6674437141477685,
+      "matching_weight": 0.17680651958286886
+    },
+    {
+      "period": "T4",
+      "axis_a": 607,
+      "axis_b": 628,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9863939238321437,
+      "alignment": 0.9708796594818272,
+      "point_a": [
+        1148.0,
+        1009.0
+      ],
+      "point_b": [
+        1147.0,
+        1010.0
+      ],
+      "same_root_probability": 0.7587137818336487,
+      "continuity_score": 0.6654436952728492,
+      "matching_weight": 0.16569759620115812
+    },
+    {
+      "period": "T4",
+      "axis_a": 143,
+      "axis_b": 175,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 7.810249675906654,
+      "facing": 0.8510360127996742,
+      "alignment": 0.9656157585206695,
+      "point_a": [
+        809.0,
+        264.0
+      ],
+      "point_b": [
+        803.0,
+        269.0
+      ],
+      "same_root_probability": 0.944705069065094,
+      "continuity_score": 0.6649340280447107,
+      "matching_weight": 0.16288275358617857
+    },
+    {
+      "period": "T4",
+      "axis_a": 123,
+      "axis_b": 171,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9284766908852591,
+      "alignment": 0.9999999999999998,
+      "point_a": [
+        1405.0,
+        263.0
+      ],
+      "point_b": [
+        1404.0,
+        264.0
+      ],
+      "same_root_probability": 0.763302743434906,
+      "continuity_score": 0.6557482048357638,
+      "matching_weight": 0.12536432045678825
+    },
+    {
+      "period": "T4",
+      "axis_a": 22,
+      "axis_b": 37,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 1.4142135623730951,
+      "facing": 0.9647638212377322,
+      "alignment": 0.9417419115948376,
+      "point_a": [
+        1473.0,
+        29.0
+      ],
+      "point_b": [
+        1472.0,
+        30.0
+      ],
+      "same_root_probability": 0.73691326379776,
+      "continuity_score": 0.6559126512457618,
+      "matching_weight": 0.1202670633046725
+    },
+    {
+      "period": "T4",
+      "axis_a": 601,
+      "axis_b": 682,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 8.602325267042627,
+      "facing": 0.9769000173962618,
+      "alignment": 0.9934800715262959,
+      "point_a": [
+        1989.0,
+        1044.0
+      ],
+      "point_b": [
+        1982.0,
+        1049.0
+      ],
+      "same_root_probability": 0.8316423892974854,
+      "continuity_score": 0.6531761288045692,
+      "matching_weight": 0.11333853889176182
+    },
+    {
+      "period": "T4",
+      "axis_a": 0,
+      "axis_b": 34,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 14.212670403551895,
+      "facing": 0.9844747068648388,
+      "alignment": 0.9417419115948376,
+      "point_a": [
+        13.0,
+        18.0
+      ],
+      "point_b": [
+        24.0,
+        27.0
+      ],
+      "same_root_probability": 0.8158285617828369,
+      "continuity_score": 0.6537590564415017,
+      "matching_weight": 0.11073894973008545
+    },
+    {
+      "period": "T4",
+      "axis_a": 706,
+      "axis_b": 716,
+      "end_a": 1,
+      "end_b": 0,
+      "distance_px": 2.0,
+      "facing": 0.9899494936611665,
+      "alignment": 0.9999999999999999,
+      "point_a": [
+        1502.0,
+        1063.0
+      ],
+      "point_b": [
+        1500.0,
+        1063.0
+      ],
+      "same_root_probability": 0.662199079990387,
+      "continuity_score": 0.65198401688642,
+      "matching_weight": 0.10873243203498119
+    }
+  ]
+}

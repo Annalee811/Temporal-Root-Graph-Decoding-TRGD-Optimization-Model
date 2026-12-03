@@ -21,7 +21,9 @@ def main():
         if name == "optimize":
             p.add_argument("--classification", type=Path, required=True)
             p.add_argument("--checkpoint", type=Path)
-            p.add_argument("--decoder-config", type=Path)
+            p.add_argument(
+                "--decoder-config", type=Path, default=ROOT / "configs/continuity_release.json"
+            )
             p.add_argument("--graph-cache", type=Path)
     p = sub.add_parser("evaluate-segmentation")
     p.add_argument(
@@ -121,6 +123,7 @@ def main():
             a.output / "segmentation",
             a.output / "classification",
             a.output / "optimization",
+            decoder_config=ROOT / "configs/continuity_release.json",
         )
     elif a.command == "evaluate-segmentation":
         from .evaluation import evaluate_segmentation

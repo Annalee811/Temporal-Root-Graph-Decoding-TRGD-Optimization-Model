@@ -1,11 +1,20 @@
 {
-  "roi": [865, 650, 1285, 970],
-  "periods": ["T1", "T2", "T3", "T4"],
-  "root_id_labels_per_tile": 5,
+  "roi": [
+    865,
+    650,
+    1285,
+    970
+  ],
+  "periods": [
+    "T1",
+    "T2",
+    "T3",
+    "T4"
+  ],
+  "root_id_labels_per_tile": 8,
   "display_domain": "reference-owned pixels only",
   "display_matching": "one-to-one Hungarian matching by overlap IoU within the displayed ROI",
-  "unknown_prediction_color": [145, 145, 145],
-  "missing_prediction_color": [220, 220, 220],
   "validation_split": 1,
-  "maximum_affinity_prototypes": 8
+  "maximum_affinity_prototypes": 8,
+  "display_style": "white root traces with black ID tags"
 }

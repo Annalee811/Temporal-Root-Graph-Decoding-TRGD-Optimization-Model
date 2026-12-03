@@ -78,10 +78,23 @@ def optimize(
         env=environment,
     )
     profile = read_json(decoder_config) if decoder_config is not None else {}
+    if profile.get("enable_continuity_refinement", False) and not profile.get(
+        "enable_identity_refinement", False
+    ):
+        raise ValueError("Continuity decoding requires the coupled identity-refinement stage.")
     if profile.get("enable_identity_refinement", False):
         from .ownership_refinement import refine
 
         refine(work, work / "joint/joint_best.pt", profile)
+    if profile.get("enable_continuity_refinement", False):
+        from .continuity import refine as refine_continuity
+
+        model_path = Path(profile["continuity_model"])
+        if not model_path.is_absolute():
+            from ..common import ROOT
+
+            model_path = ROOT / model_path
+        refine_continuity(work, model_path, profile["continuity_threshold"])
     records = []
     for i, f in enumerate(frames):
         t = f["period"]
@@ -91,7 +104,9 @@ def optimize(
         labels = np.where(gate, np.where(states == 2, 2, 1), 0).astype("uint8")
         assert i or not (labels == 2).any()
         save_labels(output / (t + "_labels.png"), labels)
-        if profile.get("enable_identity_refinement", False):
+        if profile.get("enable_identity_refinement", False) or profile.get(
+            "enable_continuity_refinement", False
+        ):
             ids = np.load(work / "junction/ownership" / (t + "_axis_owner.npz"))["axis"]
             np.savez_compressed(output / (t + "_root_ids.npz"), root_id=ids)
         save_overlay(output / (t + "_overlay.png"), rgb(f["path"]), labels, i == 0)

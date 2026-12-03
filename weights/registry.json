@@ -35,6 +35,10 @@
     "trgd_identity_candidate.pt": {
       "bytes": 532847,
       "sha256": "6bc7cac22b78335febd2aaa70362541a6e08dd0dce8e64721469be9f641f1b86"
+    },
+    "trgd_continuity.json": {
+      "bytes": 1472,
+      "sha256": "15aa47e9d605941afed4a989b9daad089e1f0c741fe58aee60c54d1424b0aec9"
     }
   },
   "matching": {

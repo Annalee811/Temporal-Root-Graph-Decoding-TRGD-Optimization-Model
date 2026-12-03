@@ -1,0 +1,46 @@
+{
+  "periods": {
+    "T1": {
+      "ownership_matches_reproduction": true,
+      "semantic_pixels_changed": 0,
+      "foreground_pixels_changed": 0,
+      "native_size": [
+        1108,
+        2541
+      ]
+    },
+    "T2": {
+      "ownership_matches_reproduction": true,
+      "semantic_pixels_changed": 0,
+      "foreground_pixels_changed": 0,
+      "native_size": [
+        1108,
+        2541
+      ]
+    },
+    "T3": {
+      "ownership_matches_reproduction": true,
+      "semantic_pixels_changed": 0,
+      "foreground_pixels_changed": 0,
+      "native_size": [
+        1108,
+        2541
+      ]
+    },
+    "T4": {
+      "ownership_matches_reproduction": true,
+      "semantic_pixels_changed": 0,
+      "foreground_pixels_changed": 0,
+      "native_size": [
+        1108,
+        2541
+      ]
+    }
+  },
+  "all_registered_weights_verified": true,
+  "end_to_end_matches_reproduction": true,
+  "unit_tests_passed": 14,
+  "bound_neural_checkpoint_verified": true,
+  "continuity_reapplication_idempotent": true,
+  "head_refit_matches_exactly": true
+}

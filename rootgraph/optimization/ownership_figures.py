@@ -10,7 +10,7 @@ from matplotlib.patches import Circle, Rectangle
 import matplotlib.pyplot as plt
 
 
-def save(fig, output, name):
+def save(fig, output, name, compression="tiff_lzw"):
     output = Path(output)
     output.mkdir(parents=True, exist_ok=True)
     fig.savefig(output / (name + ".pdf"), dpi=600, facecolor="white")
@@ -19,7 +19,7 @@ def save(fig, output, name):
         output / (name + ".tiff"),
         dpi=600,
         facecolor="white",
-        pil_kwargs={"compression": "tiff_lzw"},
+        pil_kwargs={"compression": compression},
     )
     plt.close(fig)
 

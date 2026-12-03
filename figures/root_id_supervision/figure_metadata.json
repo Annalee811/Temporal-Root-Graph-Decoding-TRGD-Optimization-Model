@@ -12,21 +12,12 @@
       "T3",
       "T4"
     ],
-    "root_id_labels_per_tile": 5,
+    "root_id_labels_per_tile": 8,
     "display_domain": "reference-owned pixels only",
     "display_matching": "one-to-one Hungarian matching by overlap IoU within the displayed ROI",
-    "unknown_prediction_color": [
-      145,
-      145,
-      145
-    ],
-    "missing_prediction_color": [
-      220,
-      220,
-      220
-    ],
     "validation_split": 1,
-    "maximum_affinity_prototypes": 8
+    "maximum_affinity_prototypes": 8,
+    "display_style": "white root traces with black ID tags"
   },
   "validation": [
     {
@@ -60,5 +51,11 @@
   ],
   "reference_sha256": "34956d047c0ef7322e3ef942b3f47d917532cba55dd616760befa8173136ff1e",
   "score_sha256": "de4218e7c1d7191756626a3234c4d6b9ced21a93f807dc2da8cce0d1395fa291",
-  "training_trace_sha256": "f39f22c4c56bf659673c3b8553fea16ce894eaa730180de3e467ee504f3e353d"
+  "training_trace_sha256": "f39f22c4c56bf659673c3b8553fea16ce894eaa730180de3e467ee504f3e353d",
+  "predicted_root_id_sha256": {
+    "T1": "64b0730339e26e570e49eddcb16ae0e4bb36b6a2b6c51613e98fb4916dabb771",
+    "T2": "990c594e425e19a3b9f9d30064d2ba9e6894d0c9d1ceb981d7d84d06246a72d6",
+    "T3": "51f13eb3b7ae020797df06d4f3150c4ef6cc12a77b9a72d5e47e1f9ce0a8018d",
+    "T4": "d910af898156bb4fd43478e3460c0a46c9b8e3b9d2884b6857a8c01fdfa5c723"
+  }
 }

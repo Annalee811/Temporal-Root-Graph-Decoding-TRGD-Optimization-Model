@@ -16,8 +16,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from rootgraph.figures import style
 from rootgraph.optimization.ownership_figures import save
+from rootgraph.optimization.ownership_display import trace_and_tags, draw_tags
 import matplotlib.pyplot as plt
-from matplotlib.lines import Line2D
 
 
 def digest(path):
@@ -91,7 +91,7 @@ def display_match(truth, prediction):
     return mapping, records
 
 
-def render(output, score_file):
+def render(output, score_file, predictions):
     style()
     output = Path(output)
     output.mkdir(parents=True, exist_ok=True)
@@ -99,15 +99,6 @@ def render(output, score_file):
     ref = np.load(ROOT / "data/graph/root_ownership_reference.npz")
     x0, y0, x1, y1 = cfg["roi"]
     box = np.s_[y0:y1, x0:x1]
-    ids = sorted(
-        set(np.concatenate([ref[t + "_root_id"][box].ravel() for t in cfg["periods"]])) - {-1}
-    )
-    colors = np.concatenate([plt.get_cmap("tab20").colors, plt.get_cmap("tab20b").colors])
-    # Reserve neutral gray exclusively for unmatched or missing ownership.
-    colors = colors[np.ptp(colors, axis=1) > 0.05]
-    if len(ids) > len(colors):
-        raise ValueError("The displayed ROI exceeds the distinct-color palette capacity.")
-    palette = {int(r): colors[i] * 255 for i, r in enumerate(ids)}
     fig = plt.figure(figsize=(12, 12), facecolor="white")
     fig.text(0.022, 0.972, "A", weight="bold", size=20)
     fig.text(
@@ -120,9 +111,7 @@ def render(output, score_file):
     for col, t in enumerate(cfg["periods"]):
         rgb = np.array(Image.open(ROOT / "data/sequence/images" / f"{t}.png"))[box].copy()
         truth = ref[t + "_root_id"][box]
-        prediction = np.load(ROOT / "results/ownership/predictions" / f"{t}_root_ids.npz")[
-            "root_id"
-        ][box]
+        prediction = np.load(predictions / f"{t}_root_ids.npz")["root_id"][box]
         mapping, matches = display_match(truth, prediction)
         records.extend(dict(period=t, **m) for m in matches)
         support = truth >= 0
@@ -136,50 +125,22 @@ def render(output, score_file):
                 missing_px=int(missing.sum()),
             )
         )
-        areas = [(int((truth == r).sum()), r) for r in np.unique(truth[support])]
-        labels = [r for _, r in sorted(areas, reverse=True)[: cfg["root_id_labels_per_tile"]]]
         for row in range(2):
             ax = fig.add_axes(
                 [left + col * (width + gap), row_top - height - row * row_step, width, height]
             )
-            tile = rgb.copy()
-            if row == 0:
-                for r, color in palette.items():
-                    tile[truth == r] = color
-            else:
-                tile[unmatched] = cfg["unknown_prediction_color"]
-                tile[missing] = cfg["missing_prediction_color"]
-                for p, r in mapping.items():
-                    tile[support & (prediction == p)] = palette[r]
+            tile, tags = trace_and_tags(
+                rgb,
+                truth,
+                None if row == 0 else prediction,
+                matching=mapping,
+                limit=cfg["root_id_labels_per_tile"],
+            )
             ax.imshow(tile, interpolation="none")
             ax.set_axis_off()
             if row == 0:
                 ax.set_title(t, fontsize=16, pad=8)
-            placed = []
-            for r in labels:
-                mask = (
-                    truth == r
-                    if row == 0
-                    else support & np.isin(prediction, [p for p, v in mapping.items() if v == r])
-                )
-                yy, xx = np.where(mask)
-                if len(xx):
-                    # Choose an actual instance pixel nearest its centroid.
-                    j = np.argmin((xx - xx.mean()) ** 2 + (yy - yy.mean()) ** 2)
-                    for dx, dy in [(8, 0), (8, -30), (8, 30), (-35, -30), (-35, 30)]:
-                        px = np.clip(xx[j] + dx, 15, x1 - x0 - 35)
-                        py = np.clip(yy[j] + dy, 20, y1 - y0 - 10)
-                        if not any(abs(px - a) < 38 and abs(py - b) < 30 for a, b in placed):
-                            break
-                    placed.append((px, py))
-                    ax.text(
-                        px,
-                        py,
-                        str(r),
-                        fontsize=11,
-                        color="black",
-                        bbox=dict(facecolor="white", edgecolor="none", alpha=0.86, pad=0.6),
-                    )
+            draw_tags(ax, tags, truth.shape, reserve_scale=row == 0 and col == 0)
             if row == 0 and col == 0:
                 ax.plot([18, 118], [y1 - y0 - 25, y1 - y0 - 25], color="white", lw=2.5)
                 ax.text(
@@ -208,42 +169,17 @@ def render(output, score_file):
         size=14,
         weight="bold",
     )
-    handles = [
-        Line2D(
-            [], [], marker="s", linestyle="none", color=palette[r] / 255, label=str(r), markersize=7
-        )
-        for r in ids
-    ]
-    handles += [
-        Line2D(
-            [],
-            [],
-            marker="s",
-            linestyle="none",
-            color=np.array(cfg[k]) / 255,
-            label=label,
-            markersize=7,
-        )
-        for k, label in [
-            ("unknown_prediction_color", "Unmatched"),
-            ("missing_prediction_color", "Missed"),
-        ]
-    ]
-    fig.legend(
-        handles=handles,
-        loc="center",
-        bbox_to_anchor=(0.54, 0.475),
-        ncol=10,
-        fontsize=11,
-        frameon=False,
-        handlelength=0.7,
-        handletextpad=0.3,
-        columnspacing=1.0,
+    fig.text(
+        0.54,
+        0.475,
+        "White: root traces; R#: reference-aligned ID; P#: unmatched fragment ID.",
+        ha="center",
+        size=12,
     )
     fig.text(
         0.54,
         0.414,
-        "Colors: root IDs. Both rows show the same reference-owned support.",
+        "Selected ID tags; missing predictions remain untraced within reference support.",
         ha="center",
         size=12,
     )
@@ -255,14 +191,14 @@ def render(output, score_file):
     ax.plot(
         curves["epoch"],
         curves["training_total"],
-        color="#2166AC",
+        color="black",
         label="Total training objective",
         lw=1.7,
     )
     ax.plot(
         curves["epoch"],
         curves["training_continuation_BCE"],
-        color="#C78524",
+        color="#777777",
         ls="--",
         label="Same-root training BCE",
         lw=1.7,
@@ -288,8 +224,8 @@ def render(output, score_file):
     scores = np.load(score_file)
     summary = []
     for same, label, color in [
-        (True, "Within period", "#2166AC"),
-        (False, "Across periods", "#C78524"),
+        (True, "Within period", "black"),
+        (False, "Across periods", "#777777"),
     ]:
         use = scores["within_period"] == same
         y = scores["target"][use]
@@ -352,6 +288,9 @@ def render(output, score_file):
                 training_trace_sha256=digest(
                     ROOT / "data/graph/trgd_supervised_training_curves.npz"
                 ),
+                predicted_root_id_sha256={
+                    t: digest(predictions / f"{t}_root_ids.npz") for t in cfg["periods"]
+                },
             ),
             indent=2,
         )
@@ -366,6 +305,7 @@ def main():
     parser.add_argument(
         "--scores", type=Path, default=ROOT / "data/graph/root_identity_validation_scores.npz"
     )
+    parser.add_argument("--predictions", type=Path, default=ROOT / "results/continuity/predictions")
     parser.add_argument(
         "--graph", type=Path, help="Prepared ownership_graph.npz for score re-extraction."
     )
@@ -377,7 +317,7 @@ def main():
         parser.error("--graph and --inference must be supplied together")
     if args.graph:
         export_scores(args.graph, args.inference, args.scores)
-    render(args.output, args.scores)
+    render(args.output, args.scores, args.predictions)
 
 
 if __name__ == "__main__":

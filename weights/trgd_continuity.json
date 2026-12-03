@@ -1,0 +1,57 @@
+{
+  "features": [
+    "neural_connection_logit",
+    "gap_over_20px",
+    "opposed_direction_alignment",
+    "endpoint_facing",
+    "absolute_log_width_ratio",
+    "RGB_mean_distance",
+    "embedding_cosine",
+    "foreground_bridge_support",
+    "temporal_support_difference"
+  ],
+  "mean": [
+    1.0454372754954044,
+    0.30374033712840115,
+    0.9735201331444567,
+    0.9372630547817005,
+    0.08877303717670032,
+    0.110003924764998,
+    0.8515433112747575,
+    0.9892659828418342,
+    0.1241116655711276
+  ],
+  "scale": [
+    1.1205687870351848,
+    0.25670937329588805,
+    0.025788181263470523,
+    0.05475744013409711,
+    0.07169708021554429,
+    0.11496000612881445,
+    0.1717619515139603,
+    0.054931790885193066,
+    0.14922577025321992
+  ],
+  "coefficient": [
+    0.8938619698505104,
+    -0.12244308593373789,
+    0.2363439819110135,
+    0.301421556802224,
+    -0.39972759306534944,
+    -0.1931520608419344,
+    -0.4213552521888598,
+    0.06558321209727237,
+    -0.048787515581675
+  ],
+  "intercept": 0.33389157179087736,
+  "training_candidates": 228,
+  "training_positive": 192,
+  "regularization_C": 1,
+  "class_weight": "balanced",
+  "seed": 20261203,
+  "score_interpretation": "Balanced association score, not a calibrated population probability.",
+  "source_sha256": {
+    "neural_checkpoint": "721e6c55e9522dfab54912bc70eee64e2460f364f7fbfba9c88e4996ad0d152a",
+    "reference": "34956d047c0ef7322e3ef942b3f47d917532cba55dd616760befa8173136ff1e"
+  }
+}

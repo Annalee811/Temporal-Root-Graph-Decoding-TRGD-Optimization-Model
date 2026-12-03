@@ -1,0 +1,163 @@
+{
+  "baseline": [
+    {
+      "split": 0,
+      "ownership_precision": 0.960922009688965,
+      "ownership_recall": 0.6129078733253019,
+      "ownership_B3_F1": 0.7483286732793331,
+      "reference_root_pixels": 303748,
+      "covered_reference_pixels": 296237,
+      "ownership_coverage": 0.975272265167178,
+      "existing_root_Dice": 0.967853090062265,
+      "new_root_Dice": 0.8930480753017724,
+      "macro_Dice": 0.9304505826820187,
+      "semantic_counts": [
+        [
+          245208,
+          5176,
+          11113
+        ],
+        [
+          45019,
+          2574,
+          8209
+        ]
+      ]
+    },
+    {
+      "split": 1,
+      "ownership_precision": 0.976832818775689,
+      "ownership_recall": 0.6357210351183226,
+      "ownership_B3_F1": 0.7658992666281697,
+      "reference_root_pixels": 26814,
+      "covered_reference_pixels": 25852,
+      "ownership_coverage": 0.9641232192138435,
+      "existing_root_Dice": 0.9535609852802697,
+      "new_root_Dice": 0.863548010885059,
+      "macro_Dice": 0.9085544980826643,
+      "semantic_counts": [
+        [
+          19240,
+          646,
+          1228
+        ],
+        [
+          3332,
+          76,
+          977
+        ]
+      ]
+    },
+    {
+      "split": 2,
+      "ownership_precision": 0.9520931601720759,
+      "ownership_recall": 0.6153851705563086,
+      "ownership_B3_F1": 0.7469266173129984,
+      "reference_root_pixels": 87371,
+      "covered_reference_pixels": 85457,
+      "ownership_coverage": 0.9780934177244166,
+      "existing_root_Dice": 0.9596523392408501,
+      "new_root_Dice": 0.8305624611559975,
+      "macro_Dice": 0.8951074001984238,
+      "semantic_counts": [
+        [
+          70664,
+          2192,
+          3750
+        ],
+        [
+          10691,
+          1594,
+          2768
+        ]
+      ]
+    }
+  ],
+  "continuity": [
+    {
+      "split": 0,
+      "ownership_precision": 0.9554227559021697,
+      "ownership_recall": 0.6664058496385311,
+      "ownership_B3_F1": 0.7850601675523836,
+      "reference_root_pixels": 303748,
+      "covered_reference_pixels": 296237,
+      "ownership_coverage": 0.975272265167178,
+      "existing_root_Dice": 0.967853090062265,
+      "new_root_Dice": 0.8930480753017724,
+      "macro_Dice": 0.9304505826820187,
+      "semantic_counts": [
+        [
+          245208,
+          5176,
+          11113
+        ],
+        [
+          45019,
+          2574,
+          8209
+        ]
+      ]
+    },
+    {
+      "split": 1,
+      "ownership_precision": 0.9716561764857876,
+      "ownership_recall": 0.6923393847083787,
+      "ownership_B3_F1": 0.8077854459982567,
+      "reference_root_pixels": 26814,
+      "covered_reference_pixels": 25852,
+      "ownership_coverage": 0.9641232192138435,
+      "existing_root_Dice": 0.9535609852802697,
+      "new_root_Dice": 0.863548010885059,
+      "macro_Dice": 0.9085544980826643,
+      "semantic_counts": [
+        [
+          19240,
+          646,
+          1228
+        ],
+        [
+          3332,
+          76,
+          977
+        ]
+      ]
+    },
+    {
+      "split": 2,
+      "ownership_precision": 0.9479621931780747,
+      "ownership_recall": 0.6544928819946805,
+      "ownership_B3_F1": 0.7738438633795038,
+      "reference_root_pixels": 87371,
+      "covered_reference_pixels": 85457,
+      "ownership_coverage": 0.9780934177244166,
+      "existing_root_Dice": 0.9596523392408501,
+      "new_root_Dice": 0.8305624611559975,
+      "macro_Dice": 0.8951074001984238,
+      "semantic_counts": [
+        [
+          70664,
+          2192,
+          3750
+        ],
+        [
+          10691,
+          1594,
+          2768
+        ]
+      ]
+    }
+  ],
+  "selected_threshold": 0.65,
+  "rule": "Maximum validation B3 F1 on a fixed 10-threshold grid, with at most 1 percentage point precision loss in both training and validation.",
+  "new_links": 254,
+  "training_candidates": 228,
+  "training_positive": 192,
+  "foreground_pixels_changed": 0,
+  "semantic_pixels_changed": 0,
+  "scope": "One four-period development sequence, partial supervised ownership and shared graph context; split 2 evaluated after threshold selection, not independent tube-level testing.",
+  "source_sha256": {
+    "neural_checkpoint": "721e6c55e9522dfab54912bc70eee64e2460f364f7fbfba9c88e4996ad0d152a",
+    "association_model": "15aa47e9d605941afed4a989b9daad089e1f0c741fe58aee60c54d1424b0aec9",
+    "reference": "34956d047c0ef7322e3ef942b3f47d917532cba55dd616760befa8173136ff1e"
+  }
+}
