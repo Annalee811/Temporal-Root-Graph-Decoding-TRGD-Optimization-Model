@@ -11,149 +11,29 @@
     "T3",
     "T4"
   ],
+  "selected_reference_ids": [
+    45,
+    46,
+    48
+  ],
   "reference_palette": {
     "45": [
-      131,
-      169,
-      196
+      78,
+      121,
+      167
     ],
     "46": [
-      114,
-      179,
-      163
+      73,
+      143,
+      125
     ],
     "48": [
-      213,
-      181,
-      116
-    ],
-    "49": [
-      247,
-      127,
-      168
-    ],
-    "56": [
-      189,
-      148,
-      235
-    ],
-    "57": [
-      159,
-      233,
-      152
-    ],
-    "59": [
-      244,
-      136,
-      110
-    ],
-    "71": [
-      255,
-      197,
-      198
-    ],
-    "72": [
-      0,
-      239,
-      255
-    ],
-    "94": [
-      82,
-      170,
-      255
-    ],
-    "95": [
-      231,
-      205,
-      255
-    ],
-    "96": [
-      62,
-      216,
-      175
-    ],
-    "97": [
-      146,
-      176,
+      188,
+      152,
       84
-    ],
-    "99": [
-      206,
-      222,
-      169
-    ],
-    "101": [
-      77,
-      206,
-      255
-    ],
-    "103": [
-      205,
-      149,
-      184
-    ],
-    "106": [
-      210,
-      153,
-      128
-    ],
-    "107": [
-      255,
-      160,
-      226
-    ],
-    "108": [
-      108,
-      181,
-      128
-    ],
-    "109": [
-      255,
-      174,
-      113
-    ],
-    "111": [
-      0,
-      184,
-      201
-    ],
-    "112": [
-      213,
-      222,
-      124
-    ],
-    "122": [
-      166,
-      229,
-      196
-    ],
-    "125": [
-      183,
-      217,
-      255
-    ],
-    "137": [
-      140,
-      230,
-      232
-    ],
-    "138": [
-      169,
-      159,
-      209
-    ],
-    "140": [
-      255,
-      156,
-      164
     ]
   },
-  "focus_period": "T3",
-  "focus_local": [
-    160,
-    130,
-    300,
-    230
-  ],
-  "style": "Muted categorical root-axis colors without ID tags or leaders; paired junction insets; latest model only."
+  "style": "Original RGB, isolated selected axes, and colored selected ownership with sparse ID labels.",
+  "selection_scope": "Three representative predicted ownership clusters per period, selected by fixed reference-aligned display IDs; not all roots or all fragments of a reference root.",
+  "extraction": "Original RGB values within selected predicted ownership and fixed foreground; neutral background elsewhere."
 }

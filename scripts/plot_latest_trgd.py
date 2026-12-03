@@ -1,4 +1,4 @@
-"""Publication layout for current TRGD ownership, association learning and validation."""
+"""Show selected predicted root axes, their extraction and ownership labels."""
 
 import argparse
 import json
@@ -7,83 +7,74 @@ import sys
 import numpy as np
 from PIL import Image
 from skimage.morphology import skeletonize
-from skimage.color import lab2rgb, rgb2lab
-import warnings
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from rootgraph.figures import style
-from rootgraph.common import read_csv
+from rootgraph.common import read_csv, write_csv, write_json
 from rootgraph.optimization.ownership_figures import save
 from plot_root_id_supervision import display_match
 import matplotlib.pyplot as plt
 from matplotlib.collections import LineCollection
 
-
-def ownership_palette(root_ids):
-    """Choose distinguishable, restrained colors by spacing them in CIELAB."""
-    seeds = ["#83A9C4", "#72B3A3", "#D5B574"]
-    seed_rgb = [np.array([int(c[i : i + 2], 16) for i in (1, 3, 5)]) / 255 for c in seeds]
-    candidates = []
-    for lightness in [68, 78, 86]:
-        for chroma in [28, 40, 50]:
-            for angle in np.arange(0, 360, 10):
-                rad = np.deg2rad(angle)
-                candidates.append([lightness, chroma * np.cos(rad), chroma * np.sin(rad)])
-    with warnings.catch_warnings():
-        warnings.simplefilter("ignore", UserWarning)
-        rgb = lab2rgb(np.array(candidates)[None, :, :])[0]
-    lab = rgb2lab(rgb[None, :, :])[0]
-    chosen = list(seed_rgb)
-    for _ in range(max(0, len(root_ids) + 40 - len(chosen))):
-        occupied = rgb2lab(np.array(chosen)[None, :, :])[0]
-        distance = ((lab[:, None, :] - occupied[None, :, :]) ** 2).sum(-1).min(1)
-        chosen.append(rgb[distance.argmax()])
-    ordered = [r for r in [45, 46, 48] if r in root_ids] + [
-        r for r in root_ids if r not in [45, 46, 48]
-    ]
-    return {
-        int(r): np.rint(chosen[i] * 255).astype(np.uint8) for i, r in enumerate(ordered)
-    }, chosen[len(root_ids) :]
+PALETTE = {
+    45: np.array([78, 121, 167], np.uint8),
+    46: np.array([73, 143, 125], np.uint8),
+    48: np.array([188, 152, 84], np.uint8),
+}
 
 
-def ownership_image(rgb, reference, prediction, matching, palette, spare):
-    """Color true predicted clusters; unmatched fragments retain distinct colors."""
+def select_axes(prediction, foreground, matching, reference_ids):
+    """Select complete predicted clusters; reference matching supplies display names only."""
+    selected = {pid: rid for pid, rid in matching.items() if rid in reference_ids}
+    mask = foreground & np.isin(prediction, list(selected))
+    owner = np.where(mask, prediction, -1).astype(np.int32)
+    return owner, selected
+
+
+def axis_segments(owner, matching):
+    """Trace each selected predicted cluster independently without adding foreground."""
     segments, colors = [], []
-    trace = reference >= 0 if prediction is None else (reference >= 0) & (prediction >= 0)
-    owner = reference if prediction is None else prediction
-    extras = sorted(
-        int(i) for i in np.unique(owner[trace]) if prediction is not None and int(i) not in matching
-    )
-    if len(extras) > len(spare):
-        raise ValueError("Insufficient reserved colors for unmatched ownership fragments.")
-    extra_colors = {
-        pid: np.rint(np.array(spare[i]) * 255).astype(np.uint8) for i, pid in enumerate(extras)
-    }
-    for rid in np.unique(owner[trace]):
-        center = skeletonize(trace & (owner == rid))
-        color = (
-            palette[int(rid)]
-            if prediction is None
-            else (palette[matching[int(rid)]] if int(rid) in matching else extra_colors[int(rid)])
-        )
+    for pid, rid in matching.items():
+        center = skeletonize(owner == pid)
+        yy, xx = np.where(center)
         for dx, dy in [(1, 0), (0, 1), (1, 1), (-1, 1)]:
-            yy, xx = np.where(center)
             nx, ny = xx + dx, yy + dy
             valid = (nx >= 0) & (nx < center.shape[1]) & (ny >= 0) & (ny < center.shape[0])
-            xx, yy, nx, ny = xx[valid], yy[valid], nx[valid], ny[valid]
+            sx, sy, nx, ny = xx[valid], yy[valid], nx[valid], ny[valid]
             valid = center[ny, nx]
-            parts = np.stack([np.c_[xx[valid], yy[valid]], np.c_[nx[valid], ny[valid]]], axis=1)
+            parts = np.stack([np.c_[sx[valid], sy[valid]], np.c_[nx[valid], ny[valid]]], axis=1)
             segments.extend(parts)
-            colors.extend([np.array(color) / 255] * len(parts))
-    return rgb.copy(), np.asarray(segments), colors
+            colors.extend([PALETTE[rid] / 255] * len(parts))
+    return np.asarray(segments).reshape(-1, 2, 2), colors
 
 
-def focus_brackets(ax, rectangle):
-    x0, y0, x1, y1 = rectangle
-    for x, y, dx, dy in [(x0, y0, 1, 1), (x1, y0, -1, 1), (x0, y1, 1, -1), (x1, y1, -1, -1)]:
-        ax.plot([x, x + 10 * dx], [y, y], color="white", lw=0.8)
-        ax.plot([x, x], [y, y + 10 * dy], color="white", lw=0.8)
+def label_axes(ax, owner, matching):
+    """Place three understated reference-aligned ID labels on the isolated-axis view."""
+    placed = []
+    height, width = owner.shape
+    for pid, rid in sorted(matching.items(), key=lambda item: item[1]):
+        yy, xx = np.where(owner == pid)
+        if not len(xx):
+            continue
+        k = (
+            np.argmin((xx - xx.mean()) ** 2 + (yy - yy.mean()) ** 2)
+            if rid == 46
+            else np.argmin(yy.astype(float) + 0.001 * np.abs(xx - xx.mean()))
+        )
+        label = f"R{rid}"
+        offsets = (
+            [(-55, 0), (-55, -30), (10, 25)]
+            if rid == 46
+            else [(10, -12), (10, 25), (-48, -12), (-48, 25)]
+        )
+        for dx, dy in offsets:
+            x = float(np.clip(xx[k] + dx, 8, width - 52))
+            y = float(np.clip(yy[k] + dy, 22, height - 12))
+            if not any(abs(x - a) < 57 and abs(y - b) < 29 for a, b in placed):
+                break
+        placed.append((x, y))
+        ax.text(x, y, label, color="black", fontsize=11.5)
 
 
 def main():
@@ -92,50 +83,75 @@ def main():
     parser.add_argument("--output", type=Path, default=ROOT / "figures/latest_trgd")
     a = parser.parse_args()
     style()
+    a.output.mkdir(parents=True, exist_ok=True)
     report = json.loads((a.results / "metrics.json").read_text())
     ref = dict(np.load(ROOT / "data/graph/root_ownership_reference.npz"))
     cfg = json.loads((ROOT / "configs/supervision_visualization.json").read_text())
     x0, y0, x1, y1 = cfg["roi"]
     box = np.s_[y0:y1, x0:x1]
-    focus = (160, 130, 300, 230)
-    root_ids = sorted(
-        set(np.concatenate([ref[t + "_root_id"][box].ravel() for t in cfg["periods"]])) - {-1}
-    )
-    palette, spare = ownership_palette(root_ids)
     fig = plt.figure(figsize=(12, 12), facecolor="white")
     fig.text(0.025, 0.974, "A", size=20, weight="bold")
-    fig.text(0.54, 0.974, "Root-axis ownership across time", size=17, weight="bold", ha="center")
+    fig.text(
+        0.54,
+        0.974,
+        "Selected root-axis extraction and ownership",
+        size=17,
+        weight="bold",
+        ha="center",
+    )
     left, width, gap = 0.13, 0.207, 0.014
     height = width * (y1 - y0) / (x1 - x0)
     matching_records = []
-    insets = []
-    for row, label in enumerate(["Reference", "TRGD"]):
-        bottom = 0.928 - height - row * 0.20
-        fig.text(
-            0.065, bottom + height / 2, label, ha="center", va="center", size=14, weight="bold"
-        )
-        for col, t in enumerate(cfg["periods"]):
-            rgb = np.array(Image.open(ROOT / "data/sequence/images" / f"{t}.png"))[box]
-            truth = ref[t + "_root_id"][box]
-            prediction = None
-            mapping = {}
-            if row:
-                prediction = np.load(a.results / "predictions" / f"{t}_root_ids.npz")["root_id"][
-                    box
-                ]
-                mapping, records = display_match(truth, prediction)
-                matching_records.extend(dict(period=t, **r) for r in records)
-            tile, segments, colors = ownership_image(
-                rgb, truth, prediction, mapping, palette, spare
+    selected_records = []
+    output_axes = a.output / "selected_axes"
+    output_axes.mkdir(exist_ok=True)
+    for col, t in enumerate(cfg["periods"]):
+        rgb = np.array(Image.open(ROOT / "data/sequence/images" / f"{t}.png"))[box]
+        prediction = np.load(a.results / "predictions" / f"{t}_root_ids.npz")["root_id"][box]
+        foreground = np.array(Image.open(a.results / "predictions" / f"{t}_labels.png"))[box] > 0
+        matching, records = display_match(ref[t + "_root_id"][box], prediction)
+        matching_records.extend(dict(period=t, **r) for r in records)
+        owner, selected = select_axes(prediction, foreground, matching, PALETTE)
+        mask = owner >= 0
+        assert not (mask & ~foreground).any()
+        extracted = np.full_like(rgb, 247)
+        extracted[mask] = rgb[mask]
+        Image.fromarray(extracted).save(output_axes / f"{t}_extracted_axes.png")
+        Image.fromarray((mask * 255).astype(np.uint8)).save(output_axes / f"{t}_selected_mask.png")
+        np.savez_compressed(output_axes / f"{t}_selected_ids.npz", root_id=owner)
+        segments, colors = axis_segments(owner, selected)
+        for pid, rid in sorted(selected.items()):
+            selected_records.append(
+                dict(
+                    period=t,
+                    display_label=f"R{rid}",
+                    predicted_local_id=int(pid),
+                    selected_pixels=int((owner == pid).sum()),
+                )
             )
+        for row, label in enumerate(["Original\nRGB", "Extracted\naxes", "Axis\nownership"]):
+            bottom = 0.928 - height - row * 0.19
+            if col == 0:
+                fig.text(
+                    0.065,
+                    bottom + height / 2,
+                    label,
+                    size=14,
+                    weight="bold",
+                    ha="center",
+                    va="center",
+                )
             ax = fig.add_axes([left + col * (width + gap), bottom, width, height])
+            tile = rgb if row == 0 else extracted if row == 1 else np.full_like(rgb, 247)
             ax.imshow(tile, interpolation="none")
-            ax.add_collection(
-                LineCollection(segments, colors=colors, linewidths=0.9, capstyle="round")
-            )
             ax.set_axis_off()
             if row == 0:
                 ax.set_title(t, size=16, pad=8)
+            if row == 2:
+                ax.add_collection(
+                    LineCollection(segments, colors=colors, linewidths=1.15, capstyle="round")
+                )
+                label_axes(ax, owner, selected)
             if row == 0 and col == 0:
                 ax.plot([18, 118], [y1 - y0 - 25] * 2, color="white", lw=2)
                 ax.text(
@@ -146,20 +162,6 @@ def main():
                     size=10,
                     bbox=dict(facecolor="white", edgecolor="none", pad=0.6),
                 )
-            if t == "T3":
-                focus_brackets(ax, focus)
-                fx0, fy0, fx1, fy1 = focus
-                insets.append((tile[fy0:fy1, fx0:fx1], segments - np.array([fx0, fy0]), colors))
-    fig.text(0.16, 0.460, "Junction detail · T3", size=14, weight="bold")
-    fig.text(0.16, 0.432, "Color encodes root-axis ownership", size=11)
-    fig.text(0.16, 0.412, "Matched display palette across periods", size=11)
-    for i, (tile, segments, colors) in enumerate(insets):
-        ax = fig.add_axes([0.635 + i * 0.165, 0.403, 0.135, 0.135 * 100 / 140])
-        ax.imshow(tile, interpolation="none")
-        ax.add_collection(LineCollection(segments, colors=colors, linewidths=1.0, capstyle="round"))
-        ax.set_axis_off()
-        ax.set_title(["Reference", "TRGD"][i], size=11, pad=4)
-
     fig.text(0.025, 0.365, "B", size=20, weight="bold")
     ax = fig.add_axes([0.105, 0.105, 0.365, 0.235])
     curves = read_csv(a.results / "association_training_curves.csv")
@@ -208,18 +210,38 @@ def main():
         size=12,
     )
     save(fig, a.output, "TRGD_latest_results", compression="tiff_adobe_deflate")
-    from rootgraph.common import write_csv, write_json
-
+    # A separate square-format figure exposes only the requested ownership axes.
+    fig2, axes = plt.subplots(2, 2, figsize=(8, 7), layout="constrained")
+    fig2.set_constrained_layout_pads(w_pad=0.06, h_pad=0.10)
+    for ax, t in zip(axes.flat, cfg["periods"]):
+        owner = np.load(output_axes / f"{t}_selected_ids.npz")["root_id"]
+        selected = {
+            int(r["predicted_local_id"]): int(r["display_label"][1:])
+            for r in selected_records
+            if r["period"] == t
+        }
+        segments, colors = axis_segments(owner, selected)
+        ax.imshow(np.full((*owner.shape, 3), 247, np.uint8), interpolation="none")
+        ax.add_collection(
+            LineCollection(segments, colors=colors, linewidths=1.25, capstyle="round")
+        )
+        label_axes(ax, owner, selected)
+        ax.set_axis_off()
+        ax.set_title(t, size=15, pad=6)
+    fig2.suptitle("Selected root-axis ownership", size=17, weight="bold")
+    save(fig2, a.output, "TRGD_selected_axis_ownership", compression="tiff_adobe_deflate")
     write_csv(a.output / "display_ID_matching.csv", matching_records)
+    write_csv(output_axes / "selected_axis_labels.csv", selected_records)
     write_json(
         a.output / "layout.json",
         dict(
             roi=cfg["roi"],
             periods=cfg["periods"],
-            reference_palette={str(k): v.tolist() for k, v in palette.items()},
-            focus_period="T3",
-            focus_local=focus,
-            style="Muted categorical root-axis colors without ID tags or leaders; paired junction insets; latest model only.",
+            selected_reference_ids=list(PALETTE),
+            reference_palette={str(k): v.tolist() for k, v in PALETTE.items()},
+            style="Original RGB, isolated selected axes, and colored selected ownership with sparse ID labels.",
+            selection_scope="Three representative predicted ownership clusters per period, selected by fixed reference-aligned display IDs; not all roots or all fragments of a reference root.",
+            extraction="Original RGB values within selected predicted ownership and fixed foreground; neutral background elsewhere.",
         ),
     )
 

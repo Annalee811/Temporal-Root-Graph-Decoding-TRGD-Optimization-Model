@@ -5,3 +5,4 @@ results/ownership/*.csv text eol=lf
 results/continuity/*.csv text eol=lf
 results/association/*.csv text eol=lf
 figures/latest_trgd/*.csv text eol=lf
+figures/latest_trgd/selected_axes/*.csv text eol=lf

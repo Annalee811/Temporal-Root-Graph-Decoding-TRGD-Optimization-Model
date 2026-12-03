@@ -19,7 +19,7 @@ The threshold is selected on development validation by complete-ownership B³ F1
 
 The current decode accepts 370 fragment associations across four complete 2541 × 1108-pixel images. Some associations lie outside known reference support; this is not a count of independently verified corrections. The original neural weights and all two-state semantic pixels are retained. Foreground coverage is unchanged. Remaining wrong joins, unresolved fragments and foreground misses are not eliminated.
 
-All data belong to one repeatedly inspected development sequence with shared graph context. Spatial split 2 is excluded from the current fitting and threshold selection but remains an internal diagnostic, not an independent test sequence. Other tubes have not been rerun with this release. Integer ownership IDs are period-local. The publication figure uses reference-aligned ownership colors after inference, preserves distinct colors for unmatched fragments, and does not demonstrate persistent cross-period tracking.
+All data belong to one repeatedly inspected development sequence with shared graph context. Spatial split 2 is excluded from the current fitting and threshold selection but remains an internal diagnostic, not an independent test sequence. Other tubes have not been rerun with this release. Integer ownership IDs are period-local. The publication figure selects three illustrative predicted clusters per period and uses reference-aligned display IDs after inference. Unselected clusters and fragments are omitted from that illustration but remain in the published full prediction arrays. The display does not demonstrate complete-root recovery or persistent cross-period tracking.
 
 ## Inference and reproduction
 
