@@ -12,20 +12,20 @@
     "T4"
   ],
   "display_axes": {
-    "45": {
-      "label": "R45",
-      "color": [
-        78,
-        121,
-        167
-      ]
-    },
     "46": {
       "label": "R46",
       "color": [
         73,
         143,
         125
+      ]
+    },
+    "45": {
+      "label": "R45",
+      "color": [
+        78,
+        121,
+        167
       ]
     },
     "99": {
@@ -36,22 +36,6 @@
         164
       ]
     },
-    "107": {
-      "label": "R107",
-      "color": [
-        188,
-        152,
-        84
-      ]
-    },
-    "106": {
-      "label": "R106",
-      "color": [
-        153,
-        127,
-        156
-      ]
-    },
     "140": {
       "label": "R140",
       "color": [
@@ -59,34 +43,7 @@
         129,
         101
       ]
-    },
-    "57": {
-      "label": "R57",
-      "color": [
-        133,
-        142,
-        152
-      ]
     }
   },
-  "additional_predicted_branch": {
-    "T3": [
-      495
-    ],
-    "T4": [
-      497
-    ]
-  },
-  "additional_branch_color": [
-    160,
-    104,
-    128
-  ],
-  "detail_roi": [
-    83,
-    210,
-    151,
-    292
-  ],
-  "scope": "Illustrative selection of both connected R45/R46 axes and visually associated lateral branches R99/R107/R106/R140/R57. Branch roles are image-based display choices, not verified biological parent-child labels or a new model output. The additional fine branch has no known reference root ID."
+  "scope": "Illustrative selection limited to reference IDs R46, R45, R99 and R140 across four periods. Display correspondence is reference-aligned and does not establish biological parent-child labels or persistent model tracking IDs."
 }
