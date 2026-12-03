@@ -1,0 +1,49 @@
+{
+  "model": "TRGD",
+  "association_family": "histogram_gradient_boosting",
+  "metrics": [
+    {
+      "split": 0,
+      "ownership_precision": 0.9557037010042835,
+      "ownership_B3_F1": 0.8032870232578172,
+      "reference_root_pixels": 303748,
+      "covered_reference_pixels": 296237,
+      "ownership_coverage": 0.975272265167178,
+      "existing_root_Dice": 0.967853090062265,
+      "new_root_Dice": 0.8930480753017724,
+      "macro_Dice": 0.9304505826820187
+    },
+    {
+      "split": 1,
+      "ownership_precision": 0.9716549314364409,
+      "ownership_B3_F1": 0.817957341075335,
+      "reference_root_pixels": 26814,
+      "covered_reference_pixels": 25852,
+      "ownership_coverage": 0.9641232192138435,
+      "existing_root_Dice": 0.9535609852802697,
+      "new_root_Dice": 0.863548010885059,
+      "macro_Dice": 0.9085544980826643
+    },
+    {
+      "split": 2,
+      "ownership_precision": 0.942122139887829,
+      "ownership_B3_F1": 0.7920089668920939,
+      "reference_root_pixels": 87371,
+      "covered_reference_pixels": 85457,
+      "ownership_coverage": 0.9780934177244166,
+      "existing_root_Dice": 0.9596523392408501,
+      "new_root_Dice": 0.8305624611559975,
+      "macro_Dice": 0.8951074001984238
+    }
+  ],
+  "threshold": 0.85,
+  "training_candidates": 527,
+  "training_positive": 324,
+  "iterations": 100,
+  "scope": "One four-period development sequence, partial supervised ownership and shared graph context; split 2 evaluated after threshold selection, not independent tube-level testing.",
+  "source_sha256": {
+    "neural_checkpoint": "721e6c55e9522dfab54912bc70eee64e2460f364f7fbfba9c88e4996ad0d152a",
+    "association_model": "a9216057307cb0e5638ac5414372124400c169fe603ddfd95a27234d84414745",
+    "reference": "34956d047c0ef7322e3ef942b3f47d917532cba55dd616760befa8173136ff1e"
+  }
+}

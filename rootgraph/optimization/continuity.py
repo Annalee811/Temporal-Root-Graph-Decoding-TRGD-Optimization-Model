@@ -159,6 +159,10 @@ def fit(x, target, split):
 
 def predict(x, model):
     """Evaluate the compact learned head without a scikit-learn estimator file."""
+    if model.get("family") == "histogram_gradient_boosting":
+        from .association import predict as predict_association
+
+        return predict_association(x, model)
     if model["features"] != FEATURES:
         raise ValueError("Continuation feature schema mismatch.")
     return expit(
@@ -229,10 +233,21 @@ def mappings(context, candidates, scores, threshold):
 def refine(work, model_path, threshold):
     """Apply learned, endpoint-exclusive associations without reference access."""
     context = load_context(work)
-    candidates = json.loads((Path(work) / "ownership_candidates.json").read_text())
     model = json.loads(Path(model_path).read_text())
     if sha256(Path(work) / "joint/joint_best.pt") != model["source_sha256"]["neural_checkpoint"]:
         raise ValueError("The continuity head requires its bound neural checkpoint.")
+    if "candidate_config" in model:
+        from .ownership_refinement import score_candidates
+
+        candidates = score_candidates(
+            work,
+            Path(work) / "joint/joint_best.pt",
+            **model["candidate_config"],
+            use_inference_cache=True,
+        )
+        write_json(Path(work) / "continuity_candidates.json", candidates)
+    else:
+        candidates = json.loads((Path(work) / "ownership_candidates.json").read_text())
     scores = predict(features(context, candidates), model)
     mapping, accepted = mappings(context, candidates, scores, threshold)
     for t, m in mapping.items():

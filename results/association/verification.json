@@ -1,0 +1,42 @@
+{
+  "periods": {
+    "T1": {
+      "native_size": [
+        1108,
+        2541
+      ],
+      "ownership_matches_training_export": true,
+      "foreground_pixels_changed": 0,
+      "semantic_pixels_changed": 0
+    },
+    "T2": {
+      "native_size": [
+        1108,
+        2541
+      ],
+      "ownership_matches_training_export": true,
+      "foreground_pixels_changed": 0,
+      "semantic_pixels_changed": 0
+    },
+    "T3": {
+      "native_size": [
+        1108,
+        2541
+      ],
+      "ownership_matches_training_export": true,
+      "foreground_pixels_changed": 0,
+      "semantic_pixels_changed": 0
+    },
+    "T4": {
+      "native_size": [
+        1108,
+        2541
+      ],
+      "ownership_matches_training_export": true,
+      "foreground_pixels_changed": 0,
+      "semantic_pixels_changed": 0
+    }
+  },
+  "all_registered_weights_verified": true,
+  "end_to_end": true
+}

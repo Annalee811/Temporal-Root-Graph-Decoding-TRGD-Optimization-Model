@@ -39,6 +39,10 @@
     "trgd_continuity.json": {
       "bytes": 1472,
       "sha256": "15aa47e9d605941afed4a989b9daad089e1f0c741fe58aee60c54d1424b0aec9"
+    },
+    "trgd_association.json": {
+      "bytes": 157878,
+      "sha256": "a9216057307cb0e5638ac5414372124400c169fe603ddfd95a27234d84414745"
     }
   },
   "matching": {

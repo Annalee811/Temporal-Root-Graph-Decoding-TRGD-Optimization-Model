@@ -64,6 +64,11 @@ def main():
         "--reference", type=Path, default=ROOT / "data/graph/root_ownership_reference.npz"
     )
     p.add_argument("--output", type=Path, default=ROOT / "outputs/continuity")
+    p.add_argument(
+        "--nonlinear",
+        action="store_true",
+        help="Train the nonlinear association head on expanded candidates.",
+    )
     p.add_argument("--model", type=Path)
     p.add_argument("--profile", type=Path)
     p.add_argument("--data", type=Path)
@@ -73,10 +78,27 @@ def main():
         p.error("Source predictions must remain immutable; choose a separate output.")
     output.mkdir(parents=True, exist_ok=True)
     context = ct.load_context(source / "cache")
-    candidates = json.loads((source / "cache/ownership_candidates.json").read_text())
+    if args.nonlinear:
+        from rootgraph.optimization.association import CANDIDATE_CONFIG
+        from rootgraph.optimization.ownership_refinement import score_candidates
+
+        candidates = score_candidates(
+            source / "cache",
+            source / "cache/joint/joint_best.pt",
+            **CANDIDATE_CONFIG,
+            use_inference_cache=True,
+        )
+    else:
+        candidates = json.loads((source / "cache/ownership_candidates.json").read_text())
     x = ct.features(context, candidates)
     target, split = ct.training_targets(context, candidates, args.reference)
-    model = ct.fit(x, target, split)
+    if args.nonlinear:
+        from rootgraph.optimization.association import fit as fit_association
+
+        model, curves = fit_association(x, target, split)
+        write_csv(output / "association_training_curves.csv", curves)
+    else:
+        model = ct.fit(x, target, split)
     model["source_sha256"] = dict(
         neural_checkpoint=sha256(source / "cache/joint/joint_best.pt"),
         reference=sha256(args.reference),
@@ -92,15 +114,26 @@ def main():
     tables = contingency(context, reference, source, [0, 1])
     identity = {t: np.arange(len(s["points"])) for t, s in context["snapshots"].items()}
     baseline = {s: cluster_scores(tables, identity, s) for s in [0, 1]}
+    previous_release = json.loads((ROOT / "results/continuity/comparison.json").read_text())[
+        "continuity"
+    ]
+    floors = (
+        {s: previous_release[s]["ownership_precision"] - 0.001 for s in [0, 1]}
+        if args.nonlinear
+        else {s: baseline[s][0] - 0.01 for s in [0, 1]}
+    )
+    grid = (
+        [0.98, 0.95, 0.90, 0.85, 0.80, 0.75, 0.70, 0.65, 0.60, 0.55, 0.50, 0.45, 0.40, 0.35, 0.30]
+        if args.nonlinear
+        else [0.95, 0.90, 0.85, 0.80, 0.75, 0.70, 0.65, 0.60, 0.55, 0.50]
+    )
     trials = []
     best = None
-    # Fixed grid and one-percentage-point precision budget on both observed splits.
-    for threshold in [0.95, 0.90, 0.85, 0.80, 0.75, 0.70, 0.65, 0.60, 0.55, 0.50]:
+    # Select one global endpoint threshold on the fixed development partitions.
+    for threshold in grid:
         mapping, links = ct.mappings(context, candidates, scores, threshold)
         train, validation = [cluster_scores(tables, mapping, s) for s in [0, 1]]
-        eligible = bool(
-            train[0] >= baseline[0][0] - 0.01 and validation[0] >= baseline[1][0] - 0.01
-        )
+        eligible = bool(train[0] >= floors[0] and validation[0] >= floors[1])
         row = dict(
             threshold=threshold,
             accepted_links=len(links),
@@ -144,7 +177,7 @@ def main():
         np.savez_compressed(output / f"{t}_root_ids.npz", root_id=owner)
         shutil.copy2(source / f"{t}_labels.png", output / f"{t}_labels.png")
         assert sha256(source / f"{t}_labels.png") == sha256(output / f"{t}_labels.png")
-    previous = evaluate(source, args.reference)
+    previous = previous_release if args.nonlinear else evaluate(source, args.reference)
     current = evaluate(output, args.reference)
     write_json(output / "continuity_association.json", dict(threshold=threshold, accepted=links))
     write_json(
@@ -153,7 +186,13 @@ def main():
             baseline=previous,
             continuity=current,
             selected_threshold=threshold,
-            rule="Maximum validation B3 F1 on a fixed 10-threshold grid, with at most 1 percentage point precision loss in both training and validation.",
+            rule=(
+                "Maximum validation B3 F1 with at most 0.1 percentage point precision loss versus the preceding release on training and validation."
+                if args.nonlinear
+                else "Maximum validation B3 F1 on a fixed 10-threshold grid, with at most 1 percentage point precision loss in both training and validation."
+            ),
+            threshold_grid=grid,
+            model_family=model.get("family", "logistic"),
             new_links=len(links),
             training_candidates=model["training_candidates"],
             training_positive=model["training_positive"],

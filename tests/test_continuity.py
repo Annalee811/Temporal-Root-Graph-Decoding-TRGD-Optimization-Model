@@ -45,6 +45,21 @@ class RootContinuity(unittest.TestCase):
         self.assertEqual(a, b)
         np.testing.assert_array_equal(predict(x, a), predict(x, b))
 
+    def test_nonlinear_parameters_ignore_validation_and_holdout_targets(self):
+        from rootgraph.optimization.association import fit as fit_nonlinear
+
+        rng = np.random.default_rng(21)
+        x = rng.normal(size=(120, len(FEATURES)))
+        y = (x[:, 0] > 0).astype(int)
+        split = np.r_[np.zeros(80, int), np.ones(20, int), np.full(20, 2)]
+        a, _ = fit_nonlinear(x, y, split)
+        changed = y.copy()
+        changed[split != 0] = 1 - changed[split != 0]
+        b, _ = fit_nonlinear(x, changed, split)
+        self.assertEqual(a, b)
+        self.assertEqual(len(a["trees"]), 100)
+        self.assertTrue(np.isfinite(predict(x, a)).all())
+
 
 if __name__ == "__main__":
     unittest.main()

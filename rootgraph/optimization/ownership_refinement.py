@@ -10,11 +10,19 @@ import numpy as np
 import torch
 from torch.nn import functional as F
 from scipy.spatial import cKDTree
-from ..common import write_json
+from ..common import write_json, sha256
 from .core.model import TRGDNetwork
 
 
-def score_candidates(work, checkpoint):
+def score_candidates(
+    work,
+    checkpoint,
+    max_distance=20,
+    min_alignment=0.9,
+    min_facing=0.8,
+    min_axis_samples=8,
+    use_inference_cache=False,
+):
     """Generate admissible free-endpoint links without reading reference root IDs."""
     work = Path(work)
     ck = torch.load(checkpoint, map_location="cpu", weights_only=True)
@@ -31,11 +39,18 @@ def score_candidates(work, checkpoint):
     model.eval()
     torch.set_num_threads(2)
     with torch.inference_mode():
-        h, _, _ = model(
-            torch.from_numpy(frames),
-            *[torch.from_numpy(d[k]) for k in ["x", "pairs", "attrs", "phase", "centers"]],
-            torch.from_numpy(extra),
-        )
+        if use_inference_cache:
+            if "ownership_backbone" in ck or sha256(checkpoint) != sha256(
+                work / "joint/joint_best.pt"
+            ):
+                raise ValueError("Cached graph features must match the bound neural checkpoint.")
+            h = torch.from_numpy(np.load(work / "joint/joint_inference.npz")["h"])
+        else:
+            h, _, _ = model(
+                torch.from_numpy(frames),
+                *[torch.from_numpy(d[k]) for k in ["x", "pairs", "attrs", "phase", "centers"]],
+                torch.from_numpy(extra),
+            )
         identity = model.identity(h).numpy()
     owners = dict(np.load(work / "local/data/graph/ownership.npz"))
     raw = np.load(work / "raw_graph.npz")["features"]
@@ -45,7 +60,7 @@ def score_candidates(work, checkpoint):
         points = snapshot["points"]
         endpoints = []
         for axis, p in enumerate(points):
-            if len(p) < 8:
+            if len(p) < min_axis_samples:
                 continue
             for end in [0, 1]:
                 q = p if end == 0 else p[::-1]
@@ -82,7 +97,7 @@ def score_candidates(work, checkpoint):
         tree = cKDTree(xy)
         feats = []
         items = []
-        for i, j in sorted(tree.query_pairs(20)):
+        for i, j in sorted(tree.query_pairs(max_distance)):
             a, b = endpoints[i], endpoints[j]
             if a["axis"] == b["axis"]:
                 continue
@@ -93,7 +108,7 @@ def score_candidates(work, checkpoint):
             unit = delta / dist
             facing = min(float(a["direction"] @ unit), float(-b["direction"] @ unit))
             alignment = float(-a["direction"] @ b["direction"])
-            if facing < 0.8 or alignment < 0.9:
+            if facing < min_facing or alignment < min_alignment:
                 continue
             attr = np.r_[
                 dist / 32,

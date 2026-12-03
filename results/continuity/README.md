@@ -34,7 +34,7 @@ python -m rootgraph.cli optimize \
   --output outputs/sequence/continuity
 ```
 
-The `optimize` CLI and complete `pipeline` CLI use the coupled continuity profile by default. The low-level Python `optimize(..., decoder_config=None)` retains its original explicit baseline behavior for reproducibility. The continuity head checks its bound neural checkpoint checksum before inference.
+Supply this profile explicitly to reproduce the linear association release; the current CLI default is documented in `results/association/README.md`. The low-level Python `optimize(..., decoder_config=None)` retains its original explicit baseline behavior for reproducibility. The continuity head checks its bound neural checkpoint checksum before inference.
 
 Outputs include unchanged two-state label maps, updated `T1_root_ids.npz` through `T4_root_ids.npz`, and accepted-association metadata in the runtime cache. The published four-period ID and state arrays are in `results/continuity/predictions`.
 

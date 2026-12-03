@@ -2,6 +2,14 @@
 
 Adjacent-period field-of-view alignment, root/background segmentation, temporal root classification, and Temporal Root Graph Decoding (TRGD) optimization for minirhizotron images.
 
+## Current release
+
+The current coupled profile is `configs/association_release.json`, with nonlinear continuation parameters in `weights/trgd_association.json` and retained ConvLSTM/GAT weights. The [latest publication figure](figures/latest_trgd/README.md) uses muted root-axis ownership colors without numeric tags, junction details, association-stage learning curves and current precision/F1 results. Validation B³ precision and F1 are 97.17% and 81.80%; internal spatial-holdout values are 94.21% and 79.20%. These are internal development measurements, with unchanged foreground and semantic pixels. See [the release report](results/association/README.md) for scope and reproduction.
+
+```bash
+python scripts/plot_latest_trgd.py
+```
+
 ## Modules and data flow
 
 | Module | Implementation | Input | Output |
@@ -282,7 +290,7 @@ python scripts/plot_root_id_supervision.py
 
 ## Learned root continuity
 
-The coupled TRGD decoder now includes a root-ID-supervised association head and global endpoint matching to reduce fragmented root ownership. The neural checkpoint and two-state semantic maps are retained. The default CLI profile is `configs/continuity_release.json`; the additional learned head is `weights/trgd_continuity.json`.
+The reproducible linear association baseline uses `configs/continuity_release.json` and `weights/trgd_continuity.json`. Its neural checkpoint and two-state semantic maps are retained. The current CLI uses the nonlinear profile described above.
 
 Validation B³ F1 is 80.7785% (previously 76.5899%), and internal spatial-holdout B³ F1 is 77.3844% (previously 74.6927%). Ownership precision decreases by 0.52 and 0.41 percentage points, respectively. These are development-sequence ownership measurements, with unchanged semantic Dice. See [the complete report](results/continuity/README.md) and [publication comparison](figures/continuity/README.md) for results, scope and reproduction commands.
 
